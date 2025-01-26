@@ -17,7 +17,7 @@ El flujo de trabajo para el desarrollo se encuentra en [Flujos de Trabajo](Flujo
 
 ## Enlaces al Repositorio del Proyecto
 * [Respositorio](https://github.com/lesmesl/Proyecto-Final-Grupo-21)
-* [WIKI](https://github.com/lesmesl/MISW-4203-Backend-Cloud/wiki) 
+* [Wiki](https://github.com/lesmesl/Proyecto-Final-Grupo-21/wiki)
 * [Trabajo del equipo semanal](https://github.com/users/lesmesl/projects/3/views/1)
 
 ## Enlaces Jira
