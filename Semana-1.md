@@ -9,6 +9,6 @@
 * [Acta de constitución del proyecto](https://uniandes-my.sharepoint.com/:b:/g/personal/i_sinning_uniandes_edu_co/EbStVlgq1aBFg8Zpt4Rre3UBuRCk1YdTlBiuYMhPJ8wESw?e=H8bnJt)
 * [Tablero de gestión del equipo](https://github.com/users/lesmesl/projects/3/views/1)
 * [Respositorio](https://github.com/lesmesl/Proyecto-Final-Grupo-21)
-* [WIKI](https://github.com/lesmesl/MISW-4203-Backend-Cloud/wiki) 
+* [Wiki](https://github.com/lesmesl/Proyecto-Final-Grupo-21/wiki) 
 * [Flujos de Trabajo](Flujos-de-trabajo)
 
