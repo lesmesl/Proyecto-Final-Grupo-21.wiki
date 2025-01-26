@@ -1,5 +1,3 @@
-# Wiki del Proyecto Proyecto final CCP
-
 ##  Integrantes del Equipo **Grupo 21** 
 
 | Nombre             | Correo                         |
@@ -15,7 +13,7 @@ Las reuniones de trabajo establecidas son:
 * Jueves: 8:00 p.m. Reunión de Seguimiento para cierre
 * Sábado o Domingo: 10:00 a.m. Reunión Opcional para cierre
 
-El flujo de trabajo para el desarrollo se encuentra en [Flujos de Trabajo](<Flujos de trabajo.md>)
+El flujo de trabajo para el desarrollo se encuentra en [Flujos de Trabajo](Flujos-de-trabajo.md)
 
 ## Enlaces al Repositorio del Proyecto
 * [Respositorio](https://github.com/lesmesl/Proyecto-Final-Grupo-21)

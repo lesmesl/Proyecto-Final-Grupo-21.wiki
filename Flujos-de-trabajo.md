@@ -1,4 +1,3 @@
-# Flujo de trabajo
 El Flujo de trabajo propuesto para las iteraciones futuras será Gitflow.
 
 ![image](https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142732610/d69f1503-fc57-4da1-a17b-ae1938ec2873)
