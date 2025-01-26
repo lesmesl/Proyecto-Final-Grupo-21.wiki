@@ -9,7 +9,7 @@
 * **Semana 8**
 
 # Entregables Proyecto Final II
-* **Semana 9 **
+* **Semana 9**
 * **Semana 10**
 * **Semana 11**
 * **Semana 12**
