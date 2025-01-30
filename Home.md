@@ -23,3 +23,13 @@ El flujo de trabajo para el desarrollo se encuentra en [Flujos de Trabajo](Flujo
 ## Enlaces Jira
 * [Tablero de épicas con sus features](https://proyecto-final-grupo-21-andes.atlassian.net/issues/PFG2-5?jql=issueKey%20in%20%28PFG2-2%2CPFG2-3%2CPFG2-4%2CPFG2-5%29)
 * [Invitación al tablero de jira](https://id.atlassian.com/invite/p/jira-software?id=caFxmqGFROit2GHXifTPlA)
+
+# Entregables Proyecto Final I
+* [**Semana 1**](https://github.com/lesmesl/Proyecto-Final-Grupo-21/wiki/Semana-1)
+* [**Semana 2**](https://github.com/lesmesl/Proyecto-Final-Grupo-21/wiki/Semana-2)
+* **Semana 3**
+* **Semana 4**
+* **Semana 5**
+* **Semana 6**
+* **Semana 7**
+* **Semana 8**
