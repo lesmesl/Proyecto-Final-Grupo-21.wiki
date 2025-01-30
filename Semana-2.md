@@ -41,4 +41,4 @@
 ### 🎥 **6. Showcase - Presentación de Avance**  
 ✔️ Se entregó un **video con evidencias del desarrollo de la planificación**.  
 
-* 📂 **Evidencia:** [**Video de presentación Entregable Proyecto Final Semana 2**](#)  
+* 📂 **Evidencia:** [**Video en Voicethread Presentación Entregable Proyecto Final Semana 2**](#)  
