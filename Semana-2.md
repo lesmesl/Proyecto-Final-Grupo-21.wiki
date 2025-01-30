@@ -1,0 +1,44 @@
+## 📅 **Semana 2 - Alcance y Arquitectura del Proyecto CCP** ✅  
+
+### 📝 **1. Documento de Alcance**  
+✔️ Se documentó la **Estructura de División del Trabajo (EDT)** en **formato árbol y tabular**.  
+
+* 📂 **Evidencia:** [**Documento de Alcance EDT del Proyecto CCP**](#)  
+* 📂 **Evidencia:** [**Formato EDT Árbol**](#)
+* 📂 **Evidencia:** [**Formato EDT Tabular**](#)
+
+### 🎯 **2. Definición de Objetivos, Restricciones y Requisitos de Calidad**  
+✔️ Se definieron **objetivos del proyecto, restricciones de negocio y tecnología, y requisitos de calidad**.  
+✔️ Se registró el **backlog de arquitectura** en la plataforma de gestión seleccionada.  
+
+* 📂 **Evidencia:** [**Hoja de Trabajo de Objetivos,  Restricciones y Requisitos de Calidad - Pagina Wiki**](#) 
+* 📂 **Evidencia:** [**Listado de Historia de Usuario de Arquitectura y del Proyecto CCP- Pagina Wiki**](#) 
+* 📂 **Evidencia:** [**Épicas e historias de usuario en JIRA**](#)  
+* 📂 **Evidencia:** [**Backlog de Arquitectura en JIRA**](#)
+
+### 🔍 **3. Estrategia de Pruebas**  
+✔️ Se establecieron los **componentes a probar, alcance de pruebas y tipos de pruebas (unitarias, rendimiento, seguridad, usabilidad, etc.)**.  
+
+* 📂 **Evidencia:** [**Documento de Estrategia de Pruebas**](#)  
+* 📂 **Evidencia:** [**Documento de Inventario de Pruebas**](#)  
+
+### 🏛️ **4. Visión de Arquitectura**  
+✔️ Se definieron **modelos de contexto, dominio, componentes y despliegue**, alineados con el problema de negocio.  
+✔️ Se documentaron **riesgos, restricciones y esfuerzo estimado**.  
+
+* 📂 **Evidencia:** [**Documento de Visión de Arquitectura**](#)  
+* 📂 **Evidencia:** [**Modelo de contexto**](#)
+* 📂 **Evidencia:** [**Modelo de dominio**](#)
+* 📂 **Evidencia:** [**Modelo de componentes**](#)
+* 📂 **Evidencia:** [**Modelo de despliegue**](#)
+
+### 📊 **5. Actualización del Tablero - Board del Proyecto**  
+✔️ Se actualizó el **board del proyecto**, reflejando los avances de la planificación.  
+
+* 📂 **Evidencia:** [**Tablero JIRA actualizado**](#)
+* 📂 **Evidencia:** [**Tablero Projects actualizado**](#)   
+
+### 🎥 **6. Showcase - Presentación de Avance**  
+✔️ Se entregó un **video con evidencias del desarrollo de la planificación**.  
+
+* 📂 **Evidencia:** [**Video de presentación Entregable Proyecto Final Semana 2**](#)  
