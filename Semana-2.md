@@ -2,7 +2,7 @@
 
 ### 📝 **1. Documento de Alcance**  
 ✔️ Se documentó la **Estructura de División del Trabajo (EDT)** en **formato árbol y tabular**.  
-* 📂 **Evidencia:** [**Documento de Alcance - EDT Tabular del Proyecto CCP**](https://github.com/user-attachments/files/18633814/MISW4501-ProyectoFinal-Grupo.21-EDT_CCP_P.pdf))  
+* 📂 **Evidencia:** [**Documento de PDF Alcance - EDT Tabular del Proyecto CCP**](https://github.com/user-attachments/files/18633814/MISW4501-ProyectoFinal-Grupo.21-EDT_CCP_P.pdf) 
 * 📂 **Evidencia:** [**Formato EDT Árbol**](https://drive.google.com/file/d/1cQSJYXBvxW2XPFOfx6gw7OFkJ0CP2Wup/view?usp=sharing)
 * 📂 **Evidencia:** [**Formato PNG EDT Árbol**](https://github.com/user-attachments/assets/a437f41a-7fae-4d0f-807d-5c3cf053723c)
 
