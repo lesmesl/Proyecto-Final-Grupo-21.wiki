@@ -28,7 +28,7 @@
 ✔️ Se definieron **modelos de contexto, dominio, componentes y despliegue**, alineados con el problema de negocio.  
 ✔️ Se documentaron **riesgos, restricciones y esfuerzo estimado**.  
 
-* 📂 **Evidencia:** [**Documento de Visión de Arquitectura**](#)  
+* 📂 **Evidencia:** [**Documento de Visión de Arquitectura**](https://github.com/lesmesl/Proyecto-Final-Grupo-21/wiki/Visi%C3%B3n-de-Arquitectura-%E2%80%90-Proyecto-CCP)  
 * 📂 **Evidencia:** [**Modelo de contexto**](#)
 * 📂 **Evidencia:** [**Modelo de dominio**](#)
 * 📂 **Evidencia:** [**Modelo de componentes**](#)
@@ -38,7 +38,7 @@
 ✔️ Se actualizó el **board del proyecto**, reflejando los avances de la planificación.  
 
 * 📂 **Evidencia:** [**Tablero JIRA actualizado**](#)
-* 📂 **Evidencia:** [**Tablero Projects actualizado**](#)   
+* 📂 **Evidencia:** [**Tablero Projects actualizado**](https://github.com/users/lesmesl/projects/3/views/1)   
 
 ### 🎥 **6. Showcase - Presentación de Avance**  
 ✔️ Se entregó un **video con evidencias del desarrollo de la planificación**.  
