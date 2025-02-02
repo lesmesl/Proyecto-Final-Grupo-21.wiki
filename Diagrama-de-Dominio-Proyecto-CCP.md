@@ -36,10 +36,10 @@ El Producto es la entidad central que representa los artículos que CCP comercia
   * setPrice(float): void → Modifica el precio del producto.
   * checkExpiration(Date): boolean → Verifica si el producto ha caducado.
 * **Relaciones**
-* Un Producto puede estar en múltiples Inventarios (ProductoBodega). (Relación 1:N)
-* Un Producto está asociado a un único Proveedor. (Relación 1:1)
-* Un Producto puede estar en varias Órdenes (ProductoOrden). (Relación 1:N)
-* Un Producto puede formar parte de múltiples Suministros. (Relación 1:N con Suministro)
+  * Un Producto puede estar en múltiples Inventarios (ProductoBodega). (Relación 1:N)
+  * Un Producto está asociado a un único Proveedor. (Relación 1:1)
+  * Un Producto puede estar en varias Órdenes (ProductoOrden). (Relación 1:N)
+  * Un Producto puede formar parte de múltiples Suministros. (Relación 1:N con Suministro)
 
 ### Inventario (ProductoBodega)
 El Inventario representa los productos almacenados en cada bodega, asegurando el control de stock y vencimientos.
