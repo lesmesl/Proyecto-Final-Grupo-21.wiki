@@ -54,6 +54,28 @@ El objetivo de la nueva arquitectura es desarrollar un sistema de apoyo a las á
 * Soporte para dispositivos móviles y web.
 * Debe permitir integración con sistemas existentes de CCP.
 * Debe garantizar escalabilidad para gestionar el crecimiento futuro del negocio.
+* Monitoreo y registro de actividad para detectar anomalías o accesos no autorizados.
+* El sistema debe poder **desplegarse en la nube (AWS o GCP)**.
+* Posible Uso de **contenedores Docker** para facilitar despliegues y gestión del sistema.
+* Posible uso de **Kubernetes o servicios serverless** según los requerimientos de escalabilidad.
+* Infraestructura adaptable en la nube, considerando **AWS o Google Cloud Platform (GCP)**.
+* Automatización del despliegue con CI/CD utilizando GitHub Actions y servicios nativos de la nube como AWS CodeBuild/CodeDeploy o GCP Cloud Build. 
+
+#### 🚀 **Stack Tecnológico Recomendado**
+Para garantizar el cumplimiento de las restricciones tecnológicas, se utilizará el siguiente **stack tecnológico**:
+
+* **📌 Backend**
+  - **Lenguaje y Framework:** Python con Flask.
+  - **Base de Datos:** PostgreSQL o SQLite(por definir).
+  - **API:** RESTful.
+
+### **📌 Frontend**
+  - **Framework:** Angular.
+
+### **📌 Infraestructura**
+  - **Nube:** AWS o Google Cloud Platform (GCP)(por definir).
+  - **Orquestación:** Docker (con posibilidad de Kubernetes en el futuro)(por definir).
+  - **Despliegue Automatizado:** CI/CD con GitHub Actions o AWS o GCP (por definir).
 
 ## 🕒 Esfuerzo Estimado
 
