@@ -3,7 +3,9 @@
 Para los requerimientos de arquitectura del sistema, propuesto para CCP, se identifican las principales entidades y sus relaciones. El sistema cubre compra, almacenamiento, venta, logística y distribución de productos, asegurando un flujo de información preciso y optimizado.
 
 * Diagrama de Dominio 
-* 
+* ![Visión de arquitectura-Modelo de dominio](https://github.com/user-attachments/assets/2b3e3263-4fa2-437a-a87d-a19cbfe90a32)
+* [**Enlace**](https://drive.google.com/file/d/1sjGYfYlT5xUoTMpb2IyEtiFZ9Q0Eblt-/view?usp=sharing)
+
 
 
 ## Clase: Producto
