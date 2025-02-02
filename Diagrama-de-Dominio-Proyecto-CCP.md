@@ -2,6 +2,9 @@
 
 Para los requerimientos de arquitectura del sistema, propuesto para CCP, se identifican las principales entidades y sus relaciones. El sistema cubre compra, almacenamiento, venta, logística y distribución de productos, asegurando un flujo de información preciso y optimizado.
 
+* ![Visión de arquitectura-Modelo de dominio drawio (1)](https://github.com/user-attachments/assets/a905b2b1-c9f8-41f4-8eeb-cab2a72d3980)
+
+
 Las áreas cubiertas incluyen:
 * Gestión de Productos e Inventarios
 * Gestión de Proveedores y Suministro
