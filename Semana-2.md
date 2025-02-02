@@ -10,8 +10,7 @@
 ✔️ Se definieron **objetivos del proyecto, restricciones de negocio y tecnología, y requisitos de calidad**.  
 ✔️ Se registró el **backlog de arquitectura** en la plataforma de gestión seleccionada.  
 
-* 📂 **Evidencia:** [**Hoja de Trabajo de Objetivos,  Restricciones y Requisitos de Calidad - Pagina Wiki**](#) 
-* 📂 **Evidencia:** [**Listado de Historia de Usuario de Arquitectura y del Proyecto CCP- Pagina Wiki**](#) 
+* 📂 **Evidencia:** [**Hoja de Trabajo de Objetivos,  Restricciones y Requisitos de Calidad**](#) 
 * 📂 **Evidencia:** [**Épicas e historias de usuario en JIRA**](#)  
 * 📂 **Evidencia:** [**Backlog de Arquitectura en JIRA**](#)
 
