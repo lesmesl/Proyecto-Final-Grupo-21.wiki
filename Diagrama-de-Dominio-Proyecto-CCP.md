@@ -263,7 +263,7 @@ La Transacción representa el pago de una orden de compra, procesando el monto y
   * processPayment(): void → Ejecuta la lógica de cobro.
   * encryptData(): void → Asegura cifrado de datos (ARQ-006).
   * detectSuspiciousOperation(): Boolean → Opcional. Aplica reglas de detección de fraude para <2 segundos (ARQ-006).
-  * generateSalesReport(): void → Genera un informe financiero (ARQ-007).
+  * generateReport(): void → Genera un informe financiero (ARQ-007).
 * **Relaciones:**
   * 1:1 con Orden (cada orden tiene una transacción asociada).
   * N:1 con Cliente (un cliente puede tener muchas transacciones).
