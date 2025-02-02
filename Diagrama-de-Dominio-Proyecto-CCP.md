@@ -2,21 +2,11 @@
 
 Para los requerimientos de arquitectura del sistema, propuesto para CCP, se identifican las principales entidades y sus relaciones. El sistema cubre compra, almacenamiento, venta, logística y distribución de productos, asegurando un flujo de información preciso y optimizado.
 
-* ![Visión de arquitectura-Modelo de dominio drawio (1)](https://github.com/user-attachments/assets/a905b2b1-c9f8-41f4-8eeb-cab2a72d3980)
+* Diagrama de Dominio 
+* 
 
 
-Las áreas cubiertas incluyen:
-* Gestión de Productos e Inventarios
-* Gestión de Proveedores y Suministro
-* Gestión de Pedidos y Ventas
-* Gestión de Clientes
-* Logística y Transporte
-* Gestión de Transacciones
-
-## Gestión de Productos e Inventarios
-Este módulo gestiona los productos, su almacenamiento en bodegas y la disponibilidad en inventario.
-
-### Producto
+### Clase: Producto
 El Producto es la entidad central que representa los artículos que CCP comercializa y almacena.
 
 * **Atributos**
@@ -34,14 +24,17 @@ El Producto es la entidad central que representa los artículos que CCP comercia
 * **Métodos**
   * getPrice(): float → Obtiene el precio del producto.
   * setPrice(float): void → Modifica el precio del producto.
-  * checkExpiration(Date): boolean → Verifica si el producto ha caducado.
+  * checkExpiration(Date): boolean → Verifica si el producto ha caducado con base en la usefulLife o la fecha de vencimiento almacenada en el inventario.
+  * calculateTaxedPrice(): Float → Retorna el price + tax (aplica la lógica de impuestos).
+  * generatePurchaseRecommendation(historicalData: List<...>): Int → Opcional. Calcula una recomendación de cuántas unidades adquirir (según ARQ-001 y ARQ-002, puede ayudar a la optimización de compras).
 * **Relaciones**
-  * Un Producto puede estar en múltiples Inventarios (ProductoBodega). (Relación 1:N)
-  * Un Producto está asociado a un único Proveedor. (Relación 1:1)
-  * Un Producto puede estar en varias Órdenes (ProductoOrden). (Relación 1:N)
-  * Un Producto puede formar parte de múltiples Suministros. (Relación 1:N con Suministro)
+  * 1:1 con Proveedor (un Producto está asociado a un único Proveedor).
+  * 1:N con ProductoBodega (múltiples registros de inventario para distintas bodegas).
+  * 1:N con ProductoOrden (un Producto puede estar en múltiples Órdenes).
+  * 1:N con Suministro (un Producto puede formar parte de múltiples suministros).
 
-### Inventario (ProductoBodega)
+
+### Clase: Inventario(ProductoBodega)
 El Inventario representa los productos almacenados en cada bodega, asegurando el control de stock y vencimientos.
 
 * **Atributos**
@@ -55,12 +48,15 @@ El Inventario representa los productos almacenados en cada bodega, asegurando el
   * updateExpiration(newDate: Date): void → Modifica la fecha de vencimiento.
   * stock(quantity, expirationDate): void → Agrega nuevas unidades con su fecha de expiración.
   * generateReport(): void → Genera un informe detallado sobre el inventario.
-* **Relaciones**
-  * Cada Inventario pertenece a una Bodega. (Relación N:1 con Bodega)
-  * Cada Inventario tiene un Producto asociado. (Relación 1:1 con Producto)
-  * Cada Inventario puede provenir de un Suministro específico. (Relación 1:N con Suministro)
+  * isAvailable(qtyRequested: Int): Boolean → Verifica si hay stock suficiente para atender un pedido.
+  * reserveStock(qty: Int): void → Reserva stock, útil para evitar conflictos al momento de armar pedidos (cumple parte del objetivo de “actualización en tiempo real” de ARQ-002).
 
-## Bodega
+* **Relaciones**
+  * N:1 con Bodega (cada registro de inventario pertenece a una bodega).
+  * 1:1 con Producto (refiere al mismo producto con distinto stock por bodega).
+  * N:1 con Suministro (un suministro puede alimentar varios inventarios en distintas bodegas).
+
+## Clase: Bodega
 La Bodega almacena los productos antes de ser distribuidos a los clientes.
 
 * **Atributos**
@@ -70,17 +66,16 @@ La Bodega almacena los productos antes de ser distribuidos a los clientes.
   * type (enum): Tipo de bodega (ej., perecederos, no perecederos).
   * capacity (string): Capacidad de almacenamiento.
 * **Métodos**
-  * getAvailableCapacity(): int → Obtiene la capacidad disponible.
-  * addInventory(prod: Producto, qty: int, expDate?: Date): void → Agrega productos al inventario.
-  * removeInventory(prod: Producto, qty: int): void → Retira productos del inventario.
+  * getAvailableCapacity(): Int → Retorna cuántas unidades o volumen queda disponible (puede restar la suma
+  * de quantity de Inventario ).
+  * addInventory(prod: Producto, qty: Int, expDate: Date): void
+  * removeInventory(prod: Producto, qty: Int): void
+  * checkOverCapacity(): Boolean → Verifica si se superó la capacidad de la bodega.
 * **Relaciones**
-* Una Bodega puede contener múltiples Inventarios. (Relación 1:N con Inventario)
-* Una Bodega puede estar asociada con múltiples Rutas de distribución. (Relación 1:N con Ruta)
+  * 1:N con Inventario .
+  * 1:N con Ruta (las Rutas pueden originarse o pasar por múltiples bodegas para recoger producto).
 
-## Gestión de Proveedores y Suministro
-Este módulo gestiona los proveedores y el abastecimiento de productos.
-
-### Suministro (ProductoProveedor)
+### Clase: Suministro (ProductoProveedor)
 Representa la adquisición de productos a los proveedores.
 
 * **Atributos**
@@ -94,12 +89,15 @@ Representa la adquisición de productos a los proveedores.
 * **Métodos**
   * calculateTotal(): float → Calcula el total del suministro.
   * calculateTaxes(): float → Calcula los impuestos aplicables.
+  * generateSuministroReport(): void → Genera un reporte de la orden de suministro (cantidades, fechas, impuestos, etc.).
+  * applyOptimizationRules(): void → Opcional. Aplica alguna lógica de optimización de compra según proyecciones (puede vincularse con ARQ-001: “cantidades óptimas de compra”).
 * **Relaciones**
-  * Cada Suministro se asocia a un único Proveedor. (Relación 1:1 con Proveedor)
-  * Cada Suministro puede estar asociado a múltiples Inventarios. (Relación 1:N con Inventario)
-  * Un Suministro puede estar asociado a varios Productos. (Relación 1:N con Producto)
+  * 1:1 con Proveedor (un suministro se gestiona con un Proveedor específico).
+  * 1:N con Inventario (un mismo Suministro puede alimentar múltiples bodegas).
+  * 1:N con Producto (puede contener varios productos si se modela más “multi-producto”, o 1:1 si es un Suministro para un producto puntual).
 
-### Proveedor
+
+### Clase: Proveedor
 Registra a los fabricantes o distribuidores de los productos.
 
 * **Atributos**
@@ -109,15 +107,14 @@ Registra a los fabricantes o distribuidores de los productos.
   * telephone (string)
   * email (string)
 * **Métodos**
-  * create_purchase_order(suministroId): void
+  * createPurchaseOrder(suministroId: UUID): void → Genera la orden de compra hacia el proveedor.
+  * validateLegalConditions(country: String): Boolean → Verifica condiciones legales/tributarias específicas por país (de acuerdo con la épica de compras internacionales).
+  * negotiateContract(…): void → Opcional. Representa la negociación de condiciones de compra (volúmenes, descuentos, etc.).
 * **Relaciones**
-  * Un Proveedor puede suministrar múltiples Productos. (Relación 1:N con Producto)
-  * Un Proveedor puede gestionar múltiples Suministros. (Relación 1:N con Suministro)
+  * 1:N con Producto (un proveedor puede proveer varios productos).
+  * 1:N con Suministro (varios suministros a lo largo del tiempo).
 
-## Gestión de Pedidos y Ventas
-Este módulo gestiona las órdenes de compra y las ventas.
-
-### Orden
+### Clase: Orden
 Registra los pedidos realizados por los clientes.
 
 * **Atributos**
@@ -125,24 +122,27 @@ Registra los pedidos realizados por los clientes.
   * clientId (UUID)
   * sellerId (UUID)
   * dateOrder (datetime)
-  * state (enumOrdenState) (Pendiente, EnProceso, Entregado)
+  * state (enumOrdenState) (PENDIENTE, EN_PROCESO, CANCELADO)
   * total (float)
   * routeId (UUID)
   * deliverDate (timestamp)
   * scheduledDate (timestamp)
 * **Métodos**
-  * addProduct(prod: Producto, qty: int): void
+  * addProduct(prod: Producto, qty: Int): void
   * removeProduct(prod: Producto): void
-  * calculateTotal(): float
-  * changeState(newState: enum): void
-* **Relaciones**
-  * Cada Orden es realizada por un Cliente. (Relación N:1 con Cliente)
-  * Cada Orden es gestionada por un Vendedor. (Relación N:1 con Vendedor)
-  * Cada Orden puede contener múltiples Productos. (Relación 1:N con ProductoOrden)
-  * Cada Orden está asociada a una Ruta de entrega. (Relación 1:1 con Ruta)
-  * Cada Orden puede estar asociada a una única Transacción. (Relación 1:1 con Transacción)
+  * calculateTotal(): Float → Recalcula el total con base en los productos (ProductoOrden).
+  * changeState(newState: EnumOrdenState): void
+  * reserveInventory(): void → Importante. Llama a los Inventarios correspondientes para reservar stock en tiempo real (coherente con ARQ-002).
+  * assignRoute(r: Ruta): void → Asigna la ruta de entrega cuando la orden está aprobada y se conocen las bodegas de origen.
 
-### ProductoOrden
+* **Relaciones**
+  * N:1 con Cliente (cada orden pertenece a un cliente).
+  * N:1 con Vendedor (un vendedor maneja varias órdenes).
+  * 1:N con ProductoOrden (detalle de productos de la orden).
+  * 1:1 con Ruta (cada orden tendrá su ruta de entrega).
+  * 1:1 con Transaccion (cada orden generará una transacción de pago).
+
+### Clase: ProductoOrden
 Vincula un Producto con una Orden específica.
 
 * **Atributos**
@@ -150,12 +150,14 @@ Vincula un Producto con una Orden específica.
   * orderId (UUID)
   * quantity (int)
 * **Métodos**
-  * setQuantity(qty: int): void
+  * setQuantity(qty: Int): void
+  * getSubtotal(): Float → Devuelve el subtotal para esta línea (producto * cantidad).
+  * checkStockAvailability(): Boolean → Valida si hay stock suficiente (puede invocar lógicas de Inventario).
 * **Relaciones**
-  * Cada ProductoOrden pertenece a una única Orden. (Relación N:1 con Orden)
-  * Cada ProductoOrden está vinculado a un único Producto. (Relación N:1 con Producto)
+  * N:1 con Orden. Cada ProductoOrden pertenece a una única Orden. 
+  * N:1 con Producto. Cada ProductoOrden está vinculado a un único Producto. 
 
-### Vendedor
+### Clase: Vendedor
 Entidad que representa a los comerciales o agentes de venta de CCP, responsables de la captación de clientes y la gestión de órdenes.
 
 * **Atributos**
@@ -166,51 +168,51 @@ Entidad que representa a los comerciales o agentes de venta de CCP, responsables
   * email (string) → Correo electrónico del vendedor.
   * clients (list<Cliente>) → Lista de clientes asignados.
 * **Métodos**
-  * assignClient(c: Cliente): void → Asigna un cliente al vendedor.
-  * createOrder(o: Orden): void → Crea una orden de compra en nombre de un cliente.
-  * generateReport(): void → Genera un informe de ventas con las órdenes gestionadas.
+  * assignClient(c: Cliente): void
+  * createOrder(o: Orden): void
+  * generateReport(): void → Genera un informe de ventas.
+  * checkRealTimeInventory(prod: Producto): Int → Opcional. Consulta disponibilidad en Inventario (cumple la idea de saber stock antes de cerrar el pedido, ARQ-002).
 * **Relaciones:**
-  * Un Vendedor puede gestionar múltiples Órdenes. (Relación 1:N con Orden)
-  * Un Vendedor puede estar asignado a múltiples Clientes. (Relación 1:N con Cliente)
+  * 1:N con Orden (varias órdenes manejadas por un vendedor).
+  * 1:N con Cliente (varios clientes asignados).
 
-## Logística y Transporte
-Gestiona la distribución y entrega de productos.
-
-### Ruta
+### Clase: Ruta
 Planifica y optimiza las entregas.
 
 * **Atributos**
   * id (UUID)
   * transportId (UUID)
-  * stops (list<str>)
-  * estado (Enum)
-  * etd (datetime)
-
+  * stops (list<str>)(o una clase/entidad para representar paradas con lat/long).
+  * estado (Enum)(PLANIFICADA, EN_CURSO, FINALIZADA, etc.)
+  * etd (datetime)(hora estimada de salida)
 * **Métodos**
-  * optimizeRoute(): void
-  * trackTruck(): void
-
+  * optimizeRoute(): void → Aplica un algoritmo de optimización de rutas (ARQ-003: <5 segundos).
+  * trackTruck(): void → Devuelve posición actual del camión (vía GPS).
+  * calculateETA(): DateTime → Calcula la hora estimada de llegada.
+  * updateStop(stop: String): void → Registra la llegada/salida en cada parada
 **Relaciones**
-  * Una Ruta está asociada a un único Medio de Transporte. (Relación 1:1 con Medio Transporte)
-  * Una Ruta está asociada a una Orden. (Relación 1:1 con Orden)
-  * Una Ruta puede tener múltiples paradas. (Relación 1:N con ubicaciones en el trayecto)
+  * 1:1 con MedioTransporte (un camión/vehículo asignado).
+  * 1:1 con Orden (una ruta específica para la orden, aunque en la práctica podría ser 1:N si un solo camión lleva
+  * varias órdenes).
+  * 1:N con “Parada” (si se modela cada “stop” como una entidad detallada con lat/long).
 
-### Medio Transporte
+### Clase: Medio Transporte
 Representa los camiones que realizan los envíos.
 
 * **Atributos**
   * id (UUID)
   * plate (string)
-  * stops (list<string>)
+  * stops (list<string>)(puede duplicar lo de la Ruta , pero a veces se maneja en la clase Ruta)
   * capacidad (int)
 * **Métodos**
   * assignDriver(d: Conductor): void
-  * updateLocation(loc: string): void
+  * updateLocation(location: String): void → Permite reportar la ubicación en tiempo real (ARQ-005).
+  * checkCapacityAvailability(qty: Int): Boolean → Verifica si el camión soporta esa cantidad de producto
 * **Relaciones**
-  * Cada Medio Transporte tiene un Conductor asignado. (Relación 1:1 con Conductor)
-  * Cada Medio Transporte puede gestionar múltiples Rutas. (Relación 1:N con Ruta)
+  * 1:1 con Conductor. Cada Medio Transporte tiene un Conductor asignado
+  * 1:N con Ruta (un medio de transporte puede cubrir varias rutas en diferentes momentos).
 
-### Conductor
+### clase: Conductor
 Encargado de la entrega de los productos.
 
 * **Atributos**
@@ -220,18 +222,20 @@ Encargado de la entrega de los productos.
   * routeId (UUID)
 * **Métodos**
   * startDelivery(r: Ruta): void
-  * callDriver(): void
+  * callDriver(): void → Para notificar al conductor de algún evento.
+  * reportIncident(description: String): void → Opcional. Notifica siniestros o problemas.
 **Relaciones**
-  * Un Conductor puede manejar un único Medio Transporte a la vez. (Relación 1:1 con Medio Transporte)
-  * Un Conductor está asignado a una única Ruta por entrega. (Relación 1:1 con Ruta)
+  * 1:1 con MedioTransporte (el conductor asignado).
+  * 1:1 con Ruta (una ruta en ejecución).
 
-## Gestión de Clientes
+
+## Clase: Cliente
 El Cliente representa los negocios o establecimientos que compran productos a CCP. Pueden ser supermercados, autoservicios, tiendas de barrio u otras entidades comerciales.
 
 * **Atributos**
   * id (UUID) → Identificador único del cliente.
   * name (string) → Nombre del cliente (puede ser el nombre del negocio).
-  * type (enumTypeClient) → Tipo de cliente (Tienda, Mayorista, Autoservicio, Supermercado).
+  * type (enumTypeClient) → Tipo de cliente (TIENDA, MAYORISTA, AUTOSERVICIO, SUPERMERCADO, etc.)
   * address (string) → Dirección donde se encuentra el cliente.
   * telephone (string) → Número de contacto.
   * email (string) → Correo electrónico registrado para notificaciones.
@@ -239,32 +243,32 @@ El Cliente representa los negocios o establecimientos que compran productos a CC
 * **Métodos**
   * placeOrder(o: Orden): void → Permite al cliente realizar un pedido.
   * updateContact(tel, em): void → Permite modificar el número de contacto y el correo electrónico.
+  * checkOrderStatus(orderId: UUID): EnumOrdenState → Consulta estado de la orden.
 * **Relaciones:**
-  * Un Cliente puede realizar múltiples Órdenes. (Relación 1:N con Orden)
-  * Un Cliente puede estar asignado a un único Vendedor. (Relación N:1 con Vendedor)
-  * Un Cliente puede tener múltiples Transacciones asociadas. (Relación 1:N con Transacción)
+  * 1:N con Orden .
+  * N:1 con Vendedor (un cliente puede estar asignado a un vendedor).
+  * 1:N con Transaccion (un cliente puede generar varias transacciones).
 
-## Gestión de Transacciones
-Este módulo administra los pagos y transacciones financieras realizadas en el sistema.
-
-### Transacción
+### Clase: Transacción
 La Transacción representa el pago de una orden de compra, procesando el monto y la forma de pago.
 
 * **Atributos**
   * id (UUID) → Identificador único de la transacción.
   * monto (float) → Valor total de la transacción.
-  * paymentMethod (enumPaymentMethod) → Método de pago (crédito, débito, efectivo).
-  * estado (Enum) → Estado de la transacción (Pendiente, Procesado, Fallido).
-  * cifrado (bool) → Indica si los datos financieros están cifrados.
+  * paymentMethod (enumPaymentMethod) → Método de pago (CREDITO, DEBITO, EFECTIVO, etc.).
+  * estado (Enum) → Estado de la transacción (PENDIENTE, PROCESADO, FALLIDO).
+  * cifrado (bool) → Indica si se aplica cifrado de extremo a extremo.
   * fecha (datetime) → Fecha y hora en la que se realizó la transacción.
   * orderId (UUID) → Relación con la orden de compra asociada.
 * **Métodos**
-  * processPayment(): void → Ejecuta el pago de la transacción.
-  * encryptData(): void → Cifra los datos financieros para seguridad.
-  * generateSalesReport(): void → Genera un informe financiero.
+  * processPayment(): void → Ejecuta la lógica de cobro.
+  * encryptData(): void → Asegura cifrado de datos (ARQ-006).
+  * detectSuspiciousOperation(): Boolean → Opcional. Aplica reglas de detección de fraude para <2 segundos (ARQ-006).
+  * generateSalesReport(): void → Genera un informe financiero (ARQ-007).
 * **Relaciones:**
-  * Una Transacción está asociada a una Orden de compra.(Relación 1:1 con Orden)
-  * Un Cliente puede tener múltiples Transacciones. (Relación 1:N con Cliente)
+  * 1:1 con Orden (cada orden tiene una transacción asociada).
+  * N:1 con Cliente (un cliente puede tener muchas transacciones).
+
 
 
 
