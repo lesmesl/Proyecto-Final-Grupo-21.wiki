@@ -6,7 +6,7 @@ Para los requerimientos de arquitectura del sistema, propuesto para CCP, se iden
 * 
 
 
-### Clase: Producto
+## Clase: Producto
 El Producto es la entidad central que representa los artículos que CCP comercializa y almacena.
 
 * **Atributos**
@@ -34,7 +34,7 @@ El Producto es la entidad central que representa los artículos que CCP comercia
   * 1:N con Suministro (un Producto puede formar parte de múltiples suministros).
 
 
-### Clase: Inventario(ProductoBodega)
+## Clase: Inventario(ProductoBodega)
 El Inventario representa los productos almacenados en cada bodega, asegurando el control de stock y vencimientos.
 
 * **Atributos**
@@ -50,7 +50,6 @@ El Inventario representa los productos almacenados en cada bodega, asegurando el
   * generateReport(): void → Genera un informe detallado sobre el inventario.
   * isAvailable(qtyRequested: Int): Boolean → Verifica si hay stock suficiente para atender un pedido.
   * reserveStock(qty: Int): void → Reserva stock, útil para evitar conflictos al momento de armar pedidos (cumple parte del objetivo de “actualización en tiempo real” de ARQ-002).
-
 * **Relaciones**
   * N:1 con Bodega (cada registro de inventario pertenece a una bodega).
   * 1:1 con Producto (refiere al mismo producto con distinto stock por bodega).
@@ -75,7 +74,7 @@ La Bodega almacena los productos antes de ser distribuidos a los clientes.
   * 1:N con Inventario .
   * 1:N con Ruta (las Rutas pueden originarse o pasar por múltiples bodegas para recoger producto).
 
-### Clase: Suministro (ProductoProveedor)
+## Clase: Suministro (ProductoProveedor)
 Representa la adquisición de productos a los proveedores.
 
 * **Atributos**
@@ -96,8 +95,7 @@ Representa la adquisición de productos a los proveedores.
   * 1:N con Inventario (un mismo Suministro puede alimentar múltiples bodegas).
   * 1:N con Producto (puede contener varios productos si se modela más “multi-producto”, o 1:1 si es un Suministro para un producto puntual).
 
-
-### Clase: Proveedor
+## Clase: Proveedor
 Registra a los fabricantes o distribuidores de los productos.
 
 * **Atributos**
@@ -114,7 +112,7 @@ Registra a los fabricantes o distribuidores de los productos.
   * 1:N con Producto (un proveedor puede proveer varios productos).
   * 1:N con Suministro (varios suministros a lo largo del tiempo).
 
-### Clase: Orden
+## Clase: Orden
 Registra los pedidos realizados por los clientes.
 
 * **Atributos**
@@ -134,7 +132,6 @@ Registra los pedidos realizados por los clientes.
   * changeState(newState: EnumOrdenState): void
   * reserveInventory(): void → Importante. Llama a los Inventarios correspondientes para reservar stock en tiempo real (coherente con ARQ-002).
   * assignRoute(r: Ruta): void → Asigna la ruta de entrega cuando la orden está aprobada y se conocen las bodegas de origen.
-
 * **Relaciones**
   * N:1 con Cliente (cada orden pertenece a un cliente).
   * N:1 con Vendedor (un vendedor maneja varias órdenes).
@@ -142,7 +139,7 @@ Registra los pedidos realizados por los clientes.
   * 1:1 con Ruta (cada orden tendrá su ruta de entrega).
   * 1:1 con Transaccion (cada orden generará una transacción de pago).
 
-### Clase: ProductoOrden
+## Clase: ProductoOrden
 Vincula un Producto con una Orden específica.
 
 * **Atributos**
@@ -157,7 +154,7 @@ Vincula un Producto con una Orden específica.
   * N:1 con Orden. Cada ProductoOrden pertenece a una única Orden. 
   * N:1 con Producto. Cada ProductoOrden está vinculado a un único Producto. 
 
-### Clase: Vendedor
+## Clase: Vendedor
 Entidad que representa a los comerciales o agentes de venta de CCP, responsables de la captación de clientes y la gestión de órdenes.
 
 * **Atributos**
@@ -176,7 +173,7 @@ Entidad que representa a los comerciales o agentes de venta de CCP, responsables
   * 1:N con Orden (varias órdenes manejadas por un vendedor).
   * 1:N con Cliente (varios clientes asignados).
 
-### Clase: Ruta
+## Clase: Ruta
 Planifica y optimiza las entregas.
 
 * **Atributos**
@@ -196,7 +193,7 @@ Planifica y optimiza las entregas.
   * varias órdenes).
   * 1:N con “Parada” (si se modela cada “stop” como una entidad detallada con lat/long).
 
-### Clase: Medio Transporte
+## Clase: Medio Transporte
 Representa los camiones que realizan los envíos.
 
 * **Atributos**
@@ -212,7 +209,7 @@ Representa los camiones que realizan los envíos.
   * 1:1 con Conductor. Cada Medio Transporte tiene un Conductor asignado
   * 1:N con Ruta (un medio de transporte puede cubrir varias rutas en diferentes momentos).
 
-### clase: Conductor
+## Clase: Conductor
 Encargado de la entrega de los productos.
 
 * **Atributos**
@@ -249,7 +246,7 @@ El Cliente representa los negocios o establecimientos que compran productos a CC
   * N:1 con Vendedor (un cliente puede estar asignado a un vendedor).
   * 1:N con Transaccion (un cliente puede generar varias transacciones).
 
-### Clase: Transacción
+## Clase: Transacción
 La Transacción representa el pago de una orden de compra, procesando el monto y la forma de pago.
 
 * **Atributos**
