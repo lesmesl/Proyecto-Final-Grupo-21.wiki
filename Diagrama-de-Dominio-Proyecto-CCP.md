@@ -189,10 +189,9 @@ Planifica y optimiza las entregas.
   * trackTruck(): void → Devuelve posición actual del camión (vía GPS).
   * calculateETA(): DateTime → Calcula la hora estimada de llegada.
   * updateStop(stop: String): void → Registra la llegada/salida en cada parada
-**Relaciones**
+* **Relaciones**
   * 1:1 con MedioTransporte (un camión/vehículo asignado).
-  * 1:1 con Orden (una ruta específica para la orden, aunque en la práctica podría ser 1:N si un solo camión lleva
-  * varias órdenes).
+  * 1:1 con Orden (una ruta específica para la orden, aunque en la práctica podría ser 1:N si un solo camión lleva varias órdenes).
   * 1:N con “Parada” (si se modela cada “stop” como una entidad detallada con lat/long).
 
 ## Clase: Medio Transporte
@@ -223,7 +222,7 @@ Encargado de la entrega de los productos.
   * startDelivery(r: Ruta): void
   * callDriver(): void → Para notificar al conductor de algún evento.
   * reportIncident(description: String): void → Opcional. Notifica siniestros o problemas.
-**Relaciones**
+* **Relaciones**
   * 1:1 con MedioTransporte (el conductor asignado).
   * 1:1 con Ruta (una ruta en ejecución).
 
