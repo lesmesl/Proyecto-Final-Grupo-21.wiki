@@ -4,7 +4,7 @@ Para los requerimientos de arquitectura del sistema, propuesto para CCP, se iden
 
 * Diagrama de Dominio 
 * ![Visión de arquitectura-Modelo de dominio](https://github.com/user-attachments/assets/bb97264e-bfd4-4718-a1c3-3386c303aed4)
-* [**Enlace**](https://github.com/user-attachments/assets/2b3e3263-4fa2-437a-a87d-a19cbfe90a32)
+* [**Enlace**](https://github.com/user-attachments/assets/bb97264e-bfd4-4718-a1c3-3386c303aed4)
 * [**PDF Vistas de Arquitectura**](https://github.com/user-attachments/files/18635571/MISW4501-ProyectoFinal-Grupo.21-Vistas.de.Arquitectura.-.Modelos.pdf) 
 
 
