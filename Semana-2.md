@@ -24,14 +24,15 @@
 ✔️ Se documentaron **riesgos, restricciones y esfuerzo estimado**.  
 
 * 📂 **Evidencia:** [**Documento de Visión de Arquitectura**](https://github.com/lesmesl/Proyecto-Final-Grupo-21/wiki/Visi%C3%B3n-de-Arquitectura-%E2%80%90-Proyecto-CCP)  
+* 📂 **Evidencia:** [**PDF Vistas de Arquitectura**]() 
 * 📂 **Evidencia:** [**Modelo de contexto**](https://github.com/user-attachments/assets/42877a51-0ef0-482d-b69e-f4dfbc7b2b59)
 * 📂 **Evidencia:** [**Explicación de Modelo de Contexto**](https://github.com/lesmesl/Proyecto-Final-Grupo-21/wiki/Diagrama-de-Contexto-Proyecto-CCP)
 * 📂 **Evidencia:** [**Modelo de dominio**](https://github.com/user-attachments/assets/1c00b436-3a53-4922-b554-5ac933240c04)
 * 📂 **Evidencia:** [**Explicación de Modelo de dominio**](https://github.com/lesmesl/Proyecto-Final-Grupo-21/wiki/Diagrama-de-Dominio-Proyecto-CCP)
 * 📂 **Evidencia:** [**Modelo de componentes**](https://github.com/user-attachments/assets/e198fbc3-aa85-4b06-a85c-f73bf2b7e0aa)
 * 📂 **Evidencia:** [**Explicación de Modelo de Componentes**](https://github.com/lesmesl/Proyecto-Final-Grupo-21/wiki/Diagrama-de-Componentes-de-Proyecto-CCP)
-* 📂 **Evidencia:** [**Modelo de despliegue**]()
-* 📂 **Evidencia:** [**Explicación de Modelo de Despliegue**]()
+* 📂 **Evidencia:** [**Modelo de despliegue**](https://github.com/user-attachments/assets/e81fe895-f86e-40e5-bd90-410ff9682952)
+* 📂 **Evidencia:** [**Explicación de Modelo de Despliegue**](https://github.com/lesmesl/Proyecto-Final-Grupo-21/wiki/Diagrama-de-Despliegue-Proyecto-CCP)
 
 ### 📊 **5. Actualización del Tablero - Board del Proyecto**  
 ✔️ Se actualizó el **board del proyecto**, reflejando los avances de la planificación.  
