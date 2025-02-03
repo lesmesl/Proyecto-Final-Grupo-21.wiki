@@ -38,7 +38,7 @@
 ### 📊 **5. Actualización del Tablero - Board del Proyecto**  
 ✔️ Se actualizó el **board del proyecto**, reflejando los avances de la planificación.  
 
-* 📂 **Evidencia:** [**Tablero JIRA actualizado**](#)
+* 📂 **Evidencia:** [**Tablero JIRA actualizado**](https://proyecto-final-grupo-21-andes.atlassian.net/jira/software/projects/PFG2/boards/1/backlog)
 * 📂 **Evidencia:** [**Tablero Projects actualizado**](https://github.com/users/lesmesl/projects/3/views/1)   
 
 ### 🎥 **6. Showcase - Presentación de Avance**  
