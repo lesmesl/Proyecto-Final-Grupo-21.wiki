@@ -6,6 +6,7 @@ El diagrama de componentes del **Sistema Integrado de Gestión CCP** describe la
 * **Diagrama de Componente**s
 * ![Visión de arquitectura-Diagrama de Componentes](https://github.com/user-attachments/assets/6c0559de-2a8f-4b2b-8540-c01af9f6d5bf)
 * [**Enlace**](https://github.com/user-attachments/assets/6c0559de-2a8f-4b2b-8540-c01af9f6d5bf) 
+* [**PDF Vistas de Arquitectura**](https://github.com/user-attachments/files/18635571/MISW4501-ProyectoFinal-Grupo.21-Vistas.de.Arquitectura.-.Modelos.pdf) 
 
 La arquitectura sigue un **modelo multicapa**, separando las responsabilidades en los siguientes niveles:
 - **Nivel de Presentación**: Interfaces de usuario.
