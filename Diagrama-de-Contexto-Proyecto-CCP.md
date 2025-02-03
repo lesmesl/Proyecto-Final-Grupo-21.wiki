@@ -56,8 +56,8 @@ Los actores representados en el diagrama desempeñan un papel fundamental en el 
 El **Sistema Integrado de Gestión CCP** se interconecta con plataformas externas para garantizar una operación eficiente y alineada con las mejores prácticas tecnológicas.
 
 ### **Sistema de Pagos**
-* ** Funcionalidad:** Procesamiento seguro y eficiente de transacciones financieras.  
-* ** Interacción con el sistema:**   
+* **Funcionalidad:** Procesamiento seguro y eficiente de transacciones financieras.  
+* **Interacción con el sistema:**   
   - Procesamiento de pagos electrónicos y transferencias bancarias.
   - Gestión de facturación.
   - Autenticación y prevención de fraudes financieros.
