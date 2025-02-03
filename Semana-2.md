@@ -28,8 +28,10 @@
 * 📂 **Evidencia:** [**Explicación de Modelo de Contexto**](https://github.com/lesmesl/Proyecto-Final-Grupo-21/wiki/Diagrama-de-Contexto-Proyecto-CCP)
 * 📂 **Evidencia:** [**Modelo de dominio**](https://github.com/user-attachments/assets/1c00b436-3a53-4922-b554-5ac933240c04)
 * 📂 **Evidencia:** [**Explicación de Modelo de dominio**](https://github.com/lesmesl/Proyecto-Final-Grupo-21/wiki/Diagrama-de-Dominio-Proyecto-CCP)
-* 📂 **Evidencia:** [**Modelo de componentes**](#)
-* 📂 **Evidencia:** [**Modelo de despliegue**](#)
+* 📂 **Evidencia:** [**Modelo de componentes**](https://github.com/user-attachments/assets/e198fbc3-aa85-4b06-a85c-f73bf2b7e0aa)
+* 📂 **Evidencia:** [**Explicación de Modelo de Componentes**]()
+* 📂 **Evidencia:** [**Modelo de despliegue**]()
+* 📂 **Evidencia:** [**Explicación de Modelo de Despliegue**]()
 
 ### 📊 **5. Actualización del Tablero - Board del Proyecto**  
 ✔️ Se actualizó el **board del proyecto**, reflejando los avances de la planificación.  
