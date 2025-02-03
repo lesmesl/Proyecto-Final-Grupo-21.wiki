@@ -17,7 +17,8 @@
 ### 🔍 **3. Estrategia de Pruebas**  
 ✔️ Se establecieron los **componentes a probar, alcance de pruebas y tipos de pruebas (unitarias, rendimiento, seguridad, usabilidad, etc.)**.  
 
-* 📂 **Evidencia:**[**Documento de Estrategia de Pruebas**](https://github.com/user-attachments/files/18632133/Estrategia.de.pruebas.grupo.21.pdf)
+* 📂 **Evidencia:**[**Documento de Estrategia de Pruebas**](https://github.com/user-attachments/files/18635490/Estrategia.de.pruebas.grupo.21.pdf)
+
 
 ### 🏛️ **4. Visión de Arquitectura**  
 ✔️ Se definieron **modelos de contexto, dominio, componentes y despliegue**, alineados con el problema de negocio.  
