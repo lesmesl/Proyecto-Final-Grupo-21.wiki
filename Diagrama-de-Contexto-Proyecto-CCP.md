@@ -4,7 +4,7 @@ Durante el desarrollo de arquitectura propuesta, se define el diagrama de contex
 
 * Diagrama de Contexto
 * ![Visión de arquitectura-Diagrama de contexto](https://github.com/user-attachments/assets/0e62c937-ddae-4a9a-be23-7cf17305c1b6)
-* [**Enlace:**](https://github.com/user-attachments/assets/bd7cabf3-8bdb-4c48-ad9d-27e6f96733d9)
+* [**Enlace:**](https://github.com/user-attachments/assets/0e62c937-ddae-4a9a-be23-7cf17305c1b6)
 * [**PDF Vistas de Arquitectura**](https://github.com/user-attachments/files/18635571/MISW4501-ProyectoFinal-Grupo.21-Vistas.de.Arquitectura.-.Modelos.pdf) 
 
 ## Actores Principales y su Interacción con el Sistema**
