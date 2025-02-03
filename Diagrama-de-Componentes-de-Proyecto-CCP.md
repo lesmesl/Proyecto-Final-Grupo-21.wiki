@@ -3,6 +3,10 @@
 De acuerdo a la visión planteada, visión 
 El diagrama de componentes del **Sistema Integrado de Gestión CCP** describe la estructura modular del sistema, organizando los componentes en **niveles funcionales** que garantizan **seguridad, escalabilidad y eficiencia operativa**. 
 
+* **Diagrama de Componente**s
+* ![Visión de arquitectura-Diagrama de Componentes](https://github.com/user-attachments/assets/6c0559de-2a8f-4b2b-8540-c01af9f6d5bf)
+* [**Enlace**](https://github.com/user-attachments/assets/6c0559de-2a8f-4b2b-8540-c01af9f6d5bf) 
+
 La arquitectura sigue un **modelo multicapa**, separando las responsabilidades en los siguientes niveles:
 - **Nivel de Presentación**: Interfaces de usuario.
 - **Nivel de Intermediación**: Seguridad y gestión de accesos.
