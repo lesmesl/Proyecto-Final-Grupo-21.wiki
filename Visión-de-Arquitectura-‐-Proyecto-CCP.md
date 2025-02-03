@@ -128,10 +128,23 @@ Dado que CCP ha definido un equipo de **4 arquitectos y 4 desarrolladores**, el 
 
 
 ## 🏗️ **Modelos de Arquitectura**
-1. 🔍 Modelo de Contexto
-1. 📌 Modelo de Dominio
-1. 🛠️ Modelo de Componentes
-1. 🌍 Modelo de Despliegue
+* 📂 **Evidencia:** [**PDF Vistas de Arquitectura**](https://github.com/user-attachments/files/18635571/MISW4501-ProyectoFinal-Grupo.21-Vistas.de.Arquitectura.-.Modelos.pdf) 
+### 🔍 **Modelo de Contexto**
+* ![**Modelo de contexto**](https://github.com/user-attachments/assets/0e62c937-ddae-4a9a-be23-7cf17305c1b6)
+* 📂 **Evidencia:** [**Modelo de contexto**](https://github.com/user-attachments/assets/0e62c937-ddae-4a9a-be23-7cf17305c1b6)
+* 📂 **Evidencia:** [**Explicación de Modelo de Contexto**](https://github.com/lesmesl/Proyecto-Final-Grupo-21/wiki/Diagrama-de-Contexto-Proyecto-CCP)
+### 📌**Modelo de Dominio**
+* ![**Modelo de dominio**](https://github.com/user-attachments/assets/bb97264e-bfd4-4718-a1c3-3386c303aed4)
+* 📂 **Evidencia:** [**Modelo de dominio**](https://github.com/user-attachments/assets/bb97264e-bfd4-4718-a1c3-3386c303aed4)
+* 📂 **Evidencia:** [**Explicación de Modelo de dominio**](https://github.com/lesmesl/Proyecto-Final-Grupo-21/wiki/Diagrama-de-Dominio-Proyecto-CCP)
+### 🛠️ **Modelo de Componentes**
+* ![**Modelo de componentes**](https://github.com/user-attachments/assets/f663ff44-9cee-41e4-ba44-2bdae540651c)
+* 📂 **Evidencia:** [**Modelo de componentes**](https://github.com/user-attachments/assets/f663ff44-9cee-41e4-ba44-2bdae540651c)
+* 📂 **Evidencia:** [**Explicación de Modelo de Componentes**](https://github.com/lesmesl/Proyecto-Final-Grupo-21/wiki/Diagrama-de-Componentes-de-Proyecto-CCP)
+### 🌍 **Modelo de Despliegue**
+* ![**Modelo de despliegue**](https://github.com/user-attachments/assets/2c2ec8ad-eacc-4d2b-9be4-acc78dc1d7ef)
+* 📂 **Evidencia:** [**Modelo de despliegue**](https://github.com/user-attachments/assets/2c2ec8ad-eacc-4d2b-9be4-acc78dc1d7ef)
+* 📂 **Evidencia:** [**Explicación de Modelo de Despliegue**](https://github.com/lesmesl/Proyecto-Final-Grupo-21/wiki/Diagrama-de-Despliegue-Proyecto-CCP)
 
 ## 🚀 **Funcionalidades Claves del Sistema**
 🖥️** Aplicación Web**
