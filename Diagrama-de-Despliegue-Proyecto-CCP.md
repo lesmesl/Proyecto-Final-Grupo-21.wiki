@@ -4,7 +4,7 @@ De acuerdo a la visión de arquitectura propuesta, se desarrolla  un modelo de d
 
 * **Diagrama de Despliegue **
 * ![Visión de arquitectura-Modelo de despliegue](https://github.com/user-attachments/assets/2c2ec8ad-eacc-4d2b-9be4-acc78dc1d7ef)
-* [**Enlace**](https://github.com/user-attachments/assets/3378fac5-2ccf-4205-8a09-c3ddd35eec9f)
+* [**Enlace**](https://github.com/user-attachments/assets/2c2ec8ad-eacc-4d2b-9be4-acc78dc1d7ef)
 * [**PDF Vistas de Arquitectura**](https://github.com/user-attachments/files/18635571/MISW4501-ProyectoFinal-Grupo.21-Vistas.de.Arquitectura.-.Modelos.pdf) 
 
 ### **Servicios de Instancias Frontend**
