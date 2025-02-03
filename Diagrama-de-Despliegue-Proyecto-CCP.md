@@ -3,7 +3,7 @@
 De acuerdo a la visión de arquitectura propuesta, se desarrolla  un modelo de despliegue para el **Sistema Integrado de Gestión CCP** que proporciona una representación detallada de cómo los componentes están distribuidos e interconectados dentro de la infraestructura. Este enfoque asegura **seguridad, escalabilidad y eficiencia operativa**, aspectos críticos para una empresa de distribución de productos de consumo masivo con presencia internacional.
 
 * **Diagrama de Despliegue **
-* ![Visión de arquitectura-Modelo de despliegue](https://github.com/user-attachments/assets/3378fac5-2ccf-4205-8a09-c3ddd35eec9f)
+* ![Visión de arquitectura-Modelo de despliegue](https://github.com/user-attachments/assets/2c2ec8ad-eacc-4d2b-9be4-acc78dc1d7ef)
 * [**Enlace**](https://github.com/user-attachments/assets/3378fac5-2ccf-4205-8a09-c3ddd35eec9f)
 * [**PDF Vistas de Arquitectura**](https://github.com/user-attachments/files/18635571/MISW4501-ProyectoFinal-Grupo.21-Vistas.de.Arquitectura.-.Modelos.pdf) 
 
