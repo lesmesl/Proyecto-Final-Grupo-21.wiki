@@ -25,6 +25,7 @@
 
 * 📂 **Evidencia:** [**Documento de Visión de Arquitectura**](https://github.com/lesmesl/Proyecto-Final-Grupo-21/wiki/Visi%C3%B3n-de-Arquitectura-%E2%80%90-Proyecto-CCP)  
 * 📂 **Evidencia:** [**Modelo de contexto**](https://github.com/user-attachments/assets/42877a51-0ef0-482d-b69e-f4dfbc7b2b59)
+* 📂 **Evidencia:** [**Explicación de Modelo de Contexto**](https://github.com/lesmesl/Proyecto-Final-Grupo-21/wiki/Diagrama-de-Contexto-Proyecto-CCP)
 * 📂 **Evidencia:** [**Modelo de dominio**](https://github.com/user-attachments/assets/1c00b436-3a53-4922-b554-5ac933240c04)
 * 📂 **Evidencia:** [**Explicación de Modelo de dominio**](https://github.com/lesmesl/Proyecto-Final-Grupo-21/wiki/Diagrama-de-Dominio-Proyecto-CCP)
 * 📂 **Evidencia:** [**Modelo de componentes**](#)
