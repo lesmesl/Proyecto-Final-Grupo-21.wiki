@@ -10,9 +10,9 @@
 ✔️ Se definieron **objetivos del proyecto, restricciones de negocio y tecnología, y requisitos de calidad**.  
 ✔️ Se registró el **backlog de arquitectura** en la plataforma de gestión seleccionada.  
 
-* 📂 **Evidencia:** [**Hoja de Trabajo de Objetivos,  Restricciones y Requisitos de Calidad*](https://github.com/user-attachments/files/18635456/Hoja.de.Trabajo.-.Proyecto.CCP.pdf)
-* 📂 **Evidencia:** [**Épicas e historias de usuario en JIRA**](https://proyecto-final-grupo-21-andes.atlassian.net/jira/software/projects/PFG2/boards/1/timeline)
-* 📂 **Evidencia:** [**Backlog de Arquitectura en JIRA**](https://proyecto-final-grupo-21-andes.atlassian.net/jira/software/projects/PFG2/boards/1/backlog)
+* 📂 **Evidencia:** [**Hoja de Trabajo de Objetivos,  Restricciones y Requisitos de Calidad**](https://github.com/user-attachments/files/18635456/Hoja.de.Trabajo.-.Proyecto.CCP.pdf)
+* 📂 **Evidencia:** [**Épicas JIRA**](https://proyecto-final-grupo-21-andes.atlassian.net/jira/software/projects/PFG2/boards/1/timeline)
+* 📂 **Evidencia:** [**Backlog de Arquitectura en JIRA**](https://proyecto-final-grupo-21-andes.atlassian.net/jira/software/projects/PFG2/boards/1/backlog?issueType=10011)
 
 ### 🔍 **3. Estrategia de Pruebas**  
 ✔️ Se establecieron los **componentes a probar, alcance de pruebas y tipos de pruebas (unitarias, rendimiento, seguridad, usabilidad, etc.)**.  
