@@ -36,8 +36,8 @@ Los actores representados en el diagrama desempeñan un papel fundamental en el 
   - Integración con el sistema de GPS para seguimiento continuo de las unidades de transporte.  
 
 ### **Directores (Compras, Ventas, Logística, TI)**
-* ** Rol:**  Responsables de la supervisión estratégica y la optimización operativa de la empresa.  
-* ** Interacciones con el sistema:**  
+* **Rol:**  Responsables de la supervisión estratégica y la optimización operativa de la empresa.  
+* **Interacciones con el sistema:**  
   - Acceso a reportes avanzados sobre ventas, inventario y logística.  
   - Definición de estrategias de compra y optimización del abastecimiento.  
   - Coordinación de envíos y control de almacenamiento.  
@@ -45,8 +45,8 @@ Los actores representados en el diagrama desempeñan un papel fundamental en el 
   - Evaluación de tendencias y toma de decisiones estratégicas basadas en analítica de negocio.  
 
 ### **Proveedores**
-* ** Rol:** Suministradores de productos que garantizan el abastecimiento del inventario.  
-* ** Interacciones con el sistema:**   
+* **Rol:** Suministradores de productos que garantizan el abastecimiento del inventario.  
+* **Interacciones con el sistema:**   
   - Integración de información detallada sobre precios, tiempos de entrega y condiciones comerciales.  
   - Intercambio de datos con el módulo de optimización de compras.  
   - Validación de tiempos de entrega y estados de pedidos.  
@@ -66,8 +66,8 @@ El **Sistema Integrado de Gestión CCP** se interconecta con plataformas externa
 ### **Sistema de GPS**
 * **Funcionalidad:** Optimización de la logística de distribución mediante geolocalización en tiempo real.  
 * **Interacción con el sistema:**  
-- Seguimiento de unidades de transporte y optimización de rutas. 
-- Planificación dinámica de entregas con actualización en tiempo real.
+  - Seguimiento de unidades de transporte y optimización de rutas. 
+  - Planificación dinámica de entregas con actualización en tiempo real.
 
 ### **Plataforma de Mensajería**
 * **Funcionalidad:** Comunicación en tiempo real entre los actores del sistema.  
