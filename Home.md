@@ -29,11 +29,11 @@ El flujo de trabajo para el desarrollo se encuentra en [**Flujos de Trabajo**](h
 * 📂 [**Tablero JIRA actualizado**](https://proyecto-final-grupo-21-andes.atlassian.net/jira/software/projects/PFG2/boards/1/backlog)
 
 # Entregables Proyecto Final I
-* [**Semana 1**](https://github.com/lesmesl/Proyecto-Final-Grupo-21/wiki/Semana-1)
-* [**Semana 2**](https://github.com/lesmesl/Proyecto-Final-Grupo-21/wiki/Semana-2)
-* **Semana 3**
-* **Semana 4**
-* **Semana 5**
-* **Semana 6**
-* **Semana 7**
-* **Semana 8**
+* 📅 [**Semana 1**](https://github.com/lesmesl/Proyecto-Final-Grupo-21/wiki/Semana-1)
+* 📅 [**Semana 2**](https://github.com/lesmesl/Proyecto-Final-Grupo-21/wiki/Semana-2)
+* 📅 **Semana 3**
+* 📅 **Semana 4**
+* 📅 **Semana 5**
+* 📅 **Semana 6**
+* 📅 **Semana 7**
+* 📅 **Semana 8**
