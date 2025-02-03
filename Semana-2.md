@@ -29,7 +29,7 @@
 * 📂 **Evidencia:** [**Modelo de dominio**](https://github.com/user-attachments/assets/1c00b436-3a53-4922-b554-5ac933240c04)
 * 📂 **Evidencia:** [**Explicación de Modelo de dominio**](https://github.com/lesmesl/Proyecto-Final-Grupo-21/wiki/Diagrama-de-Dominio-Proyecto-CCP)
 * 📂 **Evidencia:** [**Modelo de componentes**](https://github.com/user-attachments/assets/e198fbc3-aa85-4b06-a85c-f73bf2b7e0aa)
-* 📂 **Evidencia:** [**Explicación de Modelo de Componentes**]()
+* 📂 **Evidencia:** [**Explicación de Modelo de Componentes**](https://github.com/lesmesl/Proyecto-Final-Grupo-21/wiki/Diagrama-de-Componentes-de-Proyecto-CCP)
 * 📂 **Evidencia:** [**Modelo de despliegue**]()
 * 📂 **Evidencia:** [**Explicación de Modelo de Despliegue**]()
 
