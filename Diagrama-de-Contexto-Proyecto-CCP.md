@@ -3,7 +3,7 @@
 Durante el desarrollo de arquitectura propuesta, se define el diagrama de contexto representando las **interacciones funcionales** del sistema con los actores clave y los sistemas externos involucrados, proporcionando una visión de alto nivel de la arquitectura del ecosistema tecnológico.
 
 * Diagrama de Contexto
-* ![Visión de arquitectura-Diagrama de contexto](https://github.com/user-attachments/assets/0e2d0964-acd1-4591-9b63-c0f0927a5839)
+* ![Visión de arquitectura-Diagrama de contexto](https://github.com/user-attachments/assets/0e62c937-ddae-4a9a-be23-7cf17305c1b6)
 * [**Enlace:**](https://github.com/user-attachments/assets/bd7cabf3-8bdb-4c48-ad9d-27e6f96733d9)
 * [**PDF Vistas de Arquitectura**](https://github.com/user-attachments/files/18635571/MISW4501-ProyectoFinal-Grupo.21-Vistas.de.Arquitectura.-.Modelos.pdf) 
 
