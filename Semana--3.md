@@ -12,7 +12,7 @@
 ✔️ Se aplicó **método de priorización planning poker**.  
 ✔️ Se definió la **capacidad del equipo en puntos de historia por sprint**.  
 
-* 📂 **Evidencia:** [**Historias de Usuario y Priorización**]() 
+* 📂 **Evidencia:** [**Documento de Historias de Usuario y Priorización**]() 
 * 📂 **Evidencia:** [**Historias de Usuario y Priorización en JIRA**]() 
 * 📂 **Evidencia:** [**Calculo de Velocidad y Capacidad del equipo**](https://uniandes-my.sharepoint.com/:x:/g/personal/i_sinning_uniandes_edu_co/EYghEetWaWlDpHjfp1kGxmYBT-OBAIUv-YwzLqyFG1pOLg?e=PXhnNp)  
 * 📂 **Evidencia:** [**Video de Planning Poker**]() 
