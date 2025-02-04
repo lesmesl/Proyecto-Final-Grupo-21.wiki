@@ -1,10 +1,10 @@
 ## 📅 **Semana 3 - Priorización y Planificación de la Implementación** ✅  
 
-### 🎭 **Escenarios de Calidad**  
+### 📖 **Escenarios de Calidad**  
 ✔️ Se definieron **dos escenarios de calidad por cada requisito funcional**.  
 ✔️ Se completó la **hoja de trabajo de escenarios de calidad**.  
 
-* 📂 **Evidencia:** [Documento de Escenarios de Calidad]()  
+* 📂 **Evidencia:** [**Documento de Escenarios de Calidad**]()  
 
 ### 📖 **Documentación de Historias de Usuario y Priorización**  
 ✔️ Se documentaron **historias de usuario web y móvil**.  
@@ -12,9 +12,9 @@
 ✔️ Se aplicó **método de priorización planning poker**.  
 ✔️ Se definió la **capacidad del equipo en puntos de historia por sprint**.  
 
-* 📂 **Evidencia:** [Historias de Usuario y Priorización]() 
-* 📂 **Evidencia:** [Calculo de Velocidad y Capacidad del equipo]()  
-* 📂 **Evidencia:** [Video de Planning Poker]() 
+* 📂 **Evidencia:** [**Historias de Usuario y Priorización**]() 
+* 📂 **Evidencia:** [**Calculo de Velocidad y Capacidad del equipo**]()  
+* 📂 **Evidencia:** [**Video de Planning Poker**]() 
 
 ### 🔧 **Documento de Estrategia de Pruebas**  
 ✔️ Se elaboró el **documento de estrategia de pruebas**.  
@@ -22,7 +22,7 @@
 ✔️ Se definió el **alcance de las pruebas** (unitarias, módulo, integrales).  
 ✔️ Se establecieron los **tipos de pruebas** (manuales, automáticas, rendimiento, usabilidad, seguridad, internacionalización).  
 
-* 📂 **Evidencia:** [Documento de Estrategia de Pruebas Actualizado]()  
+* 📂 **Evidencia:** [**Documento de Estrategia de Pruebas Actualizado**]()  
 
 ### 🔧 **Definición de Frameworks y Ambientes**  
 ✔️ Se seleccionó el **framework para pruebas**.  
@@ -30,7 +30,7 @@
 ✔️ Se definió el **framework para el componente móvil**, alineado con test e internacionalización.  
 ✔️ Se estableció el **ambiente cloud para backend y herramientas para test**.  
 
-* 📂 **Evidencia:** [Definición de Frameworks y Ambientes]()
+* 📂 **Evidencia:** [**Definición de Frameworks y Ambientes**]()
 
 * Actividades adicionales según retroalimentación:  
   * 📂 **Evidencia:** [**Documento de Visión de Arquitectura Actualizado Según Retroalimentación**]()  
@@ -47,5 +47,5 @@
 ### 🎥 **Showcase - Presentación de Avance**  
 ✔️ Se entregó un **video con evidencias del proceso de planificación e implementación**.  
 
-* 📂 **Evidencia:** [Video de presentación Entrega 3 Semana 3 Proyecto Final Grupo 21]()  
+* 📂 **Evidencia:** [**Video de presentación Entrega 3 Semana 3 Proyecto Final Grupo 21**]()  
 
