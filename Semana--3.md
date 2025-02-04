@@ -13,7 +13,7 @@
 ✔️ Se definió la **capacidad del equipo en puntos de historia por sprint**.  
 
 * 📂 **Evidencia:** [**Historias de Usuario y Priorización**]() 
-* 📂 **Evidencia:** [**Calculo de Velocidad y Capacidad del equipo**]()  
+* 📂 **Evidencia:** [**Calculo de Velocidad y Capacidad del equipo**](https://uniandes-my.sharepoint.com/:x:/g/personal/i_sinning_uniandes_edu_co/EYghEetWaWlDpHjfp1kGxmYBT-OBAIUv-YwzLqyFG1pOLg?e=PXhnNp)  
 * 📂 **Evidencia:** [**Video de Planning Poker**]() 
 
 ### 🔧 **Documento de Estrategia de Pruebas**  
