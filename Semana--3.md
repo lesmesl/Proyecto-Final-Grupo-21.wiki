@@ -14,7 +14,7 @@
 
 * 📂 **Evidencia:** [**Documento de Historias de Usuario y Priorización**]() 
 * 📂 **Evidencia:** [**Historias de Usuario y Priorización en JIRA**]() 
-* 📂 **Evidencia:** [**Calculo de Velocidad y Capacidad del equipo Sprint  1**]()   
+* 📂 **Evidencia:** [**Calculo de Velocidad y Capacidad del equipo por Sprint**]()    
   * 📂 **Evidencia:** [**Calculo Sprint  1**](https://uniandes-my.sharepoint.com/:x:/g/personal/i_sinning_uniandes_edu_co/ESZlVSeTpjtBrWwSc1f-QTUBbSUJUygpdfZ642QzcdpgAQ?e=5fmv2A) 
   * 📂 **Evidencia:** [**Calculo Sprint  2**](https://uniandes-my.sharepoint.com/:x:/g/personal/i_sinning_uniandes_edu_co/EU0ufh7VHb9In06Zw8bpWaIBYY0BbHxH1j1ssdWhTyWpBg?e=cWUahv) 
   * 📂 **Evidencia:** [**Calculo Sprint  3**](https://uniandes-my.sharepoint.com/:x:/g/personal/i_sinning_uniandes_edu_co/Ed0RB26Swl1ClG_z_o1IocYBETA_jsVQ7l04lFlB--vsBw?e=0cEVqU) 
@@ -34,7 +34,7 @@
 ✔️ Se definió el **framework para el componente móvil**, alineado con test e internacionalización.  
 ✔️ Se estableció el **ambiente cloud para backend y herramientas para test**.  
 
-* 📂 **Evidencia:** [**Definición de Frameworks y Ambientes**]()
+* 📂 **Evidencia:** [**Definición de Frameworks y Ambientes**](https://github.com/lesmesl/Proyecto-Final-Grupo-21/wiki/Definici%C3%B3n-de-Frameworks-y-Ambientes-de-Proyecto-CCP)
 
 * Actividades adicionales según retroalimentación:  
   * 📂 **Evidencia:** [**Documento de Visión de Arquitectura Actualizado Según Retroalimentación**]()  
