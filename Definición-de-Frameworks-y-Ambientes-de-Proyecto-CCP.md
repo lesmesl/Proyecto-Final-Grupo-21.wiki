@@ -1,83 +1,71 @@
-# Definición de Frameworks y Ambientes de Proyecto CCP 
+# Definición de Frameworks y Ambientes de Proyecto CCP  
 
-## Contexto del Proyecto
+## Contexto del Proyecto  
 
-El proyecto **CCP** busca transformar digitalmente la operación de la compañía comercializadora de productos CCP mediante un ecosistema tecnológico que optimice la gestión de compras, ventas y logística. Para ello, se ha definido un stack tecnológico altamente escalable, garantizando **seguridad, disponibilidad y rendimiento** en la ejecución de procesos críticos. 
+El proyecto tiene como objetivo la transformación tecnológica y digital de la compañía **CCP**, una empresa comercializadora de productos de consumo masivo con presencia en **cinco países** y más de **30 bodegas estratégicamente distribuidas**.  
 
-## Frameworks Seleccionados
+Actualmente, CCP enfrenta retos críticos en la gestión de **compras, inventario, ventas y logística**, lo que ha generado **pérdidas económicas y dificultades en la entrega eficiente de productos** a sus clientes. Para abordar estos desafíos, se requiere una solución tecnológica integral que optimice la toma de decisiones y garantice una **operación escalable, segura y eficiente**.  
 
-### Framework para Pruebas
+- **Optimización de compras e inventarios**: CCP no cuenta con un mecanismo eficiente para prever la demanda de productos. Esto genera **sobreabastecimiento de productos de baja rotación y desabastecimiento de productos de alta demanda**, impactando la rentabilidad y la operatividad.  
+- **Gestión eficiente de pedidos y logística**: La falta de información en tiempo real sobre existencias y la planificación ineficiente de rutas de entrega **incrementa costos, genera tiempos de entrega más largos y afecta la satisfacción del cliente**.  
+- **Automatización de la fuerza de ventas**: Actualmente, los vendedores **no cuentan con información en tiempo real sobre el inventario**, lo que provoca errores en la toma de pedidos y pérdida de oportunidades de venta.  
 
-El ecosistema de pruebas está diseñado para garantizar la **calidad, confiabilidad y rendimiento** del sistema en todas sus capas. Se ha seleccionado **Playwright** como framework principal para pruebas automatizadas de frontend y backend debido a su capacidad de ejecución en múltiples entornos, compatibilidad con CI/CD y cobertura integral de pruebas funcionales y de regresión.
+Para resolver estos problemas, **hemos diseñado un stack tecnológico que permita atender cada uno de estos retos**, en toda la operación.  
 
-#### **Justificación de Playwright**
-- **Compatibilidad multiplataforma:** Soporte para **Chromium, Firefox y WebKit**, asegurando la validez de la experiencia en diversos navegadores.
-- **Pruebas E2E unificadas:** Permite ejecutar pruebas en **Angular (web) e Ionic (móvil)** con una misma herramienta.
-- **Modo headless optimizado:** Facilita la integración en pipelines de CI/CD sin requerir entornos gráficos.
-- **Soporte para pruebas API:** Validación de endpoints en **FastAPI**, asegurando la integridad de los servicios backend.
-- **Ejecución en paralelo:** Mejora los tiempos de prueba y optimiza el rendimiento en pruebas de regresión automatizadas.
-- **Integración con herramientas de reporte:** Generación automática de reportes detallados para auditoría de pruebas.
+## Stack Tecnológico Seleccionado para CCP  
 
-Playwright se utilizará para pruebas funcionales, de regresión y end-to-end (E2E), asegurando una cobertura integral del sistema.
+Nuestro selección del stack tecnológico fue estratégicamente escogida para cumplir con los requisitos de negocio y operativos de CCP, garantizando la integración entre los distintos módulos y optimizando el flujo de información entre compras, ventas y logística.  
 
-### Framework para el Componente Web
+### **Backend - FastAPI**  
 
-El frontend web se desarrollará en **Angular**, un framework ampliamente utilizado para aplicaciones empresariales debido a su **modularidad, escalabilidad y alto rendimiento**.
+El backend será desarrollado con **FastAPI**, debido a que:  
+- **Facilita la construcción de APIs de alto rendimiento** utilizando asincronismo con `async/await`, lo que es crucial para manejar múltiples solicitudes simultáneas en **pedidos, inventario y logística**.  
+- **Permite validación automática de datos**, lo que reduce errores en la manipulación de información al procesar órdenes de compra y actualizaciones de inventario.  
+- **Se integra fácilmente con PostgreSQL**, lo que garantiza **transacciones seguras y consistentes** en la base de datos, un factor crítico para la gestión de inventario y ventas.  
+- **Es compatible con AWS Lambda**, lo que facilita su despliegue en un entorno serverless, optimizando costos y asegurando **alta disponibilidad**.  
 
-#### **Justificación de Angular**
-- **Arquitectura basada en componentes:** Facilita la reutilización y mantenimiento del código, reduciendo la complejidad en el desarrollo.
-- **Optimización del rendimiento:** Soporte para **lazy loading, compilación AOT (Ahead-of-Time) y optimización en renderizado**.
-- **Internacionalización (i18n) nativa:** Se utilizará **ngx-translate** para la carga dinámica de traducciones sin afectar el rendimiento.
-- **Seguridad integrada:** Protección contra **ataques XSS e inyección de código** mediante sanitización de contenido y políticas CSP.
-- **Pruebas automatizadas:** Integración con **Jasmine/Karma para pruebas unitarias** y **Playwright para pruebas E2E**.
-- **Escalabilidad garantizada:** Adecuado para cargas de tráfico elevadas gracias a su eficiente manejo del DOM virtual y arquitectura reactiva.
+### **Frontend Web - Angular**  
 
-La implementación en Angular permitirá desarrollar un frontend robusto y alineado con las necesidades de rendimiento, seguridad e integración con el backend en **FastAPI**.
+El frontend web de CCP será desarrollado en **Angular**, ya que:  
+- **Ofrece una arquitectura basada en componentes**, lo que permite estructurar la aplicación en módulos reutilizables como **ventas, inventario y logística**, asegurando escalabilidad y mantenimiento eficiente.  
+- **Facilita la integración con servicios REST** en **FastAPI**, optimizando la consulta y visualización de información clave para la toma de decisiones.  
+- **Soporta internacionalización (i18n) de forma nativa**, lo que permite adaptar la plataforma a los distintos países donde opera CCP.  
+- **Optimiza la carga de componentes** con técnicas como lazy loading, mejorando la experiencia del usuario y garantizando tiempos de respuesta rápidos.  
+- **Es compatible con Playwright para pruebas automatizadas**, permitiendo validar la interfaz de usuario de manera eficiente.  
 
-### Framework para el Componente Móvil
+### **Aplicación Móvil - Ionic**  
 
-La aplicación móvil se implementará en **Ionic**, aprovechando su capacidad para el desarrollo de aplicaciones **híbridas de alto rendimiento** con una base de código única para **iOS y Android**.
+La aplicación móvil se desarrollará con **Ionic**, garantizando una solución flexible y alineada con los requerimientos de CCP:  
+- **Está basado en Angular**, lo que permite a los desarrolladores aprovechar sus conocimientos previos y acelerar el desarrollo.  
+- **Permite la ejecución en múltiples plataformas (iOS, Android y PWA)**, facilitando la adopción de la solución por parte de la fuerza de ventas.  
+- **Se integra con Playwright**, lo que permite la **automatización de pruebas en el navegador sin necesidad de emuladores**, optimizando tiempos y costos de validación.  
+- **Facilita la internacionalización**, permitiendo que vendedores y clientes en diferentes países puedan utilizar la aplicación sin fricción.  
 
-#### **Justificación de Ionic**
-- **Compatibilidad con Angular:** Permite el uso del mismo ecosistema de desarrollo que la versión web, asegurando coherencia y reutilización de código.
-- **Integración nativa con Capacitor:** Facilita el acceso a funcionalidades del dispositivo como GPS, cámara y almacenamiento.
-- **Estrategia offline-first:** Optimización para trabajar sin conexión, garantizando continuidad en zonas de baja conectividad.
-- **Internacionalización consistente:** Soporte con **ngx-translate**, alineado con la versión web para una experiencia homogénea.
-- **Automatización de pruebas:** Se utilizará **Playwright para pruebas E2E móviles**, asegurando estabilidad en múltiples dispositivos.
+### **Pruebas Automatizadas - Playwright**  
 
-Ionic ofrece la flexibilidad de un desarrollo híbrido sin sacrificar la experiencia de usuario ni el rendimiento.
+Se ha seleccionado **Playwright** como framework de pruebas, ya que cumple con los requerimientos de calidad del proyecto:  
+- **Permite realizar pruebas E2E unificadas** en **Angular e Ionic**, asegurando que la experiencia de usuario sea consistente en todas las plataformas.  
+- **Es compatible con FastAPI**, lo que facilita la validación automática de los endpoints del backend, garantizando integridad en las transacciones.  
+- **Permite la ejecución de pruebas en paralelo**, reduciendo el tiempo requerido para validar nuevas funcionalidades y asegurando entregas rápidas en CI/CD.  
 
-## Ambiente Cloud para Backend
+### **Infraestructura Cloud en AWS**  
 
-El backend se desarrollará en **FastAPI** y se desplegará en una infraestructura **serverless en AWS**, maximizando la eficiencia operativa y la escalabilidad automática.
+El despliegue del sistema se realizará en **AWS**, asegurando una solución **escalable, flexible y segura**.  
 
-#### **Infraestructura Cloud en AWS**
-- **Computación Serverless:** **AWS Lambda** permitirá una ejecución escalable sin administración de servidores.
-- **Mensajería Asíncrona:** **AWS SQS** garantizará comunicación desacoplada entre microservicios.
-- **Base de Datos Relacional:** **AWS RDS (PostgreSQL)** manejará la persistencia de datos con alta disponibilidad.
-- **Almacenamiento de Series de Tiempo:** **AWS TimeSeries** permitirá gestionar datos históricos de inventario y logística.
+- **AWS Lambda:** Permite ejecutar funciones serverless sin necesidad de administrar servidores, asegurando **alta disponibilidad y escalabilidad**.  
+- **AWS SQS:** Facilita la comunicación entre microservicios mediante eventos, optimizando tiempos de respuesta en **ventas, inventario y logística**.  
+- **AWS RDS (PostgreSQL):** Cada microservicio tendrá su propia base de datos, garantizando **independencia, escalabilidad y consistencia transaccional**.  
+- **AWS Timestream:** Se utilizará para **gestionar datos históricos de inventarios y ventas**, permitiendo análisis predictivo para mejorar la planeación de compras y logística.  
 
-#### **Estrategia de Despliegue**
-- **Automatización** Infraestructura como código (IaC) para una gestión eficiente.
-- **Monitorización** Supervisión de métricas críticas y detección de anomalías en tiempo real.
-- **Autoescalado y balanceo de carga:** Implementación de estrategias de escalabilidad en función de la demanda del sistema.
-
-La infraestructura en AWS garantizará un backend **seguro, escalable y de alto rendimiento**, alineado con los objetivos de negocio.
+Este stack garantiza **una plataforma moderna, eficiente y preparada para el crecimiento de CCP**.  
 
 
-## Seguridad y Cumplimiento
+### **Medidas de Seguridad a implementar**  
 
-Dado el manejo de datos sensibles y transacciones financieras, la arquitectura implementará estrictos mecanismos de seguridad.
+- **Autenticación y autorización segura:** Implementación de **OAuth2 y JWT**, asegurando que solo usuarios autorizados puedan acceder a la plataforma.  
+- **Auditoría y monitoreo continuo:** Se implementará para registrar actividad en la plataforma y detectar posibles vulnerabilidades.  
 
-#### **Medidas de Seguridad Implementadas**
-- **Autenticación y autorización robusta:** Integración utilizando OAuth2 y JWT.
-- **Cifrado de datos:** Para datos en reposo y en tránsito.
-- **Protección contra ataques:** Implementación de **AWS WAF** para mitigar **DDoS, inyección SQL y XSS**.
-
-El sistema garantizará **confidencialidad, integridad y disponibilidad**, cumpliendo con los estándares de seguridad empresarial.
+Nuestra selección del **stack tecnológico y los frameworks** para CCP ha sido diseñada estratégicamente para garantizar una alineada con las necesidades del negocio. El uso de **FastAPI, Angular, Ionic y AWS**, junto con **Playwright para pruebas**, permite la entrega de un **prototipo funcional en 16 semanas**, cumpliendo con los tiempos y expectativas del negocio. Con esta solución, **CCP podrá mejorar la eficiencia operativa y consolidarse como líder en la digitalización del sector de distribución de productos de consumo masivo**.  
 
 
-La definición de frameworks y ambientes tecnológicos para el proyecto **CCP** se diseña garantizando una solución **escalable y segura**. La combinación de **FastAPI, Angular e Ionic**, junto con la infraestructura **serverless en AWS**, proporciona una base tecnológica óptima para alcanzar los objetivos estratégicos de la empresa.
-El uso de las herramientas de pruebas refuerza la calidad del software, asegurando su estabilidad en producción. La arquitectura definida permitirá la entrega de un **prototipo funcional en 16 semanas**, alineándose con las expectativas del negocio y la inversión de riesgo. 
-Esta estrategia tecnológica optimizará la gestión de compras, ventas y logística, posicionando a CCP en la vanguardia de la digitalización en la distribución de productos de consumo masivo.
 
