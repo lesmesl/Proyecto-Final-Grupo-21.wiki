@@ -19,10 +19,11 @@ Nuestro selección del stack tecnológico fue estratégicamente escogida para cu
 ### **Backend - FastAPI**  
 
 El backend será desarrollado con **FastAPI**, debido a que:  
-- **Facilita la construcción de APIs de alto rendimiento** utilizando asincronismo con `async/await`, lo que es crucial para manejar múltiples solicitudes simultáneas en **pedidos, inventario y logística**.  
+- **Facilita la construcción de APIs de alto rendimiento** utilizando comunicación asincrónica, lo que es crucial para manejar múltiples solicitudes simultáneas en **pedidos, inventario y logística**.  
 - **Permite validación automática de datos**, lo que reduce errores en la manipulación de información al procesar órdenes de compra y actualizaciones de inventario.  
-- **Se integra fácilmente con PostgreSQL**, lo que garantiza **transacciones seguras y consistentes** en la base de datos, un factor crítico para la gestión de inventario y ventas.  
+- Se integra fácilmente con bases de datos, lo que garantiza **transacciones seguras y consistentes** en la base de datos, un factor crítico para la gestión de inventario y ventas.  
 - **Es compatible con AWS Lambda**, lo que facilita su despliegue en un entorno serverless, optimizando costos y asegurando **alta disponibilidad**.  
+
 
 ### **Frontend Web - Angular**  
 
@@ -36,7 +37,7 @@ El frontend web de CCP será desarrollado en **Angular**, ya que:
 ### **Aplicación Móvil - Ionic**  
 
 La aplicación móvil se desarrollará con **Ionic**, garantizando una solución flexible y alineada con los requerimientos de CCP:  
-- **Está basado en Angular**, lo que permite a los desarrolladores aprovechar sus conocimientos previos y acelerar el desarrollo.  
+- **Utiliza estructura similar a Angular**, lo que permite a los desarrolladores aprovechar sus conocimientos previos y acelerar el desarrollo.  
 - **Permite la ejecución en múltiples plataformas (iOS, Android y PWA)**, facilitando la adopción de la solución por parte de la fuerza de ventas.  
 - **Se integra con Playwright**, lo que permite la **automatización de pruebas en el navegador sin necesidad de emuladores**, optimizando tiempos y costos de validación.  
 - **Facilita la internacionalización**, permitiendo que vendedores y clientes en diferentes países puedan utilizar la aplicación sin fricción.  
@@ -46,7 +47,11 @@ La aplicación móvil se desarrollará con **Ionic**, garantizando una solución
 Se ha seleccionado **Playwright** como framework de pruebas, ya que cumple con los requerimientos de calidad del proyecto:  
 - **Permite realizar pruebas E2E unificadas** en **Angular e Ionic**, asegurando que la experiencia de usuario sea consistente en todas las plataformas.  
 - **Es compatible con FastAPI**, lo que facilita la validación automática de los endpoints del backend, garantizando integridad en las transacciones.  
-- **Permite la ejecución de pruebas en paralelo**, reduciendo el tiempo requerido para validar nuevas funcionalidades y asegurando entregas rápidas en CI/CD.  
+- **Permite la ejecución de pruebas en paralelo**, reduciendo el tiempo requerido para validar nuevas funcionalidades y asegurando entregas rápidas en CI/CD. 
+
+### **Pruebas de Carga - Locust** 
+-Respuestas de Endpoint  
+ 
 
 ### **Infraestructura Cloud en AWS**  
 
@@ -54,8 +59,10 @@ El despliegue del sistema se realizará en **AWS**, asegurando una solución **e
 
 - **AWS Lambda:** Permite ejecutar funciones serverless sin necesidad de administrar servidores, asegurando **alta disponibilidad y escalabilidad**.  
 - **AWS SQS:** Facilita la comunicación entre microservicios mediante eventos, optimizando tiempos de respuesta en **ventas, inventario y logística**.  
-- **AWS RDS (PostgreSQL):** Cada microservicio tendrá su propia base de datos, garantizando **independencia, escalabilidad y consistencia transaccional**.  
-- **AWS Timestream:** Se utilizará para **gestionar datos históricos de inventarios y ventas**, permitiendo análisis predictivo para mejorar la planeación de compras y logística.  
+- **AWS RDS:** Cada microservicio tendrá su propia base de datos, garantizando **independencia, escalabilidad y consistencia transaccional**.  
+
+- **AWS Timestream:** Se utilizará para gestionar datos de series de tiempos, cada pulso o evento , envío de GPS se va a guardar en esa base de datos con una marca de tiempo, con base en el tiempo donde estaba el camión, traduciéndolo en un mapa con las coordenadas gps, permitiendo análisis predictivo para mejorar la planeación de compras y logística.  
+- **AWS Kinesis:**  Buscar los datos del proyecto que justifica
 
 Este stack garantiza **una plataforma moderna, eficiente y preparada para el crecimiento de CCP**.  
 
