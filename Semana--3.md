@@ -42,7 +42,7 @@
 ### 📊 **Plan de Trabajo y Tablero**  
 ✔️ Se actualizó el **tablero del proyecto**, reflejando avances en planificación e implementación.  
 
-* 📂 **Evidencia:** [**Tablero JIRA actualizado**]()
+* 📂 **Evidencia:** [**Tablero JIRA actualizado**](https://proyecto-final-grupo-21-andes.atlassian.net/jira/software/projects/PFG2/boards/1/backlog)
 * 📂 **Evidencia:** [**Tablero Projects actualizado**](https://github.com/users/lesmesl/projects/3/views/1)   
 
 ### 🎥 **Showcase - Presentación de Avance**  
