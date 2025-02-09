@@ -26,6 +26,10 @@ El flujo de trabajo para el desarrollo se encuentra en [**Flujos de Trabajo**](h
 * 📂 [**Hoja de Trabajo de Objetivos,  Restricciones y Requisitos de Calidad**](https://github.com/user-attachments/files/18635456/Hoja.de.Trabajo.-.Proyecto.CCP.pdf)
 * 📂 [**Actualización Épicas JIRA**](https://proyecto-final-grupo-21-andes.atlassian.net/jira/software/projects/PFG2/boards/1/timeline)
 * 📂 [**Backlog de Arquitectura en JIRA**](https://proyecto-final-grupo-21-andes.atlassian.net/jira/software/projects/PFG2/boards/1/backlog?issueType=10011)
+* 📂 [**Actualización Épicas JIRA**](https://proyecto-final-grupo-21-andes.atlassian.net/jira/software/projects/PFG2/boards/1/timeline)
+* 📂 [**Backlog de Arquitectura en JIRA**](https://proyecto-final-grupo-21-andes.atlassian.net/jira/software/projects/PFG2/boards/1/backlog?issueType=10011)
+* 📂 [**Historias de Usuario en JIRA**](https://proyecto-final-grupo-21-andes.atlassian.net/jira/software/projects/PFG2/boards/1/backlog?issueType=10003) 
+* 📂 [**Escenarios de Calidad - ASR- en JIRA**](https://proyecto-final-grupo-21-andes.atlassian.net/jira/software/projects/PFG2/boards/1/backlog?issueType=10012) 
 * 📂 [**Tablero JIRA actualizado**](https://proyecto-final-grupo-21-andes.atlassian.net/jira/software/projects/PFG2/boards/1/backlog)
 
 # Entregables Proyecto Final I
