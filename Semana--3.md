@@ -1,19 +1,16 @@
 ## 📅 **Semana 3 - Priorización y Planificación de la Implementación** ✅  
 
-### 📖 **Escenarios de Calidad**  
+### 📖 **Hoja de Trabajo con Documentación de Historias de Usuario y Escenarios de Calidad**  
 ✔️ Se definieron **dos escenarios de calidad por cada requisito funcional**.  
 ✔️ Se completó la **hoja de trabajo de escenarios de calidad**.  
-
-* 📂 **Evidencia:** [**Documento de Escenarios de Calidad**]()  
-
-### 📖 **Documentación de Historias de Usuario y Priorización**  
 ✔️ Se documentaron **historias de usuario web y móvil**.  
 ✔️ Se detallaron **historias de arquitectura**.  
 ✔️ Se aplicó **método de priorización planning poker**.  
 ✔️ Se definió la **capacidad del equipo en puntos de historia por sprint**.  
 
-* 📂 **Evidencia:** [**Documento de Historias de Usuario y Priorización**]() 
-* 📂 **Evidencia:** [**Historias de Usuario y Priorización en JIRA**]() 
+* 📂 **Evidencia:** [**Hoja de Trabajo Actualizado con Documentación de Historias de Usuario y Escenarios de Calidad**](https://github.com/user-attachments/files/18726255/MISW4501-Proyecto.Final.Grupo.21-Documento.de.Historias.de.Usuario.y.Escenarios.de.Calidad.Proyecto.CCP.pdf)
+* 📂 **Evidencia:** [**Historias de Usuario en JIRA**](https://proyecto-final-grupo-21-andes.atlassian.net/jira/software/projects/PFG2/boards/1/backlog?issueType=10003) 
+* 📂 **Evidencia:** [**Escenarios de Calidad - ASR- en JIRA**](https://proyecto-final-grupo-21-andes.atlassian.net/jira/software/projects/PFG2/boards/1/backlog?issueType=10012) 
 * 📂 **Evidencia:** [**Calculo de Velocidad y Capacidad del equipo por Sprint**]()    
   * 📂 **Evidencia:** [**Calculo Sprint  1**](https://uniandes-my.sharepoint.com/:x:/g/personal/i_sinning_uniandes_edu_co/ESZlVSeTpjtBrWwSc1f-QTUBbSUJUygpdfZ642QzcdpgAQ?e=5fmv2A) 
   * 📂 **Evidencia:** [**Calculo Sprint  2**](https://uniandes-my.sharepoint.com/:x:/g/personal/i_sinning_uniandes_edu_co/EU0ufh7VHb9In06Zw8bpWaIBYY0BbHxH1j1ssdWhTyWpBg?e=cWUahv) 
@@ -39,7 +36,6 @@
 
 * Actividades adicionales según retroalimentación:  
   * 📂 **Evidencia:** [**Documento de Visión de Arquitectura Actualizado Según Retroalimentación**]()  
-  * 📂 **Evidencia:** [**PDF Vistas de Arquitectura Actualizadas**]() 
   * 📂 **Evidencia:** [**Modelo de despliegue corregido**]()
   * 📂 **Evidencia:** [**Explicación de Modelo de Despliegue corregido**]()
 
@@ -47,7 +43,7 @@
 ✔️ Se actualizó el **tablero del proyecto**, reflejando avances en planificación e implementación.  
 
 * 📂 **Evidencia:** [**Tablero JIRA actualizado**]()
-* 📂 **Evidencia:** [**Tablero Projects actualizado**]()   
+* 📂 **Evidencia:** [**Tablero Projects actualizado**](https://github.com/users/lesmesl/projects/3/views/1)   
 
 ### 🎥 **Showcase - Presentación de Avance**  
 ✔️ Se entregó un **video con evidencias del proceso de planificación e implementación**.  
