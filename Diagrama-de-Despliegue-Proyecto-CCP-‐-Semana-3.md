@@ -8,9 +8,9 @@ El modelo de despliegue posterior a los cambios, refleja cómo los componentes e
 
 ## **Diagrama de Despliegue**
 
-![Visión de arquitectura - Modelo de despliegue](https://github.com/user-attachments/assets/34ec9458-8c6b-4a8d-9473-34d8ca15a3ee)
+* ![Visión de arquitectura - Modelo de despliegue](https://github.com/user-attachments/assets/34ec9458-8c6b-4a8d-9473-34d8ca15a3ee)
 
-[**Enlace**](https://github.com/user-attachments/assets/34ec9458-8c6b-4a8d-9473-34d8ca15a3ee)
+* [**Enlace**](https://github.com/user-attachments/assets/34ec9458-8c6b-4a8d-9473-34d8ca15a3ee)
 
 * [**PDF Vistas de Arquitectura**](https://github.com/user-attachments/files/18726614/MISW4501-Proyecto.Final.Grupo.21-.Vista.Diagramas.Actualizados.Semana.3.pdf)
 
