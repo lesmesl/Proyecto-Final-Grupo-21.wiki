@@ -35,9 +35,8 @@
 * 📂 **Evidencia:** [**Definición de Frameworks y Ambientes**](https://github.com/lesmesl/Proyecto-Final-Grupo-21/wiki/Definici%C3%B3n-de-Frameworks-y-Ambientes-de-Proyecto-CCP)
 
 * Actividades adicionales según retroalimentación:  
-  * 📂 **Evidencia:** [**Documento de Visión de Arquitectura Actualizado Según Retroalimentación**]()  
-  * 📂 **Evidencia:** [**Modelo de despliegue corregido**]()
-  * 📂 **Evidencia:** [**Explicación de Modelo de Despliegue corregido**]()
+  * 📂 **Evidencia:** [**Modelo de despliegue corregido**](https://github.com/user-attachments/assets/34ec9458-8c6b-4a8d-9473-34d8ca15a3ee)
+  * 📂 **Evidencia:** [**Explicación de Modelo de Despliegue corregido**](https://github.com/lesmesl/Proyecto-Final-Grupo-21/wiki/Diagrama-de-Despliegue-Proyecto-CCP-%E2%80%90-Semana-3)
 
 ### 📊 **Plan de Trabajo y Tablero**  
 ✔️ Se actualizó el **tablero del proyecto**, reflejando avances en planificación e implementación.  
