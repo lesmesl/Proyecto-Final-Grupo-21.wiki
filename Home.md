@@ -23,11 +23,6 @@ El flujo de trabajo para el desarrollo se encuentra en [**Flujos de Trabajo**](h
 ## Enlaces Jira
 * [**Tablero de épicas con sus features**](https://proyecto-final-grupo-21-andes.atlassian.net/issues/PFG2-5?jql=issueKey%20in%20%28PFG2-2%2CPFG2-3%2CPFG2-4%2CPFG2-5%29)
 * [**Invitación al tablero de jira**](https://id.atlassian.com/invite/p/jira-software?id=caFxmqGFROit2GHXifTPlA)
-* 📂 [**Hoja de Trabajo de Objetivos,  Restricciones y Requisitos de Calidad**](https://github.com/user-attachments/files/18635456/Hoja.de.Trabajo.-.Proyecto.CCP.pdf)
-* 📂 [**Actualización Épicas JIRA**](https://proyecto-final-grupo-21-andes.atlassian.net/jira/software/projects/PFG2/boards/1/timeline)
-* 📂 [**Backlog de Arquitectura en JIRA**](https://proyecto-final-grupo-21-andes.atlassian.net/jira/software/projects/PFG2/boards/1/backlog?issueType=10011)
-* 📂 [**Actualización Épicas JIRA**](https://proyecto-final-grupo-21-andes.atlassian.net/jira/software/projects/PFG2/boards/1/timeline)
-* 📂 [**Backlog de Arquitectura en JIRA**](https://proyecto-final-grupo-21-andes.atlassian.net/jira/software/projects/PFG2/boards/1/backlog?issueType=10011)
 * 📂 [**Historias de Usuario en JIRA**](https://proyecto-final-grupo-21-andes.atlassian.net/jira/software/projects/PFG2/boards/1/backlog?issueType=10003) 
 * 📂 [**Escenarios de Calidad - ASR- en JIRA**](https://proyecto-final-grupo-21-andes.atlassian.net/jira/software/projects/PFG2/boards/1/backlog?issueType=10012) 
 * 📂 [**Tablero JIRA actualizado**](https://proyecto-final-grupo-21-andes.atlassian.net/jira/software/projects/PFG2/boards/1/backlog)
