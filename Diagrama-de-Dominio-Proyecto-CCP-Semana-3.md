@@ -71,7 +71,7 @@ Registra el stock de productos en cada bodega.
 - **N:1 con Warehouse** → Cada inventario pertenece a una bodega.
 - **N:1 con Product** → Cada inventario está asociado a un producto.
 
-## 🛒 **Clase: Product**
+## **Clase: Product**
 Define los productos administrados en el sistema.
 
 ### **Atributos**
