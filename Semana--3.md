@@ -48,5 +48,5 @@
 ### 🎥 **Showcase - Presentación de Avance**  
 ✔️ Se entregó un **video con evidencias del proceso de planificación e implementación**.  
 
-* 📂 **Evidencia:** [**Video de presentación Entrega 3 Semana 3 Proyecto Final Grupo 21**]()  
+* 📂 **Evidencia:** [**Video de presentación Entrega 3 Semana 3 Proyecto Final Grupo 21**](https://uniandes.voicethread.com/myvoice/thread/29912809/169066526)  
 
