@@ -38,7 +38,7 @@ Dado que se ha priorizado un total de **100 a 130 puntos de historia** para los 
 
 La asignación de los puntos de historia en los próximos sprints queda distribuida de la siguiente manera:  
 
-| Sprint | Duración (semanas) | Puntos de Historia Asignados |
+| Sprint | Duración (semanas) | Puntos de Historia Aproximados |
 |--------|------------------|-----------------------------|
 | **Sprint 1** | 2 semanas | **30 puntos** |
 | **Sprint 2** | 2 semanas | **35 puntos** |
