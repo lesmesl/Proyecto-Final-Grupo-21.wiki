@@ -30,9 +30,9 @@ Dado que se ha priorizado un total de **100 puntos de historia** para los próxi
   * 130 puntos de historia ÷ 7 semanas = 19 puntos de historia por semana como máximo 
 
 - **Velocidad estimada aproximada por sprint**, considerando que los sprints tienen diferente duración:  
-  - **Sprint 1 (2 semanas)**:  30 puntos de historia`  
-  - **Sprint 2 (2 semanas)**:  35 puntos de historia`  
-  - **Sprint 3 (3 semanas)**:  35 puntos de historia`  
+  - **Sprint 1 (2 semanas)**:  `30 puntos de historia`  
+  - **Sprint 2 (2 semanas)**:  `35 puntos de historia`  
+  - **Sprint 3 (3 semanas)**:  `35 puntos de historia`  
 
 ## Distribución de Puntos de Historia por Sprint  
 
