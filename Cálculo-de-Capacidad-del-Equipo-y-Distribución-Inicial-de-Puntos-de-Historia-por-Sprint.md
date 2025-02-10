@@ -22,7 +22,7 @@ Dado que se ha priorizado un total de **100 puntos de historia** para los próxi
 
 - **Velocidad escogida estimada por semana**:  
 
-  * 100 puntos de historia ÷ 7 semanas = 14 puntos de historia por semana como mínimo (Esto depende del desarrollador)
+  * 100 puntos de historia ÷ 7 semanas = 14 puntos de historia por semana. (Esto también depende del desarrollador)
 
 
 - **Velocidad estimada aproximada por sprint**, considerando que los sprints tienen diferente duración:  
