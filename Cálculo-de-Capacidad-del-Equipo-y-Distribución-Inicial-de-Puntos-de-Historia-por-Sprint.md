@@ -26,8 +26,8 @@ Dado que se ha priorizado un total de **100 a 130 puntos de historia** para los 
 
 - **Velocidad escogida estimada por semana**:  
 
-  * 100 puntos de historia ÷ 7 semanas = 14.3 puntos de historia por semana como mínimo 
-  * 130 puntos de historia ÷ 7 semanas = 19 puntos de historia por semana como máximo 
+  * 100 puntos de historia ÷ 7 semanas = 14.3 puntos de historia por semana como mínimo (Esto depende del desarrollador)
+  * 130 puntos de historia ÷ 7 semanas = 19 puntos de historia por semana como máximo (Esto depende del desarrollador)
 
 - **Velocidad estimada aproximada por sprint**, considerando que los sprints tienen diferente duración:  
   - **Sprint 1 (2 semanas)**:  `30 puntos de historia`  
