@@ -15,7 +15,7 @@
   * 📂 **Evidencia:** [**Calculo Sprint  1**](https://uniandes-my.sharepoint.com/:x:/g/personal/i_sinning_uniandes_edu_co/ESZlVSeTpjtBrWwSc1f-QTUBbSUJUygpdfZ642QzcdpgAQ?e=5fmv2A) 
   * 📂 **Evidencia:** [**Calculo Sprint  2**](https://uniandes-my.sharepoint.com/:x:/g/personal/i_sinning_uniandes_edu_co/EU0ufh7VHb9In06Zw8bpWaIBYY0BbHxH1j1ssdWhTyWpBg?e=cWUahv) 
   * 📂 **Evidencia:** [**Calculo Sprint  3**](https://uniandes-my.sharepoint.com/:x:/g/personal/i_sinning_uniandes_edu_co/Ed0RB26Swl1ClG_z_o1IocYBETA_jsVQ7l04lFlB--vsBw?e=0cEVqU) 
-* 📂 **Evidencia:** [**Video de Planning Poker**]() 
+* 📂 **Evidencia:** [**Video de Planning Poker**](https://uniandes-my.sharepoint.com/:v:/g/personal/i_sinning_uniandes_edu_co/EZUfouEqj3RJghhZGmFYA8EBLH6kT-h4UCJWTZ3hj1NNlw?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=BagL14) 
 
 ### 🔧 **Documento de Estrategia de Pruebas**  
 ✔️ Se elaboró el **documento de estrategia de pruebas**.  
