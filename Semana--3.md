@@ -11,7 +11,7 @@
 * 📂 **Evidencia:** [**Hoja de Trabajo Actualizado con Documentación de Historias de Usuario y Escenarios de Calidad**](https://github.com/user-attachments/files/18726255/MISW4501-Proyecto.Final.Grupo.21-Documento.de.Historias.de.Usuario.y.Escenarios.de.Calidad.Proyecto.CCP.pdf)
 * 📂 **Evidencia:** [**Historias de Usuario en JIRA**](https://proyecto-final-grupo-21-andes.atlassian.net/jira/software/projects/PFG2/boards/1/backlog?issueType=10003) 
 * 📂 **Evidencia:** [**Escenarios de Calidad - ASR- en JIRA**](https://proyecto-final-grupo-21-andes.atlassian.net/jira/software/projects/PFG2/boards/1/backlog?issueType=10012) 
-* 📂 **Evidencia:** [**Calculo de Velocidad y Capacidad del equipo por Sprint**]()    
+* 📂 **Evidencia:** [**Calculo de Velocidad y Capacidad del equipo por Sprint**](https://github.com/lesmesl/Proyecto-Final-Grupo-21/wiki/C%C3%A1lculo-de-Capacidad-del-Equipo-y-Distribuci%C3%B3n-Inicial-de-Puntos-de-Historia-por-Sprint)    
   * 📂 **Evidencia:** [**Calculo Sprint  1**](https://uniandes-my.sharepoint.com/:x:/g/personal/i_sinning_uniandes_edu_co/ESZlVSeTpjtBrWwSc1f-QTUBbSUJUygpdfZ642QzcdpgAQ?e=5fmv2A) 
   * 📂 **Evidencia:** [**Calculo Sprint  2**](https://uniandes-my.sharepoint.com/:x:/g/personal/i_sinning_uniandes_edu_co/EU0ufh7VHb9In06Zw8bpWaIBYY0BbHxH1j1ssdWhTyWpBg?e=cWUahv) 
   * 📂 **Evidencia:** [**Calculo Sprint  3**](https://uniandes-my.sharepoint.com/:x:/g/personal/i_sinning_uniandes_edu_co/Ed0RB26Swl1ClG_z_o1IocYBETA_jsVQ7l04lFlB--vsBw?e=0cEVqU) 
