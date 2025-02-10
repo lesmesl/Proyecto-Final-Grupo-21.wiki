@@ -7,12 +7,13 @@ El enfoque adoptado sigue las mejores prácticas ágiles, garantizando una plani
 ## Capacidad del Equipo y Cálculo de Velocidad  
 
 ### Composición del Equipo  
-El equipo está conformado por **4 desarrolladores**, cada uno con una disponibilidad de **12 horas semanales**.
+El equipo está conformado por **4 desarrolladores**, cada uno con una disponibilidad de **12 a 16 horas semanales**.
 
 ### Capacidad Semanal del Equipo  
 La disponibilidad total del equipo por semana se calcula de la siguiente manera:
 
-4 desarrolladores × 12 horas/semana = 48 horas por semana
+4 desarrolladores × 12 horas/semana = 48 horas por semana (Mínimo)
+4 desarrolladores × 16 horas/semana = 64 horas por semana (Máximo)
 
 ### Cálculo de Velocidad del Equipo  
 
