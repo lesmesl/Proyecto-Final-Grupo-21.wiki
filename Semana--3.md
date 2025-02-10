@@ -23,7 +23,8 @@
 ✔️ Se definió el **alcance de las pruebas** (unitarias, módulo, integrales).  
 ✔️ Se establecieron los **tipos de pruebas** (manuales, automáticas, rendimiento, usabilidad, seguridad, internacionalización).  
 
-* 📂 **Evidencia:** [**Documento de Estrategia de Pruebas Actualizado**](https://github.com/user-attachments/files/18726745/Estrategia.de.pruebas.grupo.21.-.semana.3.pdf)
+* 📂 **Evidencia:** [**Documento de Estrategia de Pruebas Actualizado**](https://github.com/user-attachments/files/18726753/Estrategia.de.pruebas.grupo.21.-.semana.3.pdf)
+
 
 
 ### 🔧 **Definición de Frameworks y Ambientes**  
