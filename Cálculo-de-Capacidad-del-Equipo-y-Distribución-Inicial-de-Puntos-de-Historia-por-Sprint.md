@@ -26,9 +26,9 @@ Dado que se ha priorizado un total de **100 puntos de historia** para los próxi
 
 
 - **Velocidad estimada aproximada por sprint**, considerando que los sprints tienen diferente duración:  
-  - **Sprint 1 (2 semanas)**:  `30 puntos de historia`  
-  - **Sprint 2 (2 semanas)**:  `35 puntos de historia`  
-  - **Sprint 3 (3 semanas)**:  `35 puntos de historia`  
+  - **Sprint 1 (2 semanas)**:  `28 puntos de historia`  
+  - **Sprint 2 (2 semanas)**:  `30 puntos de historia`  
+  - **Sprint 3 (3 semanas)**:  `42 puntos de historia`  
 
 ## Distribución de Puntos de Historia por Sprint  
 
@@ -36,9 +36,9 @@ La asignación de los puntos de historia en los próximos sprints queda distribu
 
 | Sprint | Duración (semanas) | Puntos de Historia Aproximados |
 |--------|------------------|-----------------------------|
-| **Sprint 1** | 2 semanas | **30 puntos** |
-| **Sprint 2** | 2 semanas | **35 puntos** |
-| **Sprint 3** | 3 semanas | **35 puntos** |
+| **Sprint 1** | 2 semanas | **28 puntos** |
+| **Sprint 2** | 2 semanas | **30 puntos** |
+| **Sprint 3** | 3 semanas | **42 puntos** |
 
 Esta distribución garantiza que la capacidad del equipo sea utilizada de manera eficiente y permite que el último sprint (de 3 semanas) sirva para completar funcionalidades críticas, realizar optimizaciones o resolver cualquier posible deuda técnica acumulada en los sprints anteriores.
 
