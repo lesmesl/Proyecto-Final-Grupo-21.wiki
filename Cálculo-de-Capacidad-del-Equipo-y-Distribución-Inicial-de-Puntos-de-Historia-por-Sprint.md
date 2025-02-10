@@ -14,11 +14,7 @@ El equipo está conformado por **4 desarrolladores**, cada uno con una disponibi
 La disponibilidad total del equipo por semana se calcula de la siguiente manera:  
 
 - **Mínimo**: 4 desarrolladores × 12 horas/semana = **48 horas por semana**  
-- **Máximo**: 4 desarrolladores × 16 horas/semana = **64 horas por semana**  
 
-Promediando la disponibilidad, el equipo cuenta con aproximadamente:  
-
-- **(48 + 64) / 2 = 56 horas por semana**  
 
 ### **Estimación de Velocidad del Equipo** 
  
