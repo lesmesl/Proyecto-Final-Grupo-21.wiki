@@ -22,7 +22,7 @@ El backend será desarrollado con **FastAPI**, debido a que:
 - **Facilita la construcción de APIs de alto rendimiento** utilizando comunicación asincrónica, lo que es crucial para manejar múltiples solicitudes simultáneas en **pedidos, inventario y logística**.  
 - **Permite validación automática de datos**, lo que reduce errores en la manipulación de información al procesar órdenes de compra y actualizaciones de inventario.  
 - Se integra fácilmente con bases de datos, lo que garantiza **transacciones seguras y consistentes** en la base de datos, un factor crítico para la gestión de inventario y ventas.  
-- **Es compatible con AWS Lambda**, lo que facilita su despliegue en un entorno serverless, optimizando costos y asegurando **alta disponibilidad**.  
+- **Se desplegará en AWS ECS**, asegurando alta disponibilidad, escalabilidad y administración eficiente de contenedores.    
 
 
 ### **Frontend Web - Angular**  
@@ -50,19 +50,21 @@ Se ha seleccionado **Playwright** como framework de pruebas, ya que cumple con l
 - **Permite la ejecución de pruebas en paralelo**, reduciendo el tiempo requerido para validar nuevas funcionalidades y asegurando entregas rápidas en CI/CD. 
 
 ### **Pruebas de Carga - Locust** 
--Respuestas de Endpoint  
- 
+
+* Locust será utilizado para **pruebas de carga y estrés en el backend (FastAPI en AWS ECS)
+* Nos permitirá analizar y mejorar la capacidad del sistema para gestionar un alto volumen de usuarios concurrentes sin comprometer su rendimiento. Además, permitirá simular cargas de trabajo realistas en los endpoints de FastAPI, evaluando su capacidad de respuesta bajo condiciones de alta demanda. De este modo, podremos medir el desempeño y la gestión de pedidos, la sincronización de inventarios y la actualización de rutas de entrega, asegurando un funcionamiento óptimo en cada uno de estos módulos críticos.
 
 ### **Infraestructura Cloud en AWS**  
 
 El despliegue del sistema se realizará en **AWS**, asegurando una solución **escalable, flexible y segura**.  
 
-- **AWS Lambda:** Permite ejecutar funciones serverless sin necesidad de administrar servidores, asegurando **alta disponibilidad y escalabilidad**.  
+- **AWS ECS:** Será el servicio de orquestación de contenedores encargado de ejecutar los microservicios de CCP, garantizando alta disponibilidad, escalabilidad y gestión eficiente de los recursos. 
 - **AWS SQS:** Facilita la comunicación entre microservicios mediante eventos, optimizando tiempos de respuesta en **ventas, inventario y logística**.  
 - **AWS RDS:** Cada microservicio tendrá su propia base de datos, garantizando **independencia, escalabilidad y consistencia transaccional**.  
 
 - **AWS Timestream:** Se utilizará para gestionar datos de series de tiempos, cada pulso o evento , envío de GPS se va a guardar en esa base de datos con una marca de tiempo, con base en el tiempo donde estaba el camión, traduciéndolo en un mapa con las coordenadas gps, permitiendo análisis predictivo para mejorar la planeación de compras y logística.  
-- **AWS Kinesis:**  Buscar los datos del proyecto que justifica
+- **AWS Kinesis:** Será utilizado en los casos donde se requiera captura de eventos GPS para mejorar la planificación de rutas, predicción de demanda con análisis en tiempo real y mejora en la comunicación entre módulos de ventas e inventario. Permite el procesamiento de datos en tiempo real para mejorar la logística, la gestión de inventarios y la optimización de pedidos.
+
 
 Este stack garantiza **una plataforma moderna, eficiente y preparada para el crecimiento de CCP**.  
 
