@@ -22,7 +22,7 @@ Promediando la disponibilidad, el equipo cuenta con aproximadamente:
 
 ### **Estimación de Velocidad del Equipo** 
  
-Dado que se ha priorizado un total de **100 puntos de historia** para los próximos sprints y se cuenta con **7 semanas** para completarlos, el cálculo de velocidad es el siguiente:  
+Dado que se ha priorizado un total de **100 a 130 puntos de historia** para los próximos sprints y se cuenta con **7 semanas** para completarlos, el cálculo de velocidad es el siguiente:  
 
 - **Velocidad escogida estimada por semana**:  
 
