@@ -25,7 +25,6 @@
 
 * 📂 **Evidencia:** [Documento de ASRs ajustado](#)  
 * 📂 **Evidencia:** [Documento de Frameworks refinado](#)  
-* 📂 **Evidencia:** [Documento de Pruebas Refinado](#)  
 
 ### 🎥 **Showcase - Presentación de Avance*  
 ✔️ Se entregó un **video con evidencias de los avances arquitectónicos**.  
