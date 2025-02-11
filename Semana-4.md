@@ -1,4 +1,4 @@
-## 📅 **Semana 4 - Diseño de Arquitectura y Diseño  de Experimentos ** ✅  
+## 📅 **Semana 4 - Diseño de Arquitectura y Diseño  de Experimentos** ✅  
 
 ### 🏛️ **Diseño, Modelos de Arquitectura y Patrones de Diseño**  
 ✔️ Se incluyeron los **modelos de arquitectura (funcional, despliegue e información, y concurrencia)**.  
