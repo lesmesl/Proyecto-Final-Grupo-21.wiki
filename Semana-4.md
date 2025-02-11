@@ -5,28 +5,28 @@
 ✔️ Se justificaron los **patrones de diseño seleccionados** y su alineación con los atributos de calidad.  
 ✔️ Se diseñaron **experimentos de arquitectura** para validar hipótesis.  
 
-* 📂 **Evidencia:** [Documento Hoja de Trabajo con Avance de los Modelos de Arquitectura, patrones detallados y experimentos Proyecto CCP](#)  
+* 📂 **Evidencia:** [**Documento Hoja de Trabajo con Avance de los Modelos de Arquitectura, Patrones Detallados y Experimentos Proyecto CCP**](#)  
 
 ### 🧪 **Refinamiento de Estrategia de Pruebas**  
 ✔️ Se realizó un ajuste en la estrategia de pruebas según necesidades detectadas.  
 
-* 📂 **Evidencia:** [Documento de Estrategia de Pruebas Refinada](#)  
+* 📂 **Evidencia:** [**Documento de Estrategia de Pruebas Refinada**]()  
 
 ### 📊 **Plan de Trabajo y Tablero**  
 ✔️ Se actualizó el **tablero del proyecto** reflejando el progreso de la arquitectura.  
 
-* 📂 **Evidencia:** [Tablero actualizado en JIRA]()  
-* 📂 **Evidencia:** [Tablero actualizado en Github]()  
+* 📂 **Evidencia:** [**Tablero actualizado en JIRA**]()  
+* 📂 **Evidencia:** [**Tablero actualizado en Github**]()  
 
 ### 📊 **Ajustes de Documentos según Retroalimentación**
 ✔️ Se realizaron ajustes en el **documento de ASRs**, asegurando el cumplimiento del esquema requerido.  
 ✔️ Se refinó el **documento de Frameworks**, incluyendo una descripción detallada de las librerías a utilizar.  
 ✔️ Se alineó la documentación de **Frameworks** con el documento de pruebas refinado.  
 
-* 📂 **Evidencia:** [Documento de ASRs ajustado](#)  
-* 📂 **Evidencia:** [Documento de Frameworks refinado](#)  
+* 📂 **Evidencia:** [**Documento de ASRs ajustado**]()  
+* 📂 **Evidencia:** [**Documento de Frameworks refinado**]()  
 
 ### 🎥 **Showcase - Presentación de Avance*  
 ✔️ Se entregó un **video con evidencias de los avances arquitectónicos**.  
 
-* 📂 **Evidencia:** [Video de Entrega 4 Semana 4 Proyecto Final 1 Grupo 21]()  
+* 📂 **Evidencia:** [**Video de Entrega 4 Semana 4 Proyecto Final 1 Grupo 21**]()  
