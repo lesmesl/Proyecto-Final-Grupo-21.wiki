@@ -24,7 +24,7 @@
 ✔️ Se alineó la documentación de **Frameworks** con el documento de pruebas refinado.  
 
 * 📂 **Evidencia:** [**Documento de ASRs ajustado**]()  
-* 📂 **Evidencia:** [**Documento de Frameworks refinado**]()  
+* 📂 **Evidencia:** [**Documento de Frameworks refinado**](https://github.com/lesmesl/Proyecto-Final-Grupo-21/wiki/Documento-de-Frameworks-Refinado-Semana-4)  
 
 ### 🎥 **Showcase - Presentación de Avance*  
 ✔️ Se entregó un **video con evidencias de los avances arquitectónicos**.  
