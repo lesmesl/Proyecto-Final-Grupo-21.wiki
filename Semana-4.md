@@ -26,7 +26,7 @@
 * 📂 **Evidencia:** [**Documento de ASRs ajustado**]()  
 * 📂 **Evidencia:** [**Documento de Frameworks refinado**](https://github.com/lesmesl/Proyecto-Final-Grupo-21/wiki/Documento-de-Frameworks-Refinado-Semana-4)  
 
-### 🎥 **Showcase - Presentación de Avance*  
+### 🎥 **Showcase - Presentación de Avance** 
 ✔️ Se entregó un **video con evidencias de los avances arquitectónicos**.  
 
 * 📂 **Evidencia:** [**Video de Entrega 4 Semana 4 Proyecto Final 1 Grupo 21**]()  
