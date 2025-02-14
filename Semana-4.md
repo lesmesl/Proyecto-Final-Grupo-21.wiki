@@ -15,8 +15,8 @@
 ### 📊 **Plan de Trabajo y Tablero**  
 ✔️ Se actualizó el **tablero del proyecto** reflejando el progreso de la arquitectura.  
 
-* 📂 **Evidencia:** [**Tablero actualizado en JIRA**]()  
-* 📂 **Evidencia:** [**Tablero actualizado en Github**]()  
+* 📂 **Evidencia:** [**Tablero actualizado en JIRA**](https://proyecto-final-grupo-21-andes.atlassian.net/jira/software/projects/PFG2/boards/1/backlog)  
+* 📂 **Evidencia:** [**Tablero actualizado en Github**](https://github.com/users/lesmesl/projects/3/views/1)  
 
 ### 📊 **Ajustes de Documentos según Retroalimentación**
 ✔️ Se realizaron ajustes en el **documento de ASRs**, asegurando el cumplimiento del esquema requerido.  
