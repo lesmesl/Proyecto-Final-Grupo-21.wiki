@@ -13,7 +13,7 @@
 ### 🧪 **Refinamiento de Estrategia de Pruebas**  
 ✔️ Se realizó un ajuste en la estrategia de pruebas según necesidades detectadas.  
 
-* 📂 **Evidencia:** [**Documento de Estrategia de Pruebas Refinada**](https://github.com/user-attachments/files/18816795/Estrategia.de.pruebas.grupo.21.-.semana.4.pdf)
+* 📂 **Evidencia:** [**Documento de Estrategia de Pruebas Refinada**](https://github.com/user-attachments/files/18816801/Estrategia.de.pruebas.grupo.21.-.semana.4.pdf)
 
 
 
