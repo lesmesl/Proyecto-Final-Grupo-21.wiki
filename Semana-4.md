@@ -19,11 +19,11 @@
 * 📂 **Evidencia:** [**Tablero actualizado en Github**](https://github.com/users/lesmesl/projects/3/views/1)  
 
 ### 📊 **Ajustes de Documentos según Retroalimentación**
-✔️ Se realizaron ajustes en el **documento de ASRs**, asegurando el cumplimiento del esquema requerido.  
+✔️ Se realizaron ajustes en el **documento de HU-ESC Calidad**, asegurando el cumplimiento del esquema requerido.  
 ✔️ Se refinó el **documento de Frameworks**, incluyendo una descripción detallada de las librerías a utilizar.  
 ✔️ Se alineó la documentación de **Frameworks** con el documento de pruebas refinado.  
 
-* 📂 **Evidencia:** [**Documento de HU y ASRs ajustado**](https://github.com/user-attachments/files/18816167/MISW4501-Proyecto.Final.Grupo.21-Documento.de.Historias.de.Usuario.y.Escenarios.de.Calidad.Proyecto.CCP-Semana4.pdf)
+* 📂 **Evidencia:** [**Documento de HU y Escenarios ajustado**](https://github.com/user-attachments/files/18816167/MISW4501-Proyecto.Final.Grupo.21-Documento.de.Historias.de.Usuario.y.Escenarios.de.Calidad.Proyecto.CCP-Semana4.pdf)
 * 📂 **Evidencia:** [**Documento de Frameworks refinado**](https://github.com/lesmesl/Proyecto-Final-Grupo-21/wiki/Documento-de-Frameworks-Refinado-Semana-4)  
 
 ### 🎥 **Showcase - Presentación de Avance** 
