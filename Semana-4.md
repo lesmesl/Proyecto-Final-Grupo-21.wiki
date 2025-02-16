@@ -5,7 +5,10 @@
 ✔️ Se justificaron los **patrones de diseño seleccionados** y su alineación con los atributos de calidad.  
 ✔️ Se diseñaron **experimentos de arquitectura** para validar hipótesis.  
 
-* 📂 **Evidencia:** [**Documento Hoja de Trabajo con Avance de los Modelos de Arquitectura, Patrones Detallados y Experimentos Proyecto CCP**](#)  
+* 📂 **Evidencia:** [**Documento Hoja de Trabajo con Avance de los Modelos de Arquitectura, Patrones Detallados y Experimentos Proyecto CCP**]()  
+* 📂 **Evidencia:** [**Vista Funcional**](https://github.com/user-attachments/assets/c5ea6785-cace-40a2-8ae2-c27112441571)  
+* 📂 **Evidencia:** [**Vista Despliegue**](https://github.com/user-attachments/assets/b439ce96-c5cf-4d33-ba1b-04c007809a67)  
+* 📂 **Evidencia:** [**Vista de Información**](https://github.com/user-attachments/assets/fb665d7e-7e12-4600-b54f-130b695b5b98)  
 
 ### 🧪 **Refinamiento de Estrategia de Pruebas**  
 ✔️ Se realizó un ajuste en la estrategia de pruebas según necesidades detectadas.  
