@@ -34,4 +34,4 @@
 ### 🎥 **Showcase - Presentación de Avance** 
 ✔️ Se entregó un **video con evidencias de los avances arquitectónicos**.  
 
-* 📂 **Evidencia:** [**Video de Entrega 4 Semana 4 Proyecto Final 1 Grupo 21**]()  
+* 📂 **Evidencia:** [**Video de Entrega 4 Semana 4 Proyecto Final 1 Grupo 21**](https://uniandes.voicethread.com/myvoice/thread/29952956)  
