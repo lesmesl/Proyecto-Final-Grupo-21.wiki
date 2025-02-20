@@ -1,0 +1,38 @@
+## 📅 **Semana 7 - Versión Final del Prototipo y Resultados de Experimentación** ✅  
+
+### 📱 **Versión Final del Prototipo**  
+✔️ Se entregó la **versión final de la aplicación web**, incluyendo navegación a la funcionalidad definida y condiciones de usabilidad.  
+✔️ Se entregó la **versión final de la aplicación móvil**, incluyendo navegación a la funcionalidad definida y condiciones de usabilidad.  
+
+* 📂 **Evidencia:** [**Versión Final del Prototipo Web**]()  
+* 📂 **Evidencia:** [**Versión Final del Prototipo Móvil**]()  
+
+### 🧪 **Resultados Finales de Experimentación**  
+✔️ Se recopilaron **evidencias de la experimentación**.  
+✔️ Se realizó el **análisis de resultados**, indicando si se cumplieron o no las hipótesis de diseño.  
+
+* 📂 **Evidencia:** [**Documento de Evidencias de Experimentación**]()  
+* 📂 **Evidencia:** [**Análisis de Resultados de Experimentación**]()  
+
+### 🏗️ **Documento de Arquitectura Ajustado**  
+✔️ Se realizaron **ajustes finales en los modelos de arquitectura y diseño**, basados en los resultados de experimentación.  
+
+* 📂 **Evidencia:** [**Documento de Arquitectura Ajustado - Versión Final**]()  
+
+### 📋 **Versión Inicial del Plan de Trabajo - Proyecto Final 2**  
+✔️ Se definió la **versión inicial del plan de trabajo** para los sprints 1, 2 y 3 del Proyecto Final 2.  
+✔️ Se documentó la **versión inicial de historias de usuario refinadas** para el Sprint 1 del Proyecto Final 2.  
+
+* 📂 **Evidencia:** [**Plan de Trabajo - Proyecto Final 2**]()  
+* 📂 **Evidencia:** [**Historias de Usuario Refinadas - Sprint 1**]()  
+
+### 📊 **Plan de Trabajo y Tablero**  
+✔️ Se actualizó el **tablero del proyecto**, reflejando el avance en la arquitectura y desarrollo.  
+
+* 📂 **Evidencia:** [**Tablero actualizado en JIRA**](https://proyecto-final-grupo-21-andes.atlassian.net/jira/software/projects/PFG2/boards/1/backlog)  
+* 📂 **Evidencia:** [**Tablero actualizado en Github**](https://github.com/users/lesmesl/projects/3/views/1)  
+
+### 🎥 **Showcase - Presentación de Avance**  
+✔️ Se entregó un **video con evidencias del avance final del prototipo, experimentación y ajustes arquitectónicos**.  
+
+* 📂 **Evidencia:** [**Video de Entrega 7 Semana 7 Proyecto Final 1 Grupo 21**]()  
