@@ -7,6 +7,7 @@
 ✔️ Se refinaron los **patrones de diseño detallado de la semana anterior**, justificando su selección en relación con los ASRs del proyecto.  
 
 * 📂 **Evidencia:** [**Documento Hoja de Trabajo con Arquitectura Refinada y Patrones Detallados**]()
+* 📂 **Evidencia:** [**Documento Hoja de Trabajo con Arquitectura Refinada y Patrones Detallados-Documento PPT Backup**](https://uniandes-my.sharepoint.com/:p:/g/personal/i_sinning_uniandes_edu_co/EXnujkIBHrhIkaiFxWMvPrIBlEs6IXi7LlVTca0yje65XA?e=BZDyda)
 * 📂 **Evidencia:** [**Vista Funcional Refinada**]()  
 * 📂 **Evidencia:** [**Vista Despliegue Refinada**](https://github.com/user-attachments/assets/706ff99f-a370-4539-965a-87766b9e1ebd)
 * 📂 **Evidencia:** [**Vista de Información Refinada**](https://github.com/user-attachments/assets/061c8bc9-0053-4cce-b99f-b4a2987e47bb)
@@ -15,6 +16,7 @@
 ✔️ Se documentó el **diseño final de los experimentos**, incluyendo propósito, respuesta esperada, interpretación de resultados, tecnologías y esfuerzos asociados.  
 
 * 📂 **Evidencia:** [**Documento con Diseño de los Experimentos Refinado**](https://github.com/user-attachments/files/18933507/MISW4501-Proyecto.Finall.Grupo.21-.Documento.con.diseno.final.de.los.experimentos.Proyecto.CCP.pdf)
+* 📂 **Evidencia:** [**Documento con Diseño de los Experimentos Refinado-Documento PPT Backup**](https://uniandes-my.sharepoint.com/:p:/g/personal/i_sinning_uniandes_edu_co/EQlCZ3zzPTxPhYqE8ydeDo8BNL2hOXBUBe9KI7g1pMLLQA?e=FhjY8m) 
 
 ### 🔍 **Refinamiento de Estrategia de Pruebas**  
 ✔️ Se ajustó la **estrategia de pruebas** según los aprendizajes de la iteración anterior.  
