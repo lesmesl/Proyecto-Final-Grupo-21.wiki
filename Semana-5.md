@@ -6,9 +6,9 @@
 ✔️ Se incluyó la **vista de información con modelos de datos, flujos de control, estructuras de datos y estrategia de replicación**.  
 ✔️ Se refinaron los **patrones de diseño detallado de la semana anterior**, justificando su selección en relación con los ASRs del proyecto.  
 
-* 📂 **Evidencia:** [**Documento Hoja de Trabajo con Arquitectura Refinada y Patrones Detallados**]()
+* 📂 **Evidencia:** [**Documento Hoja de Trabajo con Arquitectura Refinada y Patrones Detallados**](https://github.com/user-attachments/files/18933946/MISW4501-Proyecto.Finall.Grupo.21-.Documento.de.arquitectura.refinado.y.detallado.Proyecto.CCP.pdf)
 * 📂 **Evidencia:** [**Documento Hoja de Trabajo con Arquitectura Refinada y Patrones Detallados-Documento PPT Backup**](https://uniandes-my.sharepoint.com/:p:/g/personal/i_sinning_uniandes_edu_co/EXnujkIBHrhIkaiFxWMvPrIBlEs6IXi7LlVTca0yje65XA?e=BZDyda)
-* 📂 **Evidencia:** [**Vista Funcional Refinada**]()  
+* 📂 **Evidencia:** [**Vista Funcional Refinada**](https://github.com/user-attachments/assets/ed6d36a8-1d45-4d1e-9b06-8f3e40a2ca63)
 * 📂 **Evidencia:** [**Vista Despliegue Refinada**](https://github.com/user-attachments/assets/706ff99f-a370-4539-965a-87766b9e1ebd)
 * 📂 **Evidencia:** [**Vista de Información Refinada**](https://github.com/user-attachments/assets/061c8bc9-0053-4cce-b99f-b4a2987e47bb)
 
