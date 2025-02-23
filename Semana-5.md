@@ -8,13 +8,13 @@
 
 * 📂 **Evidencia:** [**Documento Hoja de Trabajo con Arquitectura Refinada y Patrones Detallados**]()
 * 📂 **Evidencia:** [**Vista Funcional Refinada**]()  
-* 📂 **Evidencia:** [**Vista Despliegue Refinada**]()  
-* 📂 **Evidencia:** [**Vista de Información Refinada**]()  
+* 📂 **Evidencia:** [**Vista Despliegue Refinada**](https://github.com/user-attachments/assets/706ff99f-a370-4539-965a-87766b9e1ebd)
+* 📂 **Evidencia:** [**Vista de Información Refinada**](https://github.com/user-attachments/assets/061c8bc9-0053-4cce-b99f-b4a2987e47bb)
 
 ### 🧪 **Diseño Final de los Experimentos**  
 ✔️ Se documentó el **diseño final de los experimentos**, incluyendo propósito, respuesta esperada, interpretación de resultados, tecnologías y esfuerzos asociados.  
 
-* 📂 **Evidencia:** [**Documento con Diseño de los Experimentos Refinado**]()  
+* 📂 **Evidencia:** [**Documento con Diseño de los Experimentos Refinado**](https://github.com/user-attachments/files/18933507/MISW4501-Proyecto.Finall.Grupo.21-.Documento.con.diseno.final.de.los.experimentos.Proyecto.CCP.pdf)
 
 ### 🔍 **Refinamiento de Estrategia de Pruebas**  
 ✔️ Se ajustó la **estrategia de pruebas** según los aprendizajes de la iteración anterior.  
