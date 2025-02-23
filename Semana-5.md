@@ -32,4 +32,4 @@
 ### 🎥 **Showcase - Presentación de Avance**  
 ✔️ Se entregó un **video con evidencias del refinamiento arquitectónico y validación de experimentos**.  
 
-* 📂 **Evidencia:** [**Video de Entrega 5 Semana 5 Proyecto Final 1 Grupo 21**]()  
+* 📂 **Evidencia:** [**Video de Entrega 5 Semana 5 Proyecto Final 1 Grupo 21**](https://uniandes.voicethread.com/myvoice/thread/29991649/169507564)  
