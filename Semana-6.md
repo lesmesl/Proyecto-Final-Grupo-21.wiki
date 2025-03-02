@@ -5,6 +5,7 @@
 ✔️ Se realizó el **análisis de resultados**, justificando las decisiones de diseño y señalando aquellas que requieren corrección o revisión.  
 
 * 📂 **Evidencia:** [**Documento de Avance en la Validación de Experimentos**](https://uniandes-my.sharepoint.com/:p:/g/personal/i_sinning_uniandes_edu_co/EUyeJDILMCBNm-qAaeNOdRUBWxvCL0p9OBMcaDL9OF5J-A?e=DsU86L)  
+* 📂 **Evidencia:** [**Código de Avance en la Validación de Experimentos**](https://github.com/lesmesl/Proyecto-Final-Grupo-21/tree/main/app) 
 
 ### 📱 **Avances del Prototipo Versión Web/Móvil**  
 ✔️ Se presentó un **avance en la versión web**, incluyendo navegación sobre la funcionalidad definida.  
