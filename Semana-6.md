@@ -1,24 +1,27 @@
-## 📅 **Semana 6 - Validación de ASRs, Prototipos y Ajustes de Arquitectura** ✅  
+## 📅 **Semana 6 - Avance de Validación de Experimentos ASRs, Prototipos y de Arquitectura** ✅  
 
 ### 🏛️ **Avance en la Ejecución de los Experimentos de Arquitectura**  
 ✔️ Se avanzó en la **ejecución de los experimentos** para la validación de los ASR.  
 ✔️ Se realizó el **análisis de resultados**, justificando las decisiones de diseño y señalando aquellas que requieren corrección o revisión.  
 
-* 📂 **Evidencia:** [**Documento de Avance en la Validación de Experimentos**]()  
+* 📂 **Evidencia:** [**Documento de Avance en la Validación de Experimentos**](https://uniandes-my.sharepoint.com/:p:/g/personal/i_sinning_uniandes_edu_co/EUyeJDILMCBNm-qAaeNOdRUBWxvCL0p9OBMcaDL9OF5J-A?e=DsU86L)  
 
 ### 📱 **Avances del Prototipo Versión Web/Móvil**  
 ✔️ Se presentó un **avance en la versión web**, incluyendo navegación sobre la funcionalidad definida.  
 ✔️ Se presentó un **avance en la versión móvil**, incluyendo navegación sobre la funcionalidad definida.  
 ✔️ Se implementaron **condiciones de usabilidad**, incluyendo accesibilidad, localización e internacionalización.  
 
-* 📂 **Evidencia:** [**Prototipo Web - Avance de Navegación**]()  
-* 📂 **Evidencia:** [**Prototipo Móvil - Avance de Navegación**]()  
-* 📂 **Evidencia:** [**Condiciones de Usabilidad Implementadas**]()  
+* 📂 **Evidencia:** [**Avances del prototipo versión web/móvil**]()  
 
 ### 🏗️ **Documento de Arquitectura Ajustado**  
-✔️ Se realizaron **ajustes en los modelos de arquitectura y diseño**, basados en los resultados de experimentación.  
+✔️ Se realizaron **modelos de arquitectura y diseño**, basados en los resultados de experimentación.  
 
-* 📂 **Evidencia:** [**Documento de Arquitectura Ajustado**]()  
+* 📂 **Evidencia:** [**Documento de Arquitectura**](https://uniandes-my.sharepoint.com/:p:/g/personal/i_sinning_uniandes_edu_co/EaR5k04PxStBl9EOty4grtoBO231UtyijFd-PR-LA6MEyQ?e=B3MgRt)  
+
+### 🔍 **Refinamiento de Estrategia de Pruebas**  
+✔️ Se ajustó la **estrategia de pruebas** según los aprendizajes de la iteración.  
+
+* 📂 **Evidencia:** [**Documento de Estrategia de Pruebas Refinado**]()
 
 ### 📊 **Plan de Trabajo y Tablero**  
 ✔️ Se actualizó el **tablero del proyecto**, reflejando el avance de la arquitectura y desarrollo.  
