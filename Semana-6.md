@@ -3,8 +3,8 @@
 ### 🏛️ **Avance en la Ejecución de los Experimentos de Arquitectura**  
 ✔️ Se avanzó en la **ejecución de los experimentos** para la validación de los ASR.  
 
+* 📂 **Evidencia:** [**Resumen de Avance en la Validación de Experimentos Documento PDF**](https://github.com/user-attachments/files/19046458/MISW4501-Proyecto.Final.-.Grupo.21.-.Documento.de.Avance.en.la.Validacion.de.Experimentos.Resumen_de_Avances_experimento_1.pdf) 
 * 📂 **Evidencia:** [**Resumen de Avance en la Validación de Experimentos Documento PPT**](https://uniandes-my.sharepoint.com/:p:/g/personal/i_sinning_uniandes_edu_co/EUyeJDILMCBNm-qAaeNOdRUBWxvCL0p9OBMcaDL9OF5J-A?e=DsU86L ) 
-* 📂 **Evidencia:** [**Resumen de Avance en la Validación de Experimentos Documento PDF**](https://github.com/user-attachments/files/19046458/MISW4501-Proyecto.Final.-.Grupo.21.-.Documento.de.Avance.en.la.Validacion.de.Experimentos.Resumen_de_Avances_experimento_1.pdf)  
 * 📂 **Evidencia:** [**Código de Avance en la Validación de Experimentos**](https://github.com/lesmesl/Proyecto-Final-Grupo-21/tree/main/app) 
 
 ### 📱 **Avances del Prototipo Versión Web/Móvil**  
@@ -33,4 +33,4 @@
 ### 🎥 **Showcase - Presentación de Avance**  
 ✔️ Se entregó un **video con evidencias del avance en la validación de Experimentos ASRs, prototipos y ajustes arquitectónicos**.  
 
-* 📂 **Evidencia:** [**Video de Entrega 6 Semana 6 Proyecto Final 1 Grupo 21**]()  
+* 📂 **Evidencia:** [**Video de Entrega 6 Semana 6 Proyecto Final 1 Grupo 21**](https://uniandes.voicethread.com/myvoice/thread/30031488/169762067)  
