@@ -12,10 +12,10 @@
 ✔️ Se presentó un **avance en la versión móvil**, incluyendo navegación sobre la funcionalidad definida.  
 ✔️ Se implementaron **condiciones de usabilidad**, incluyendo accesibilidad, localización e internacionalización.  
 
-* 📂 **Evidencia:** [**Avances del prototipo versión web/móvil**]()  
+* 📂 **Evidencia:** [**Avances del prototipo versión web/móvil**](https://www.figma.com/design/r7zBPdTeN6hkcnbRu9soCJ/Proyecto-CCP-Grupo-21?node-id=1-2&t=1c2cjc3o8Cl9rTGU-1)  
 
 ### 🏗️ **Documento de Arquitectura Ajustado**  
-✔️ Se realizaron **modelos de arquitectura y diseño**, basados en los resultados de experimentación.  
+✔️ Se realizaron **modelos de arquitectura y diseño**.  
 
 * 📂 **Evidencia:** [**Documento de Arquitectura**](https://uniandes-my.sharepoint.com/:p:/g/personal/i_sinning_uniandes_edu_co/EaR5k04PxStBl9EOty4grtoBO231UtyijFd-PR-LA6MEyQ?e=B3MgRt)  
 
