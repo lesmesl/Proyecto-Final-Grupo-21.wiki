@@ -17,8 +17,11 @@ El flujo de trabajo para el desarrollo se encuentra en [**Flujos de Trabajo**](h
 
 ## Enlaces al Repositorio del Proyecto
 * [**Respositorio**](https://github.com/lesmesl/Proyecto-Final-Grupo-21)
+* [**Readme**](https://github.com/lesmesl/Proyecto-Final-Grupo-21/blob/main/readme.md)
+* [**Código APP**](https://github.com/lesmesl/Proyecto-Final-Grupo-21/tree/main/app)
 * [**Wiki**](https://github.com/lesmesl/Proyecto-Final-Grupo-21/wiki)
 * [**Trabajo del equipo semanal**](https://github.com/users/lesmesl/projects/3/views/1)
+
 
 ## Enlaces Jira
 * [**Tablero de épicas con sus features**](https://proyecto-final-grupo-21-andes.atlassian.net/issues/PFG2-5?jql=issueKey%20in%20%28PFG2-2%2CPFG2-3%2CPFG2-4%2CPFG2-5%29)
