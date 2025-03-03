@@ -22,7 +22,8 @@
 ### 🔍 **Refinamiento de Estrategia de Pruebas**  
 ✔️ Se ajustó la **estrategia de pruebas** según los aprendizajes de la iteración.  
 
-* 📂 **Evidencia:** [**Documento de Estrategia de Pruebas Refinado**]()
+* 📂 **Evidencia:** [**Documento de Estrategia de Pruebas Refinado**](https://github.com/user-attachments/files/19046307/Estrategia.de.pruebas.grupo.21.-.semana.6.pdf)
+
 
 ### 📊 **Plan de Trabajo y Tablero**  
 ✔️ Se actualizó el **tablero del proyecto**, reflejando el avance de la arquitectura y desarrollo.  
