@@ -3,7 +3,7 @@
 ### 🏛️ **Avance en la Ejecución de los Experimentos de Arquitectura**  
 ✔️ Se avanzó en la **ejecución de los experimentos** para la validación de los ASR.  
 
-* 📂 **Evidencia:** [**Documento de Avance en la Validación de Experimentos**](https://uniandes-my.sharepoint.com/:p:/g/personal/i_sinning_uniandes_edu_co/EUyeJDILMCBNm-qAaeNOdRUBWxvCL0p9OBMcaDL9OF5J-A?e=DsU86L)  
+* 📂 **Evidencia:** [**Documento de Avance en la Validación de Experimentos**](https://github.com/user-attachments/files/19046458/MISW4501-Proyecto.Final.-.Grupo.21.-.Documento.de.Avance.en.la.Validacion.de.Experimentos.Resumen_de_Avances_experimento_1.pdf)  
 * 📂 **Evidencia:** [**Código de Avance en la Validación de Experimentos**](https://github.com/lesmesl/Proyecto-Final-Grupo-21/tree/main/app) 
 
 ### 📱 **Avances del Prototipo Versión Web/Móvil**  
