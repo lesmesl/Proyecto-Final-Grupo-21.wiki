@@ -4,20 +4,18 @@
 ✔️ Se entregó la **versión final de la aplicación web**, incluyendo navegación a la funcionalidad definida y condiciones de usabilidad.  
 ✔️ Se entregó la **versión final de la aplicación móvil**, incluyendo navegación a la funcionalidad definida y condiciones de usabilidad.  
 
-* 📂 **Evidencia:** [**Versión Final del Prototipo Web**]()  
-* 📂 **Evidencia:** [**Versión Final del Prototipo Móvil**]()  
+* 📂 **Evidencia:** [**Versión final del prototipo**]()  
 
 ### 🧪 **Resultados Finales de Experimentación**  
 ✔️ Se recopilaron **evidencias de la experimentación**.  
 ✔️ Se realizó el **análisis de resultados**, indicando si se cumplieron o no las hipótesis de diseño.  
 
-* 📂 **Evidencia:** [**Documento de Evidencias de Experimentación**]()  
-* 📂 **Evidencia:** [**Análisis de Resultados de Experimentación**]()  
+* 📂 **Evidencia:** [**Documento de Resultados finales de experimentación**](https://uniandes-my.sharepoint.com/:p:/g/personal/i_sinning_uniandes_edu_co/ESHSgqUoIAlEjZpoVo_sM-kBNzLVW3dVr6yFY9TyivT1iw?e=GBC8No)  
 
 ### 🏗️ **Documento de Arquitectura Ajustado**  
 ✔️ Se realizaron **ajustes finales en los modelos de arquitectura y diseño**, basados en los resultados de experimentación.  
 
-* 📂 **Evidencia:** [**Documento de Arquitectura Ajustado - Versión Final**]()  
+* 📂 **Evidencia:** [**Documento de Arquitectura Ajustado**](https://uniandes-my.sharepoint.com/:p:/g/personal/i_sinning_uniandes_edu_co/EQUxmgTAxn5PqSe11MUU9GwBukfHBopd5-85SL2I2HPloQ?e=IBGTIX)  
 
 ### 📋 **Versión Inicial del Plan de Trabajo - Proyecto Final 2**  
 ✔️ Se definió la **versión inicial del plan de trabajo** para los sprints 1, 2 y 3 del Proyecto Final 2.  
