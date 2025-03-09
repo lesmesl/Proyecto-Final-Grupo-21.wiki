@@ -4,7 +4,9 @@
 ✔️ Se entregó la **versión final de la aplicación web**, incluyendo navegación a la funcionalidad definida y condiciones de usabilidad.  
 ✔️ Se entregó la **versión final de la aplicación móvil**, incluyendo navegación a la funcionalidad definida y condiciones de usabilidad.  
 
-* 📂 **Evidencia:** [**Versión final del prototipo**]()  
+* 📂 [**Figma completo:** ](https://www.figma.com/design/r7zBPdTeN6hkcnbRu9soCJ/Proyecto-CCP-Grupo-21?node-id=1-2&m=dev&t=kd4i7yx0WiFv76IX-1)
+* 📂 **Prototipo funcional Web:** [**Versión final del prototipo**]()  
+* 📂 **Prototipo funcional Movil [**Versión final del prototipo**]()  
 
 ### 🧪 **Resultados Finales de Experimentación**  
 ✔️ Se recopilaron **evidencias de la experimentación**.  
