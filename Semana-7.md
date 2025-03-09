@@ -35,4 +35,4 @@
 ### 🎥 **Showcase - Presentación de Avance**  
 ✔️ Se entregó un **video con evidencias del avance final del prototipo, experimentación y ajustes arquitectónicos**.  
 
-* 📂 **Evidencia:** [**Video de Entrega 7 Semana 7 Proyecto Final 1 Grupo 21**]()  
+* 📂 **Evidencia:** [**Video de Entrega 7 Semana 7 Proyecto Final 1 Grupo 21**](https://uniandes.voicethread.com/myvoice/thread/30060371/169988270)  
