@@ -4,9 +4,9 @@
 ✔️ Se entregó la **versión final de la aplicación web**, incluyendo navegación a la funcionalidad definida y condiciones de usabilidad.  
 ✔️ Se entregó la **versión final de la aplicación móvil**, incluyendo navegación a la funcionalidad definida y condiciones de usabilidad.  
 
-* 📂 [**Figma completo:** ](https://www.figma.com/design/r7zBPdTeN6hkcnbRu9soCJ/Proyecto-CCP-Grupo-21?node-id=1-2&m=dev&t=kd4i7yx0WiFv76IX-1)
+* 📂 [**Figma completo** ](https://www.figma.com/design/r7zBPdTeN6hkcnbRu9soCJ/Proyecto-CCP-Grupo-21?node-id=1-2&m=dev&t=kd4i7yx0WiFv76IX-1)
+* 📂 **Prototipo funcional Movil** [**Versión final del prototipo**](https://www.figma.com/proto/r7zBPdTeN6hkcnbRu9soCJ/Proyecto-CCP-Grupo-21?node-id=1-2&t=iOSkcp1Yl7NozTN4-1)  
 * 📂 **Prototipo funcional Web:** [**Versión final del prototipo**]()  
-* 📂 **Prototipo funcional Movil** [**Versión final del prototipo**]()  
 
 ### 🧪 **Resultados Finales de Experimentación**  
 ✔️ Se recopilaron **evidencias de la experimentación**.  
@@ -24,7 +24,7 @@
 ✔️ Se documentó la **versión inicial de historias de usuario refinadas** para el Sprint 1 del Proyecto Final 2.  
 
 * 📂 **Evidencia:** [**Plan de Trabajo - Proyecto Final 2**](https://proyecto-final-grupo-21-andes.atlassian.net/jira/software/projects/PFG2/boards/1/backlog)  
-* 📂 **Evidencia:** [**Historias de Usuario Refinadas - Sprint 1**]()  
+* 📂 **Evidencia:** [**Historias de Usuario Refinadas - Sprint 1**](https://uniandes-my.sharepoint.com/:w:/g/personal/i_sinning_uniandes_edu_co/ETJVbtAFY8FDntah15SyLVcBLPMuCjZND1v8ecp8qiNQSA?e=tWvuJM)  
 
 ### 📊 **Plan de Trabajo y Tablero**  
 ✔️ Se actualizó el **tablero del proyecto**, reflejando el avance en la arquitectura y desarrollo.  
