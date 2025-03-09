@@ -6,7 +6,7 @@
 
 * 📂 [**Figma completo:** ](https://www.figma.com/design/r7zBPdTeN6hkcnbRu9soCJ/Proyecto-CCP-Grupo-21?node-id=1-2&m=dev&t=kd4i7yx0WiFv76IX-1)
 * 📂 **Prototipo funcional Web:** [**Versión final del prototipo**]()  
-* 📂 **Prototipo funcional Movil [**Versión final del prototipo**]()  
+* 📂 **Prototipo funcional Movil** [**Versión final del prototipo**]()  
 
 ### 🧪 **Resultados Finales de Experimentación**  
 ✔️ Se recopilaron **evidencias de la experimentación**.  
@@ -23,7 +23,7 @@
 ✔️ Se definió la **versión inicial del plan de trabajo** para los sprints 1, 2 y 3 del Proyecto Final 2.  
 ✔️ Se documentó la **versión inicial de historias de usuario refinadas** para el Sprint 1 del Proyecto Final 2.  
 
-* 📂 **Evidencia:** [**Plan de Trabajo - Proyecto Final 2**]()  
+* 📂 **Evidencia:** [**Plan de Trabajo - Proyecto Final 2**](https://proyecto-final-grupo-21-andes.atlassian.net/jira/software/projects/PFG2/boards/1/backlog)  
 * 📂 **Evidencia:** [**Historias de Usuario Refinadas - Sprint 1**]()  
 
 ### 📊 **Plan de Trabajo y Tablero**  
