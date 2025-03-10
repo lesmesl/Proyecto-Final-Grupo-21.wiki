@@ -5,7 +5,7 @@
 ✔️ Se entregó la **versión final de la aplicación móvil**, incluyendo navegación a la funcionalidad definida y condiciones de usabilidad.  
 
 * 📂 [**Figma completo** ](https://www.figma.com/design/r7zBPdTeN6hkcnbRu9soCJ/Proyecto-CCP-Grupo-21?node-id=1-2&m=dev&t=kd4i7yx0WiFv76IX-1)
-* 📂 **Prototipo funcional Movil** [**Versión final del prototipo**](https://www.figma.com/proto/r7zBPdTeN6hkcnbRu9soCJ/Proyecto-CCP-Grupo-21?node-id=1-2&t=iOSkcp1Yl7NozTN4-1)  
+* 📂 **Prototipo funcional Movil** [**Versión final del prototipo**](https://www.figma.com/proto/r7zBPdTeN6hkcnbRu9soCJ/Proyecto-CCP-Grupo-21?page-id=1%3A2&node-id=118-10321&viewport=3297%2C1918%2C0.45&t=VYWBjJLZ9JqdtPPe-1&scaling=min-zoom&content-scaling=fixed&starting-point-node-id=118%3A10321&show-proto-sidebar=1)  
 * 📂 **Prototipo funcional Web:** [**Versión final del prototipo**]()  
 
 ### 🧪 **Resultados Finales de Experimentación**  
