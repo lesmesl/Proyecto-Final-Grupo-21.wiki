@@ -6,7 +6,7 @@
 
 * 📂 [**Figma completo** ](https://www.figma.com/design/r7zBPdTeN6hkcnbRu9soCJ/Proyecto-CCP-Grupo-21?node-id=1-2&m=dev&t=kd4i7yx0WiFv76IX-1)
 * 📂 **Prototipo funcional Movil** [**Versión final del prototipo**](https://www.figma.com/proto/r7zBPdTeN6hkcnbRu9soCJ/Proyecto-CCP-Grupo-21?page-id=1%3A2&node-id=118-10321&viewport=3297%2C1918%2C0.45&t=VYWBjJLZ9JqdtPPe-1&scaling=min-zoom&content-scaling=fixed&starting-point-node-id=118%3A10321&show-proto-sidebar=1)  
-* 📂 **Prototipo funcional Web:** [**Versión final del prototipo**]()  
+* 📂 **Prototipo funcional Web:** [**Versión final del prototipo**](https://www.figma.com/proto/r7zBPdTeN6hkcnbRu9soCJ/Proyecto-CCP-Grupo-21?node-id=161-11653&p=f&t=MJGOVdYYkZiPNdw9-1&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=161%3A11653)  
 
 ### 🧪 **Resultados Finales de Experimentación**  
 ✔️ Se recopilaron **evidencias de la experimentación**.  
