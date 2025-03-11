@@ -3,12 +3,12 @@
 ### 🏛️ **Documento Final de Arquitectura - Proyecto I**  
 ✔️ Se entregó el **documento final de arquitectura**, consolidando todas las vistas y decisiones de diseño.  
 
-* 📂 **Evidencia:** [**Documento Final de Arquitectura**]()  
+* 📂 **Evidencia:** [**Documento Final de Arquitectura**](https://uniandes-my.sharepoint.com/:p:/g/personal/i_sinning_uniandes_edu_co/EYmH7KVN73hCn12tLTQDn7gBhBOre9lHDxm55ZxqcQq-Kw?e=bGjMEZ)  
 
 ### 📋 **Historias de Usuario Detalladas - Sprint 1 Proyecto Final 2**  
 ✔️ Se documentaron las **historias de usuario detalladas** para el Sprint 1 del Proyecto Final 2.  
 
-* 📂 **Evidencia:** [**Historias de Usuario - Sprint 1**]()  
+* 📂 **Evidencia:** [**Historias de Usuario - Sprint 1**](https://uniandes-my.sharepoint.com/:w:/g/personal/i_sinning_uniandes_edu_co/EfoLbvMvC7JEmQcQueeW8MYBCpbHEJOgtWFbAOtV0hZL3A?e=8gKXJD)  
 
 ### 📱 **Presentación del Prototipo Web/Móvil Final**  
 ✔️ Se entregó el **prototipo final** con todas las funcionalidades definidas.  
@@ -22,7 +22,7 @@
 ### 📖 **Documento de Lecciones Aprendidas - Proyecto I**  
 ✔️ Se documentaron las **lecciones aprendidas** del Proyecto I, incluyendo mejoras para futuras iteraciones.  
 
-* 📂 **Evidencia:** [**Lecciones Aprendidas - Proyecto I**]()  
+* 📂 **Evidencia:** [**Documento de lecciones aprendidas Proyecto I**](https://uniandes-my.sharepoint.com/:w:/g/personal/i_sinning_uniandes_edu_co/Ed-ROl-S_qVLqT7UZXT8zQ4B55iQ0G502J9fumoZuyOLAg?e=VITuz8)  
 
 ### 📊 **Plan de Trabajo y Tablero Cerrados**  
 ✔️ Se actualizó y cerró el **plan de trabajo y tablero del Proyecto I** en la plataforma seleccionada.  
