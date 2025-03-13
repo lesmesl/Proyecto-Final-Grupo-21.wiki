@@ -17,7 +17,7 @@
 
 * 📂 **Evidencia:** [**Prototipo Final - Web/Móvil**]()  
 * 📂 **Evidencia:** [**Documentación Técnica del Prototipo**](https://github.com/lesmesl/Proyecto-Final-Grupo-21/wiki/Documentaci%C3%B3n-T%C3%A9cnica-del-Prototipo-CCP)  
-* 📂 **Evidencia:** [**Guía de Usuario del Prototipo**]()  
+* 📂 **Evidencia:** [**Guía de Usuario del Prototipo**](https://github.com/lesmesl/Proyecto-Final-Grupo-21/wiki/Gu%C3%ADa-de-Usuario-%E2%80%90-CCP)  
 
 ### 📖 **Documento de Lecciones Aprendidas - Proyecto I**  
 ✔️ Se documentaron las **lecciones aprendidas** del Proyecto I, incluyendo mejoras para futuras iteraciones.  
