@@ -16,7 +16,7 @@
 ✔️ Se generó la **guía de usuario** para facilitar su uso.  
 
 * 📂 **Evidencia:** [**Prototipo Final - Web/Móvil**]()  
-* 📂 **Evidencia:** [**Documentación Técnica del Prototipo**]()  
+* 📂 **Evidencia:** [**Documentación Técnica del Prototipo**](https://github.com/lesmesl/Proyecto-Final-Grupo-21/wiki/Documentaci%C3%B3n-T%C3%A9cnica-del-Prototipo-CCP)  
 * 📂 **Evidencia:** [**Guía de Usuario del Prototipo**]()  
 
 ### 📖 **Documento de Lecciones Aprendidas - Proyecto I**  
