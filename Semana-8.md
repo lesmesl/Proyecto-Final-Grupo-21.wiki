@@ -15,7 +15,7 @@
 ✔️ Se documentó la **documentación técnica** del prototipo.  
 ✔️ Se generó la **guía de usuario** para facilitar su uso.  
 
-* 📂 **Evidencia:** [**Prototipo Final - Web/Móvil**]()  
+* 📂 **Evidencia:** [**Prototipo Final - Web/Móvil**](https://www.figma.com/design/r7zBPdTeN6hkcnbRu9soCJ/Proyecto-CCP-Grupo-21?node-id=1-2&t=1c2cjc3o8Cl9rTGU-1)  
 * 📂 **Evidencia:** [**Documentación Técnica del Prototipo**](https://github.com/lesmesl/Proyecto-Final-Grupo-21/wiki/Documentaci%C3%B3n-T%C3%A9cnica-del-Prototipo-CCP)  
 * 📂 **Evidencia:** [**Guía de Usuario del Prototipo**](https://github.com/lesmesl/Proyecto-Final-Grupo-21/wiki/Gu%C3%ADa-de-Usuario-%E2%80%90-CCP)  
 
