@@ -1,7 +1,9 @@
 # 📝 Vista: Inicio de Sesión 🔑  
 
 ## 📸 1️⃣ Captura de pantalla de la vista  
-_(Aquí debes insertar una captura de pantalla clara de la vista de inicio de sesión.)_  
+<img width="366" alt="Captura de pantalla 2025-03-14 a la(s) 9 37 59 a m" src="https://github.com/user-attachments/assets/ef4b3368-98fa-4a57-b1d6-4287c8253399" />
+
+ 
 
 ---
 
