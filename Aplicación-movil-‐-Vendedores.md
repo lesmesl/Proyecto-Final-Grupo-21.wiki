@@ -61,7 +61,7 @@ Esta pantalla cumple con ambas historias, permitiendo que los vendedores accedan
 ---
 
 ## ⚙️ 2️⃣ Descripción de la Funcionalidad  
-La pantalla de **Registro de Cliente** permite a los nuevos usuarios registrarse en la aplicación proporcionando sus datos personales y de contacto.  
+La pantalla de **Registro de Cliente** permite a los nuevos usuarios de tipo cliente,  registrarse en la aplicación proporcionando sus datos personales y de contacto.  
 
 ### **Elementos clave en la pantalla:**  
 ✅ **Campo "Nombre completo"** → Permite ingresar el nombre del cliente.  
@@ -81,8 +81,8 @@ La pantalla de **Registro de Cliente** permite a los nuevos usuarios registrarse
 1️⃣ El usuario completa el formulario con sus datos.  
 2️⃣ Se validan los campos antes de enviar la información.  
 3️⃣ Si hay errores en los datos, el sistema muestra un mensaje de alerta.  
-4️⃣ Si los datos son correctos, el usuario recibe un correo de verificación.  
-5️⃣ Una vez verificado el correo, el usuario puede iniciar sesión.  
+4️⃣ Si los datos son correctos, el usuario es dirigido a la pantalla principal de clientes 
+ 
 
 ---
 
@@ -93,7 +93,6 @@ La pantalla de **Registro de Cliente** permite a los nuevos usuarios registrarse
 ### **✅ Criterios de Aceptación:**  
 - 📌 **El formulario se carga correctamente en dispositivos móviles.**  
 - 📌 **Se validan los formatos de correo electrónico y otros datos esenciales.**  
-- 📌 **El usuario recibe un correo de verificación tras el registro.**  
 - 📌 **El cliente puede iniciar sesión después de la verificación.**  
 
 ---
@@ -105,14 +104,7 @@ La pantalla de **Registro de Cliente** permite a los nuevos usuarios registrarse
 ### **📍 A dónde puede ir desde aquí:**  
 ✅ Si completa el registro correctamente → **Pantalla de confirmación de correo.**  
 ✅ Si ya tiene cuenta → **Puede regresar a la pantalla de Inicio de Sesión.**  
-✅ Si omite el registro → **Puede salir de la aplicación o explorar funciones limitadas (si aplica).**  
+ 
 
-📌 _(Opcional: Agregar un diagrama de flujo con Miro, Lucidchart o Draw.io para visualizar el proceso.)_  
 
----
-
-## 🚀 Siguientes pasos:  
-📌 **Inserta la captura de pantalla en la ruta correcta.**  
-📌 **Revisar si se deben agregar validaciones adicionales.**  
-📌 **Validar la experiencia de usuario en dispositivos móviles.**  
  
