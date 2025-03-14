@@ -143,7 +143,7 @@ La pantalla de **Menú Principal de Clientes** permite a los usuarios acceder a 
 ---
 
 ## 📖 4️⃣ Relación con la Historia de Usuario  
-### **📌 Historia de Usuario: Gestión de Pedidos desde el Menú Principal**  
+La presente vista no tiene una historia de usuario totalmente definida, pero se incluyo puesto que es una vista que le facilitaria la experiencia de usuario a los clientes de CCP. Una definición de la historia podría definirse como la siguiente :  
 > *Yo, como cliente, quiero tener un menú principal con accesos directos a la gestión de pedidos, para navegar fácilmente entre las opciones disponibles.*  
 
 ### **✅ Criterios de Aceptación:**  
