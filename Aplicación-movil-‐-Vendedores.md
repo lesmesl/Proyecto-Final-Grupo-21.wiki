@@ -53,7 +53,10 @@ Esta pantalla cumple con ambas historias, permitiendo que los vendedores accedan
 # 📝 Vista: Registro de Cliente 🏷️  
 
 ## 📸 1️⃣ Captura de pantalla de la vista  
-![Registro de Cliente](ruta/a/la/imagen.png)  
+
+<img width="368" alt="Captura de pantalla 2025-03-14 a la(s) 6 33 37 p m" src="https://github.com/user-attachments/assets/242c3a4c-0838-496c-a846-9ef0feb4ec09" />
+
+ 
 
 ---
 
