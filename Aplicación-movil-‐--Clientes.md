@@ -54,8 +54,9 @@ Esta pantalla cumple con ambas historias, permitiendo que los vendedores accedan
 
 ## 📸 1️⃣ Captura de pantalla de la vista  
 
+<img width="368" alt="Captura de pantalla 2025-03-14 a la(s) 6 33 37 p m" src="https://github.com/user-attachments/assets/3039c759-b37d-45fc-9cb0-33042cbec01b" />
 
-<img width="435" alt="Captura de pantalla 2025-03-14 a la(s) 6 40 33 p m" src="https://github.com/user-attachments/assets/7017d544-b650-407a-b420-5620f2c6283f" />
+
 
  
 
@@ -112,7 +113,10 @@ La pantalla de **Registro de Cliente** permite a los nuevos usuarios de tipo cli
 # 📝 Vista: Menú Principal de Clientes 🏷️  
 
 ## 📸 1️⃣ Captura de pantalla de la vista  
-![Menú Principal de Clientes](ruta/a/la/imagen.png)  
+
+<img width="435" alt="Captura de pantalla 2025-03-14 a la(s) 6 40 33 p m" src="https://github.com/user-attachments/assets/1bea8d6b-8f83-41ab-a5b5-5057619843e7" />
+
+ 
 
 ---
 
