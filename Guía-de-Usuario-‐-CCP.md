@@ -18,9 +18,9 @@ CCP está diseñado para ser utilizado por diferentes tipos de usuarios:
 Cada usuario accede a funcionalidades específicas, optimizadas para sus necesidades.
 
 
-## Aplicación Web
+# Aplicación Web
 
-## Aplicación Móvil
+# Aplicación Móvil
 
 ### **Vendedores**
 
