@@ -54,7 +54,8 @@ Esta pantalla cumple con ambas historias, permitiendo que los vendedores accedan
 
 ## 📸 1️⃣ Captura de pantalla de la vista  
 
-<img width="368" alt="Captura de pantalla 2025-03-14 a la(s) 6 33 37 p m" src="https://github.com/user-attachments/assets/242c3a4c-0838-496c-a846-9ef0feb4ec09" />
+
+<img width="435" alt="Captura de pantalla 2025-03-14 a la(s) 6 40 33 p m" src="https://github.com/user-attachments/assets/7017d544-b650-407a-b420-5620f2c6283f" />
 
  
 
@@ -105,6 +106,61 @@ La pantalla de **Registro de Cliente** permite a los nuevos usuarios de tipo cli
 ✅ Si completa el registro correctamente → **Pantalla de confirmación de correo.**  
 ✅ Si ya tiene cuenta → **Puede regresar a la pantalla de Inicio de Sesión.**  
  
+---
 
+
+# 📝 Vista: Menú Principal de Clientes 🏷️  
+
+## 📸 1️⃣ Captura de pantalla de la vista  
+![Menú Principal de Clientes](ruta/a/la/imagen.png)  
+
+---
+
+## ⚙️ 2️⃣ Descripción de la Funcionalidad  
+La pantalla de **Menú Principal de Clientes** permite a los usuarios acceder a las principales funcionalidades de la aplicación relacionadas con la gestión de pedidos.  
+
+### **Elementos clave en la pantalla:**  
+✅ **Botón "Crear Pedido"** → Permite a los clientes generar un nuevo pedido.  
+✅ **Botón "Mis Pedidos"** → Muestra el historial de pedidos realizados por el cliente.  
+✅ **Botón "Estado de Pedidos"** → Permite consultar el estado actual de un pedido en curso.  
+✅ **Botón "Entregas Programadas"** → Muestra las fechas y detalles de entregas futuras.  
+
+---
+
+## 👥 3️⃣ Usuario que interactúa en esta pantalla  
+### **Usuarios:**  
+- **Clientes registrados:** Que desean gestionar sus pedidos y consultar información sobre ellos.  
+
+### **Interacción:**  
+1️⃣ El usuario accede al menú después de iniciar sesión.  
+2️⃣ Selecciona la opción que desea utilizar tocando el botón correspondiente.  
+3️⃣ Es dirigido a la pantalla de la funcionalidad seleccionada.  
+
+---
+
+## 📖 4️⃣ Relación con la Historia de Usuario  
+### **📌 Historia de Usuario: Gestión de Pedidos desde el Menú Principal**  
+> *Yo, como cliente, quiero tener un menú principal con accesos directos a la gestión de pedidos, para navegar fácilmente entre las opciones disponibles.*  
+
+### **✅ Criterios de Aceptación:**  
+- 📌 **El menú se muestra correctamente en dispositivos móviles.**  
+- 📌 **Cada botón dirige a la pantalla correspondiente sin errores.**  
+- 📌 **El usuario puede regresar al menú desde otras pantallas.**  
+
+---
+
+## 🔄 5️⃣ Flujo o Navegación  
+### **📍 Desde dónde llega el usuario:**  
+- Desde la pantalla de **Inicio de Sesión**, tras autenticarse correctamente.  
+
+### **📍 A dónde puede ir desde aquí:**  
+✅ **Crear Pedido** → Formulario de generación de pedido.  
+✅ **Mis Pedidos** → Historial de pedidos realizados.  
+✅ **Estado de Pedidos** → Seguimiento de pedidos en curso.  
+✅ **Entregas Programadas** → Visualización de entregas futuras.  
+
+
+
+ 
 
  
