@@ -48,3 +48,68 @@ Esta pantalla cumple con ambas historias, permitiendo que los vendedores accedan
 ✅ Si hace clic en "Registrarse" → **Pantalla de registro de clientes**  
 
 
+---
+
+# 📝 Vista: Registro de Cliente 🏷️  
+
+## 📸 1️⃣ Captura de pantalla de la vista  
+![Registro de Cliente](ruta/a/la/imagen.png)  
+
+---
+
+## ⚙️ 2️⃣ Descripción de la Funcionalidad  
+La pantalla de **Registro de Cliente** permite a los nuevos usuarios registrarse en la aplicación proporcionando sus datos personales y de contacto.  
+
+### **Elementos clave en la pantalla:**  
+✅ **Campo "Nombre completo"** → Permite ingresar el nombre del cliente.  
+✅ **Campo "Correo electrónico"** → Se valida que tenga un formato correcto.  
+✅ **Campo "Número de teléfono"** → Debe cumplir con el formato adecuado.  
+✅ **Campo "Dirección"** → Puede ser opcional o requerida, según el proceso.  
+✅ **Campo "Contraseña y Confirmación"** → Se verifica que ambas coincidan.  
+✅ **Botón "Registrarse"** → Envía el formulario para crear la cuenta.  
+
+---
+
+## 👥 3️⃣ Usuario que interactúa en esta pantalla  
+### **Usuarios:**  
+- **Clientes nuevos:** Que desean registrarse en la aplicación para realizar pedidos.  
+
+### **Interacción:**  
+1️⃣ El usuario completa el formulario con sus datos.  
+2️⃣ Se validan los campos antes de enviar la información.  
+3️⃣ Si hay errores en los datos, el sistema muestra un mensaje de alerta.  
+4️⃣ Si los datos son correctos, el usuario recibe un correo de verificación.  
+5️⃣ Una vez verificado el correo, el usuario puede iniciar sesión.  
+
+---
+
+## 📖 4️⃣ Relación con la Historia de Usuario  
+### **📌 Historia de Usuario: Registro de Cliente en la App Móvil**  
+> *Yo, como cliente, quiero registrarme en la aplicación móvil proporcionando mis datos básicos y de contacto, para acceder a la plataforma y gestionar mis pedidos de manera segura.*  
+
+### **✅ Criterios de Aceptación:**  
+- 📌 **El formulario se carga correctamente en dispositivos móviles.**  
+- 📌 **Se validan los formatos de correo electrónico y otros datos esenciales.**  
+- 📌 **El usuario recibe un correo de verificación tras el registro.**  
+- 📌 **El cliente puede iniciar sesión después de la verificación.**  
+
+---
+
+## 🔄 5️⃣ Flujo o Navegación  
+### **📍 Desde dónde llega el usuario:**  
+- Desde la pantalla de **Inicio de Sesión**, al hacer clic en el botón "Registrarse".  
+
+### **📍 A dónde puede ir desde aquí:**  
+✅ Si completa el registro correctamente → **Pantalla de confirmación de correo.**  
+✅ Si ya tiene cuenta → **Puede regresar a la pantalla de Inicio de Sesión.**  
+✅ Si omite el registro → **Puede salir de la aplicación o explorar funciones limitadas (si aplica).**  
+
+📌 _(Opcional: Agregar un diagrama de flujo con Miro, Lucidchart o Draw.io para visualizar el proceso.)_  
+
+---
+
+## 🚀 Siguientes pasos:  
+📌 **Inserta la captura de pantalla en la ruta correcta.**  
+📌 **Revisar si se deben agregar validaciones adicionales.**  
+📌 **Validar la experiencia de usuario en dispositivos móviles.**  
+ 
