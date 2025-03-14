@@ -12,8 +12,7 @@ La pantalla de inicio de sesión permite a los vendedores acceder a la plataform
 
 ### **Elementos clave en la pantalla:**  
 ✅ **Campos de entrada:** Correo electrónico y contraseña.  
-✅ **Botón "Iniciar sesión":** Permite el acceso tras la validación de credenciales.  
-✅ **Enlace "¿Olvidaste tu contraseña?"** Para recuperación de cuenta.  
+✅ **Botón "Iniciar sesión":** Permite el acceso tras la validación de credenciales.   
 ✅ **Botón "Registrarse":** Redirige al formulario de registro para clientes.  
 
 ---
@@ -27,13 +26,11 @@ La pantalla de inicio de sesión permite a los vendedores acceder a la plataform
 1️⃣ El usuario ingresa su correo y contraseña.  
 2️⃣ Si los datos son correctos, accede al sistema.  
 3️⃣ Si la contraseña es incorrecta, aparece un mensaje de error.  
-4️⃣ Si no tiene cuenta, puede registrarse desde el botón correspondiente.  
+4️⃣ Si no tiene cuenta y es un cliente, puede registrarse desde el botón correspondiente.  
 
 ---
 
-## 📖 4️⃣ Relación con la Historia de Usuario  
-### **📌 Historia de Usuario: Inicio de Sesión de Vendedores**  
-> *Yo, como vendedor, quiero poder iniciar sesión en la aplicación con mi correo y contraseña, para gestionar mis ventas y pedidos.*  
+## 📖 4️⃣ Relación con la Historia de Usuario    
 
 ### **📌 Historia de Usuario: Registro de Clientes**  
 > *Yo, como cliente nuevo, quiero tener la opción de registrarme desde la pantalla de inicio de sesión, para acceder a la plataforma y hacer pedidos.*  
@@ -49,13 +46,5 @@ Esta pantalla cumple con ambas historias, permitiendo que los vendedores accedan
 ### **📍 A dónde puede ir desde aquí:**  
 ✅ Si inicia sesión correctamente → **Pantalla principal de vendedor**  
 ✅ Si hace clic en "Registrarse" → **Pantalla de registro de clientes**  
-✅ Si hace clic en "¿Olvidaste tu contraseña?" → **Pantalla de recuperación de cuenta**  
 
-📌 _(Opcional: Puedes agregar un diagrama de flujo con Miro, Lucidchart o Draw.io para visualizar el proceso.)_  
 
----
-
-## 🚀 Siguientes pasos:  
-📌 **Inserta la captura de pantalla de la vista.**  
-📌 **Valida que cubrimos todos los elementos clave.**  
-📌 **Si necesitas mejoras, ajustamos el formato.**  
