@@ -472,7 +472,8 @@ Esta vista permite a los vendedores **recibir recomendaciones de productos** bas
 
 
 # 👥 Historia de Usuario: Visualización de Clientes Asignados  
-
+## 📸 1️⃣ Captura de pantalla de la vista  
+<img width="338" alt="Captura de pantalla 2025-03-14 a la(s) 10 11 50 p m" src="https://github.com/user-attachments/assets/4cba6f50-a4eb-434c-a490-f41f287380a1" />
 
 ## 📌 1️⃣ Descripción de la Funcionalidad  
 Esta funcionalidad permite a los vendedores **visualizar y gestionar sus clientes asignados** de manera organizada, mostrando información relevante para la planificación de visitas y seguimiento.  
