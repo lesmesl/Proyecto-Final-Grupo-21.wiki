@@ -22,7 +22,7 @@ Cada usuario accede a funcionalidades específicas, optimizadas para sus necesid
 
 # Aplicación Móvil
 
-[**Clientes**](https://github.com/lesmesl/Proyecto-Final-Grupo-21/wiki/Aplicación-movil-%E2%80%90-Vendedores)
+[**Clientes**](https://github.com/lesmesl/Proyecto-Final-Grupo-21/wiki/Aplicación-movil-%E2%80%90--Clientes)
 
 [**Vendedores**](https://github.com/lesmesl/Proyecto-Final-Grupo-21/wiki/Aplicación-movil-%E2%80%90-Vendedores)
 
