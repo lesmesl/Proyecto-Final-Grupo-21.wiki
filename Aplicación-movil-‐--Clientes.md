@@ -339,6 +339,69 @@ La pantalla de **Consulta de Entregas Programadas** permite a los clientes visua
 
 
 ---
+# 📍 Vista: Rastreo en Tiempo Real de Entregas 🚚
+
+## 📸 1️⃣ Captura de pantalla de la vista  
+
+<img width="312" alt="Captura de pantalla 2025-03-14 a la(s) 7 59 18 p m" src="https://github.com/user-attachments/assets/18aff851-26a6-4360-99e2-bb1a5428262a" />
+
+
+
+---
+
+## ⚙️ 2️⃣ Descripción de la Funcionalidad  
+Esta vista permite a los clientes rastrear la ubicación en **tiempo real** de su pedido, asegurándose de conocer la llegada estimada y recibir notificaciones en caso de retrasos o cambios.  
+
+### **Elementos clave en la pantalla:**  
+🗺️ **Mapa interactivo** → Muestra la ruta y ubicación actual del repartidor.  
+👤 **Información del repartidor** → Nombre, foto y detalles del servicio.  
+⏳ **Tiempo estimado de llegada** → Indica en cuántos minutos llegará el pedido.  
+📍 **Ubicación actual** → Dirección en la que se encuentra el repartidor.  
+📩 **Botón de notificaciones** → Permite al usuario recibir alertas sobre cambios en la entrega.  
+📞 **Botón de contacto** _(opcional)_ → Para llamar o enviar mensaje al repartidor.  
+
+---
+
+## 👥 3️⃣ Usuario que interactúa en esta pantalla  
+### **Usuarios:**  
+- **Clientes registrados:** Que han realizado un pedido y desean conocer su ubicación en tiempo real.  
+
+### **Interacción:**  
+1️⃣ El usuario accede a la vista desde el **Menú Principal de Pedidos**.  
+2️⃣ Visualiza el mapa con la ruta de su entrega.  
+3️⃣ Puede ver información detallada del repartidor.  
+4️⃣ Consulta la **ubicación actual** y el **tiempo estimado de llegada**.  
+5️⃣ Activa **notificaciones** para recibir alertas sobre cambios en la entrega.  
+6️⃣ _(Opcional)_ Puede contactar al repartidor en caso de dudas o inconvenientes.  
+
+---
+
+## 📖 4️⃣ Relación con la Historia de Usuario  
+### **📌 Historia de Usuario: Rastreo en Tiempo Real de Entregas**  
+> *Yo, como cliente, quiero rastrear la ubicación y el progreso de la entrega de mis productos en tiempo real a través de la aplicación web, para saber cuándo llegará mi pedido y planificar mi disponibilidad.*  
+
+### **✅ Criterios de Aceptación:**  
+- 📌 **La aplicación muestra un mapa interactivo con la ubicación del repartidor en tiempo real.**  
+- 📌 **La información se actualiza cada segundo para reflejar el progreso de la entrega.**  
+- 📌 **Se muestra el tiempo estimado de llegada.**  
+- 📌 **El usuario puede recibir notificaciones sobre retrasos o cambios en la programación.**  
+
+---
+
+## 🔄 5️⃣ Flujo o Navegación  
+### **📍 Desde dónde llega el usuario:**  
+- Desde el **Menú Principal de Pedidos** → Opción "Seguimiento de Entrega".  
+
+### **📍 A dónde puede ir desde aquí:**  
+✅ **Pantalla de Contacto** → Para llamar o escribir al repartidor.  
+✅ **Menú Principal** → Para regresar a otras opciones.  
+✅ **Pantalla de Pedidos** → Para ver detalles adicionales de su compra.  
+
+ 
+
+---
+
+
 
 
 
