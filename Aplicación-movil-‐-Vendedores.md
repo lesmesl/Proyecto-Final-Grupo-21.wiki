@@ -164,5 +164,81 @@ Esta vista permite a los vendedores **crear pedidos en línea verificando el sto
 
 ---
 
+# 🛒 Vista: Registro de Pedidos con Confirmación de Stock 📦  
+
+## 📸 1️⃣ Captura de pantalla de la vista  
+<img width="261" alt="Captura de pantalla 2025-03-14 a la(s) 9 27 56 p m" src="https://github.com/user-attachments/assets/64b0029d-79e7-4479-88b7-8d3deaf1039f" />
+
+
+---
+
+## ⚙️ 2️⃣ Descripción de la Funcionalidad  
+Esta vista permite a los vendedores **registrar pedidos** verificando la disponibilidad de stock en tiempo real.  
+
+### **Elementos clave en la pantalla:**  
+🔵 **Encabezado** → "REGISTRAR PEDIDO" (indica la acción en curso).  
+🛍️ **Listado de productos** → Con detalles como nombre, código y disponibilidad.  
+🔄 **Campo de cantidad** → Permite ingresar la cantidad de productos deseada.  
+✅ **Botón de confirmación** → Para validar el pedido y descontar stock.  
+❌ **Botón de cancelar** → Para regresar sin registrar el pedido.  
+
+---
+
+## 🏷️ 3️⃣ Funcionalidades Disponibles  
+### 📌 **1. Selección de Productos**  
+➡ Permite buscar y seleccionar productos de un catálogo.  
+➡ Muestra disponibilidad de stock en tiempo real.  
+
+### 📌 **2. Ingreso de Cantidades**  
+➡ Campo editable para ingresar la cantidad deseada.  
+➡ Valida si la cantidad es menor o igual al stock disponible.  
+
+### 📌 **3. Confirmación del Pedido**  
+➡ Al presionar el botón **"Confirmar Pedido"**, se verifica stock y se registra la compra.  
+➡ Se muestra un mensaje de éxito o error según la disponibilidad.  
+
+### 📌 **4. Cancelación del Pedido**  
+➡ El botón **"Cancelar"** permite descartar la operación y volver a la pantalla anterior.  
+
+---
+
+## 👥 4️⃣ Usuario que interactúa en esta pantalla  
+**Usuarios:**  
+- Vendedores registrados en la plataforma.  
+
+**Interacción:**  
+1️⃣ Seleccionan los productos del catálogo.  
+2️⃣ Ingresan la cantidad deseada.  
+3️⃣ Confirman el pedido (o lo cancelan si es necesario).  
+4️⃣ Si el stock es suficiente, el pedido se registra con éxito.  
+5️⃣ Regresan al panel principal o continúan con otros registros.  
+
+---
+
+## 📖 5️⃣ Relación con la Historia de Usuario  
+### **📌 Historia de Usuario: Registro de Pedido con Confirmación de Stock**  
+> *Yo, como vendedor, quiero registrar pedidos asegurándome de que haya stock disponible para evitar problemas en la entrega.*  
+
+### **✅ Criterios de Aceptación:**  
+- 📌 **El vendedor debe poder seleccionar productos y definir cantidades.**  
+- 📌 **Debe validarse el stock antes de confirmar el pedido.**  
+- 📌 **Si no hay stock suficiente, se debe mostrar una alerta.**  
+- 📌 **El pedido debe registrarse solo si hay disponibilidad.**  
+
+---
+
+## 🔄 6️⃣ Flujo o Navegación  
+### **📍 Desde dónde llega el usuario:**  
+- Desde el **Panel Principal del Vendedor** al presionar **"Crear Pedido"**.  
+
+### **📍 A dónde puede ir desde aquí:**  
+✅ **Confirmación y Resumen del Pedido** (si el stock es suficiente).  
+✅ **Pantalla de Error o Aviso** (si hay problemas con el stock).  
+✅ **Regreso al Panel Principal** (si se cancela la operación).  
+
+
+---
+
+
 
 
