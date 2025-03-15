@@ -80,4 +80,89 @@ Esta vista corresponde al **panel principal** que los vendedores ven al iniciar 
 
 
 ---
- 
+
+# 🛒 Creación de Pedido con Verificación de Stock
+
+## 📸 1️⃣ Captura de pantalla de la vista
+<img width="263" alt="Captura de pantalla 2025-03-14 a la(s) 8 17 20 p m" src="https://github.com/user-attachments/assets/bba45265-d8d9-498f-81e3-ff474a6ceddb" />
+
+
+---
+
+## ⚙️ 2️⃣ Descripción de la Funcionalidad  
+Esta vista permite a los vendedores **crear pedidos en línea verificando el stock disponible en tiempo real**. Su objetivo es garantizar la disponibilidad de productos antes de cerrar la venta y evitar problemas de inventario.  
+
+### **Elementos clave en la pantalla:**  
+🔍 **Buscador de productos** → Permite encontrar productos por nombre o código.  
+📦 **Visualización de productos** → Cada tarjeta muestra el nombre y stock disponible.  
+🔢 **Cantidad deseada** → Campo donde el usuario ingresa la cantidad a solicitar.  
+✔ **Confirmar Orden** → Botón que valida la disponibilidad y confirma el pedido.  
+📋 **Detalle del Pedido** → Muestra los productos agregados y sus precios.  
+
+---
+
+## 🏷️ 3️⃣ Funcionalidades Disponibles  
+### 📌 **1. Selección de Productos**  
+➡ Búsqueda y selección de productos mediante un listado o buscador.  
+➡ Se muestra el stock disponible en tiempo real antes de agregarlo al pedido.  
+
+### 📌 **2. Ingreso de Cantidad Deseada**  
+➡ El usuario ingresa la cantidad deseada para cada producto.  
+➡ Se verifica automáticamente que no exceda el stock disponible.  
+
+### 📌 **3. Confirmación del Pedido**  
+➡ Al presionar **"Confirmar Orden"**, se validan las cantidades y el stock.  
+➡ Si un producto no tiene suficiente stock, no se permite la confirmación.  
+
+### 📌 **4. Registro en el Historial de Ventas**  
+➡ Tras la confirmación, el pedido se almacena en el historial de ventas.  
+➡ Se genera un mensaje de confirmación para el usuario.  
+
+---
+
+## 👥 4️⃣ Usuario que interactúa en esta pantalla  
+**Usuarios:**  
+- Vendedores registrados en la plataforma.  
+
+**Interacción:**  
+1️⃣ Buscan y seleccionan los productos disponibles.  
+2️⃣ Especifican la cantidad deseada de cada producto.  
+3️⃣ Confirman el pedido tras la verificación de stock.  
+4️⃣ Reciben un mensaje de confirmación y el pedido se almacena en el sistema.  
+
+---
+
+## 📖 5️⃣ Relación con la Historia de Usuario  
+### **📌 Historia de Usuario: Creación de Pedido con Verificación de Stock**  
+> *Yo, como vendedor, quiero crear un pedido en línea consultando el inventario en tiempo real, para confirmar la disponibilidad de productos antes de cerrar la venta y evitar problemas de stock.*  
+
+### **✅ Criterios de Aceptación:**  
+- 📌 **Al seleccionar productos, se consulta automáticamente el stock disponible.**  
+- 📌 **El pedido no se puede confirmar si algún producto no tiene stock suficiente.**  
+- 📌 **Se muestra un mensaje de confirmación tras la validación de stock.**  
+- 📌 **La información del pedido se almacena y es visible en el historial de ventas.**  
+
+---
+
+## 📋 6️⃣ Campos del Formulario  
+✔ **Selección de productos** → Listado o buscador.  
+✔ **Cantidad deseada** → Entrada numérica.  
+✔ **Visualización del stock** → Se actualiza en tiempo real.  
+✔ **Botón "Confirmar Orden"** → Valida stock y confirma pedido.  
+
+---
+
+## 🔄 7️⃣ Flujo o Navegación  
+### **📍 Desde dónde llega el usuario:**  
+- Accede desde el **Panel Principal del Vendedor** seleccionando "Crear Pedido".  
+
+### **📍 A dónde puede ir desde aquí:**  
+✅ **Confirmación de Pedido**  
+✅ **Historial de Pedidos**  
+✅ **Modificación del Pedido** (en caso de error)  
+
+
+---
+
+
+
