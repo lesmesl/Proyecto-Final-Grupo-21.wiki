@@ -233,6 +233,84 @@ Esta vista permite a los vendedores tener una confirmación de pedido,  verifica
 
 ---
 
+# 🛍️ Vista: Recomendaciones de Producto según Ubicación 🌍  
+
+## 📸 1️⃣ Captura de pantalla de la vista  
+![Recomendaciones de Producto](ruta/a/la/imagen.png)  
+
+---
+
+## 📌 2️⃣ Descripción de la Funcionalidad  
+Esta vista permite a los vendedores **recibir recomendaciones de productos** basadas en su ubicación y eventos locales relevantes.  
+
+### **Elementos clave en la pantalla:**  
+📍 **Ubicación Actual** → Se muestra en un mapa con geolocalización.  
+📌 **Lista de productos recomendados** → Se presentan con nombre, precio y disponibilidad.  
+🛒 **Botón "Ver Detalles"** → Para obtener más información del producto.  
+🎭 **Sección de Eventos Locales** → Relacionados con la ubicación actual.  
+📤 **Botón "Compartir"** → Para enviar información del producto.  
+
+---
+
+## 🔎 3️⃣ Funcionalidades Disponibles  
+### 📍 **1. Detección de Ubicación**  
+➡ Se obtiene la ubicación en tiempo real mediante permisos del dispositivo.  
+➡ Se usa esta información para sugerir productos relevantes.  
+
+### 🛍️ **2. Generación de Recomendaciones**  
+➡ Se muestran productos basados en la ubicación actual y eventos locales.  
+➡ Se pueden actualizar dinámicamente si la ubicación cambia.  
+
+### 📋 **3. Detalles del Producto**  
+➡ Cada producto tiene una descripción breve y su precio.  
+➡ Al hacer clic en un producto, se muestra más información.  
+
+### 🎭 **4. Eventos Locales**  
+➡ Muestra eventos cercanos relevantes para el vendedor.  
+➡ Puede influir en las recomendaciones de productos.  
+
+### 📤 **5. Compartir Información**  
+➡ El vendedor puede compartir recomendaciones con clientes.  
+
+---
+
+## 👥 4️⃣ Usuario que interactúa en esta pantalla  
+**Usuarios:**  
+- Vendedores registrados en la plataforma.  
+
+**Interacción:**  
+1️⃣ Ingresan a la vista y ven su ubicación en el mapa.  
+2️⃣ Revisan los productos recomendados según su ubicación y eventos locales.  
+3️⃣ Pueden ver más detalles de cada producto si lo desean.  
+4️⃣ Pueden compartir recomendaciones con clientes o confirmar un pedido.  
+
+---
+
+## 📖 5️⃣ Relación con la Historia de Usuario  
+### **📌 Historia de Usuario: Recepción de Recomendaciones de Productos según Ubicación**  
+> *Yo, como vendedor, quiero recibir sugerencias automáticas de productos basadas en mi ubicación y eventos locales, para poder ofrecer una propuesta personalizada que incremente la posibilidad de cierre de ventas.*  
+
+### **✅ Criterios de Aceptación:**  
+- 📌 **El sistema utiliza la geolocalización para identificar la ubicación actual del vendedor.**  
+- 📌 **Se generan recomendaciones de productos que se muestran en la pantalla principal o en una sección específica.**  
+- 📌 **Las recomendaciones se actualizan en función de cambios de ubicación o eventos definidos.**  
+- 📌 **El vendedor puede acceder a más detalles sobre cada recomendación.**  
+
+---
+
+## 🔄 6️⃣ Flujo o Navegación  
+### **📍 Desde dónde llega el usuario:**  
+- Desde el **Panel Principal del Vendedor** al presionar **"Recomendaciones"**.  
+
+### **📍 A dónde puede ir desde aquí:**  
+✅ **Detalles de Producto** → Para más información de cada recomendación.  
+✅ **Pantalla de Compartir** → Para enviar recomendaciones a clientes.  
+✅ **Panel Principal** → Si decide regresar sin hacer ninguna acción.  
+
+
+---
+
+
 
 
 
