@@ -236,7 +236,7 @@ Esta vista permite a los vendedores tener una confirmación de pedido,  verifica
 # 🛍️ Vista: Recomendaciones de Producto según Ubicación 🌍  
 
 ## 📸 1️⃣ Captura de pantalla de la vista  
-<img width="652" alt="Captura de pantalla 2025-03-14 a la(s) 9 40 47 p m" src="https://github.com/user-attachments/assets/2b8203e1-43e1-49e1-8866-f0c698e453f8" />
+<img width="652" alt="Captura de pantalla 2025-03-14 a la(s) 9 40 47 p m" src="https://github.com/user-attachments/assets/bfd92ad1-2ae1-4fde-9ea7-4b966294182e" />
 
 
 ---
