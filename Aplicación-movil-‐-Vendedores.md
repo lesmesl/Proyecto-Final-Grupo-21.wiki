@@ -628,6 +628,80 @@ Esta funcionalidad permite a los vendedores consultar su **ruta de visitas diari
 ✅ **Optimización de Ruta**  
 
 
+---
+
+# 🎥 Historia de Usuario: Procesamiento de Video para Recomendaciones  
+
+## 📸 1️⃣ Captura de pantalla de la vista  
+
+<img width="229" alt="Captura de pantalla 2025-03-14 a la(s) 10 35 34 p m" src="https://github.com/user-attachments/assets/af7e13d0-59e7-43e0-932c-2501813d1f08" />
+
+
+---
+
+## ⚙️ 2️⃣ Descripción de la Funcionalidad  
+Esta funcionalidad permite a los vendedores **grabar o subir un video** de la tienda de un cliente para que el sistema lo procese y genere **recomendaciones sobre la ubicación óptima de productos y otros artículos**.  
+
+### **Elementos clave en la pantalla:**  
+- 📂 **Botón "Seleccionar Video"** → Permite elegir un video desde el dispositivo.  
+- 🎬 **Botón "Comenzar Procesamiento"** → Inicia el análisis del video.  
+- 🔄 **Indicador de Progreso** → Muestra el estado del procesamiento del video.  
+- 📋 **Sección de Recomendaciones** → Lista de productos sugeridos tras el análisis.  
+
+---
+
+## 🏷️ 3️⃣ Funcionalidades Disponibles  
+### 📌 **1. Subir o Grabar Video**  
+- Opción para seleccionar un archivo desde el almacenamiento del dispositivo.  
+- Alternativa para grabar un nuevo video directamente desde la app.  
+
+### 📌 **2. Procesamiento del Video**  
+- Inicia el análisis automático del video una vez subido.  
+- Se muestra un indicador de progreso mientras el sistema procesa la información.  
+
+### 📌 **3. Generación de Recomendaciones**  
+- El sistema presenta una lista con productos recomendados.  
+- Opcionalmente, se pueden visualizar recomendaciones en un formato gráfico.  
+
+### 📌 **4. Notificación de Finalización**  
+- Una alerta o mensaje informa cuando las recomendaciones están listas.  
+- Se permite al usuario revisar el resultado en la misma pantalla.  
+
+---
+
+## 👥 4️⃣ Usuario que interactúa en esta pantalla  
+**Usuarios:**  
+- Vendedores de la plataforma.  
+
+**Interacción:**  
+1️⃣ Acceden a la pantalla de **Procesamiento de Video**.  
+2️⃣ **Seleccionan o graban un video** de la tienda del cliente.  
+3️⃣ Presionan **"Comenzar Procesamiento"** y esperan a que el sistema analice el video.  
+4️⃣ Una vez finalizado el proceso, reciben una **lista de recomendaciones**.  
+5️⃣ Pueden utilizar estas recomendaciones para mejorar su asesoría comercial.  
+
+---
+
+## 📖 5️⃣ Relación con la Historia de Usuario  
+### **📌 Historia de Usuario: Procesamiento de Video para Recomendaciones**  
+> *Yo, como vendedor, quiero grabar un video de la tienda del cliente y enviarlo a la plataforma, para que el sistema lo procese y me genere recomendaciones sobre la ubicación óptima de productos y otros artículos que ofrecer, mejorando así mi asesoría comercial.*  
+
+### **✅ Criterios de Aceptación:**  
+- 📌 **La app permite grabar o subir un video directamente desde el dispositivo.**  
+- 📌 **Se muestra una barra de progreso durante el procesamiento del video.**  
+- 📌 **Una vez procesado, se muestran recomendaciones en formato de lista o visualización gráfica.**  
+- 📌 **El usuario recibe una notificación o mensaje de confirmación cuando las recomendaciones están disponibles.**  
+
+---
+
+## 🔄 6️⃣ Flujo o Navegación  
+### **📍 Desde dónde llega el usuario:**  
+- Accede desde el **Panel Principal del Vendedor**.  
+
+### **📍 A dónde puede ir desde aquí:**  
+✅ **Lista de Recomendaciones**  
+✅ **Detalle de Producto Recomendado**  
+✅ **Volver a Procesar un Nuevo Video**  
 
 
 
