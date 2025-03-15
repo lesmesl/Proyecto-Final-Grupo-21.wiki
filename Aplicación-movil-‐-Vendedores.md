@@ -1,7 +1,8 @@
 # 🛒 Vista: Panel Principal del Vendedor 👤  
 
 ## 📸 1️⃣ Captura de pantalla de la vista  
-![Panel Principal del Vendedor](ruta/a/la/imagen.png)  
+
+<img width="199" alt="image" src="https://github.com/user-attachments/assets/8829fabe-bbd2-40d5-abc9-26cd11a9cc7c" />
 
 ---
 
