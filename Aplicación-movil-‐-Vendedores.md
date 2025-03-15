@@ -391,7 +391,165 @@ Esta vista permite a los vendedores **recibir recomendaciones de productos** bas
 
 ---
 
- 
+ # 🛍️ Vista: Recomendaciones de Producto según Ubicación 🌍  
+
+## 📸 1️⃣ Captura de pantalla de la vista  
+
+
+---
+
+## 📌 2️⃣ Descripción de la Funcionalidad  
+Esta vista permite a los vendedores **recibir recomendaciones de productos** basadas en su ubicación y eventos locales relevantes.  
+
+### **Elementos clave en la pantalla:**  
+📍 **Ubicación Actual** → Se muestra en un mapa con geolocalización.  
+📌 **Lista de productos recomendados** → Se presentan con nombre, precio y disponibilidad.  
+🛒 **Botón "Ver Detalles"** → Para obtener más información del producto.  
+🎭 **Sección de Eventos Locales** → Relacionados con la ubicación actual.  
+📤 **Botón "Compartir"** → Para enviar información del producto.  
+
+---
+
+## 🔎 3️⃣ Funcionalidades Disponibles  
+
+### 📍 **1. Detección de Ubicación**  
+➡ Se obtiene la ubicación en tiempo real mediante permisos del dispositivo.  
+➡ Se usa esta información para sugerir productos relevantes.  
+
+### 🛍️ **2. Generación de Recomendaciones**  
+➡ Se muestran productos basados en la ubicación actual y eventos locales.  
+➡ Se pueden actualizar dinámicamente si la ubicación cambia.  
+
+### 📋 **3. Detalles del Producto**  
+➡ Cada producto tiene una descripción breve y su precio.  
+➡ Al hacer clic en un producto, se muestra más información.  
+
+### 🎭 **4. Eventos Locales**  
+➡ Muestra eventos cercanos relevantes para el vendedor.  
+➡ Puede influir en las recomendaciones de productos.  
+
+### 📤 **5. Compartir Información**  
+➡ El vendedor puede compartir recomendaciones con clientes.  
+
+---
+
+## 👥 4️⃣ Usuario que interactúa en esta pantalla  
+**Usuarios:**  
+- Vendedores registrados en la plataforma.  
+
+**Interacción:**  
+1️⃣ Ingresan a la vista y ven su ubicación en el mapa.  
+2️⃣ Revisan los productos recomendados según su ubicación y eventos locales.  
+3️⃣ Pueden ver más detalles de cada producto si lo desean.  
+4️⃣ Pueden compartir recomendaciones con clientes o confirmar un pedido.  
+
+---
+
+## 📖 5️⃣ Relación con la Historia de Usuario  
+
+### **📌 Historia de Usuario: Recepción de Recomendaciones de Productos según Ubicación**  
+> *Yo, como vendedor, quiero recibir sugerencias automáticas de productos basadas en mi ubicación y eventos locales, para poder ofrecer una propuesta personalizada que incremente la posibilidad de cierre de ventas.*  
+
+### **✅ Criterios de Aceptación:**  
+- 📌 **El sistema utiliza la geolocalización para identificar la ubicación actual del vendedor.**  
+- 📌 **Se generan recomendaciones de productos que se muestran en la pantalla principal o en una sección específica.**  
+- 📌 **Las recomendaciones se actualizan en función de cambios de ubicación o eventos definidos.**  
+- 📌 **El vendedor puede acceder a más detalles sobre cada recomendación.**  
+
+---
+
+## 🔄 6️⃣ Flujo o Navegación  
+
+### **📍 Desde dónde llega el usuario:**  
+- Desde el **Panel Principal del Vendedor** al presionar **"Recomendaciones"**.  
+
+### **📍 A dónde puede ir desde aquí:**  
+✅ **Detalles de Producto** → Para más información de cada recomendación.  
+✅ **Pantalla de Compartir** → Para enviar recomendaciones a clientes.  
+✅ **Panel Principal** → Si decide regresar sin hacer ninguna acción.  
+
+---
+
+
+# 👥 Historia de Usuario: Visualización de Clientes Asignados  
+
+
+## 📌 1️⃣ Descripción de la Funcionalidad  
+Esta funcionalidad permite a los vendedores **visualizar y gestionar sus clientes asignados** de manera organizada, mostrando información relevante para la planificación de visitas y seguimiento.  
+
+### **📋 Elementos clave en la pantalla:**  
+👤 **Nombre del Cliente** → Identificación del cliente asignado.  
+📍 **Ubicación** → Dirección del cliente para facilitar la planificación de visitas.  
+📞 **Teléfono de Contacto** → Permite comunicación directa con el cliente.  
+📝 **Notas Adicionales** → Información relevante sobre el cliente.  
+🔍 **Barra de Búsqueda y Filtros** → Para encontrar clientes específicos.  
+📤 **Botón "Compartir"** → Para enviar información de contacto de un cliente.  
+
+---
+
+## 🔎 2️⃣ Funcionalidades Disponibles  
+
+### 📍 **1. Visualización de la Lista de Clientes**  
+➡ Se muestra un listado con los clientes asignados al vendedor.  
+➡ Cada cliente tiene su información relevante disponible.  
+
+### 🔍 **2. Búsqueda y Filtrado de Clientes**  
+➡ Permite buscar un cliente específico por nombre o ubicación.  
+➡ Se pueden aplicar filtros por zonas, última interacción, etc.  
+
+### 📞 **3. Acceso Rápido a Información de Contacto**  
+➡ Se puede ver el número de teléfono y dirección del cliente.  
+➡ Posibilidad de realizar una llamada directa desde la aplicación.  
+
+### 📝 **4. Gestión de Notas y Comentarios**  
+➡ El vendedor puede agregar notas sobre cada cliente.  
+➡ Las notas pueden incluir preferencias, historial de interacciones, etc.  
+
+### 📤 **5. Compartir Información del Cliente**  
+➡ Opción para compartir los datos de contacto del cliente con otro vendedor o supervisor.  
+
+---
+
+## 👥 3️⃣ Usuario que interactúa en esta pantalla  
+**Usuarios:**  
+- Vendedores registrados en la plataforma.  
+
+**Interacción:**  
+1️⃣ Acceden a la pantalla desde el menú de navegación.  
+2️⃣ Ven la lista de clientes asignados con su información clave.  
+3️⃣ Filtran o buscan clientes según necesidad.  
+4️⃣ Revisan la información y toman acciones como llamar, agregar notas o compartir datos.  
+
+---
+
+## 📖 4️⃣ Relación con la Historia de Usuario  
+
+### **📌 Historia de Usuario: Visualización de Clientes Asignados**  
+> *Yo, como vendedor, quiero ver una lista detallada de mis clientes asignados, con información de contacto y ubicación, para planificar mis visitas de forma organizada y personalizada.*  
+
+### **✅ Criterios de Aceptación:**  
+- 📌 **El vendedor puede ver una lista con los clientes asignados.**  
+- 📌 **Cada cliente muestra información relevante: nombre, dirección y teléfono.**  
+- 📌 **La lista permite búsqueda y filtrado de clientes.**  
+- 📌 **El vendedor puede agregar notas y comentarios a cada cliente.**  
+
+---
+
+## 🔄 5️⃣ Flujo o Navegación  
+
+### **📍 Desde dónde llega el usuario:**  
+- Desde el **Panel Principal del Vendedor** al presionar **"Mis Clientes"**.  
+
+### **📍 A dónde puede ir desde aquí:**  
+✅ **Detalle del Cliente** → Para ver más información específica.  
+✅ **Pantalla de Edición** → Para actualizar notas o información del cliente.  
+✅ **Pantalla de Compartir** → Para enviar datos del cliente a otro usuario.  
+✅ **Panel Principal** → Para regresar a la vista general.  
+
+
+---
+
+
 
 
 
