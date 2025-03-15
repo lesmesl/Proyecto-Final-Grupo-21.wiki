@@ -173,33 +173,28 @@ Esta vista permite a los vendedores **crear pedidos en línea verificando el sto
 ---
 
 ## ⚙️ 2️⃣ Descripción de la Funcionalidad  
-Esta vista permite a los vendedores **registrar pedidos** verificando la disponibilidad de stock en tiempo real.  
+Esta vista permite a los vendedores tener una confirmación de pedido,  verificando la disponibilidad de stock en tiempo real.  
 
 ### **Elementos clave en la pantalla:**  
-🔵 **Encabezado** → "REGISTRAR PEDIDO" (indica la acción en curso).  
-🛍️ **Listado de productos** → Con detalles como nombre, código y disponibilidad.  
+🔵 **Encabezado** → "REGISTRAR PEDIDO"  Hace referencia al resumen del pedido realizado.  
+🛍️ **Listado de productos** → Con detalles como nombre, código, cantidad y precio total de la compra.  
 🔄 **Campo de cantidad** → Permite ingresar la cantidad de productos deseada.  
-✅ **Botón de confirmación** → Para validar el pedido y descontar stock.  
-❌ **Botón de cancelar** → Para regresar sin registrar el pedido.  
+✅ **Botón de inicio** → Para validar el pedido y descontar stock.  
+
 
 ---
 
 ## 🏷️ 3️⃣ Funcionalidades Disponibles  
 ### 📌 **1. Selección de Productos**  
-➡ Permite buscar y seleccionar productos de un catálogo.  
-➡ Muestra disponibilidad de stock en tiempo real.  
-
-### 📌 **2. Ingreso de Cantidades**  
-➡ Campo editable para ingresar la cantidad deseada.  
-➡ Valida si la cantidad es menor o igual al stock disponible.  
+➡ Permite tener visualización del pedido previcamente realizado, muestra detalle del pedido con cantidades y precio total.  
+➡ Muestra número de order para futuros seguimientos
+ 
 
 ### 📌 **3. Confirmación del Pedido**  
-➡ Al presionar el botón **"Confirmar Pedido"**, se verifica stock y se registra la compra.  
-➡ Se muestra un mensaje de éxito o error según la disponibilidad.  
+➡ Posterior al haber presionado  el botón **"Confirmar Pedido"** en la vista "creación de pedido" se verifica stock y se registra la compra.  
+➡ Se muestra la pantalla adjunta en la presente vista con un resumen detalado del pedido
 
-### 📌 **4. Cancelación del Pedido**  
-➡ El botón **"Cancelar"** permite descartar la operación y volver a la pantalla anterior.  
-
+  
 ---
 
 ## 👥 4️⃣ Usuario que interactúa en esta pantalla  
@@ -207,10 +202,9 @@ Esta vista permite a los vendedores **registrar pedidos** verificando la disponi
 - Vendedores registrados en la plataforma.  
 
 **Interacción:**  
-1️⃣ Seleccionan los productos del catálogo.  
-2️⃣ Ingresan la cantidad deseada.  
-3️⃣ Confirman el pedido (o lo cancelan si es necesario).  
-4️⃣ Si el stock es suficiente, el pedido se registra con éxito.  
+1️⃣ Seleccionan los productos del catálogo.   
+2️⃣  Confirman el pedido (o lo cancelan si es necesario).  
+4️⃣ Si el stock es suficiente, el pedido se resume con éxito.  
 5️⃣ Regresan al panel principal o continúan con otros registros.  
 
 ---
