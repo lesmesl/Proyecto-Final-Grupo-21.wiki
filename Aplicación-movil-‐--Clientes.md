@@ -1,3 +1,8 @@
+# 🛒 Diagrama de flujo: Flujo movil 👤 
+
+<img width="3776" alt="Untitled" src="https://github.com/user-attachments/assets/3b93760d-bcc4-47cf-9830-1ecf39df607b" />
+
+
 # 📝 Vista: Inicio de Sesión 🔑  
 
 ## 📸 1️⃣ Captura de pantalla de la vista  
