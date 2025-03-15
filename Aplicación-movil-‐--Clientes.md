@@ -182,7 +182,7 @@ La pantalla de **Creación de Pedidos** permite a los clientes seleccionar produ
 🔍 **Buscador de productos** → Permite filtrar productos por nombre o categoría.  
 📋 **Listado de productos** → Muestra imagen, nombre y stock disponible.  
 ➕ **Selección de cantidad** → Campo para definir la cantidad deseada de un producto.  
-🛒 **Carrito de compras** → Resumen de productos seleccionados con sus precios y cantidades.  
+🛒 ** Detalles  del  pedido ** → Resumen de productos seleccionados con sus precios y cantidades.  
 ✅ **Botón "Confirmar Orden"** → Finaliza la compra y envía la orden.  
 
 ---
