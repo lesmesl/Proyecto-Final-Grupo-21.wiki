@@ -220,6 +220,62 @@ La pantalla de **Creación de Pedidos** permite a los clientes seleccionar produ
 ✅ **Edición del Pedido** → Modificar cantidades o eliminar productos.  
 ✅ **Confirmación de Orden** → Validación final antes del pago o despacho.  
 ✅ **Regreso al Menú Principal** → Volver sin confirmar el pedido.  
+ 
+
+---
+# 📝 Vista: Consulta de Estado de Pedidos 📦  
+
+## 📸 1️⃣ Captura de pantalla de la vista  
+
+<img width="699" alt="image" src="https://github.com/user-attachments/assets/1af349ed-483d-416e-82c8-236b8a0df9c7" />
+
+
+---
+
+## ⚙️ 2️⃣ Descripción de la Funcionalidad  
+La pantalla de **Consulta de Estado de Pedidos** permite a los clientes visualizar el historial y estado actual de sus pedidos en la aplicación, asegurando que estén informados en todo momento sobre el progreso de su compra.  
+
+### **Elementos clave en la pantalla:**  
+📌 **Lista de pedidos** → Muestra todos los pedidos realizados con su estado actual.  
+📅 **Fecha del pedido** → Indica cuándo se realizó la compra.  
+🚚 **Estado del pedido** → Estados posibles: Confirmado, En preparación, En camino, Entregado.  
+🛒 **Botón "Ver Detalles"** → Permite ver información más detallada del pedido.  
+🔔 **Notificaciones automáticas** → Se generan cuando hay cambios en el estado del pedido.  
+
+---
+
+## 👥 3️⃣ Usuario que interactúa en esta pantalla  
+### **Usuarios:**  
+- **Clientes registrados:** Que desean consultar el estado de sus pedidos.  
+
+### **Interacción:**  
+1️⃣ El usuario accede a la vista desde el **Menú Principal de Clientes**.  
+2️⃣ Visualiza el listado de pedidos con sus estados.  
+3️⃣ Puede seleccionar un pedido específico para ver más detalles.  
+4️⃣ Recibe notificaciones cuando su pedido cambia de estado.  
+
+---
+
+## 📖 4️⃣ Relación con la Historia de Usuario  
+### **📌 Historia de Usuario: Consulta de Estado de Pedidos**  
+> *Yo, como cliente, quiero consultar el estado de mis pedidos en la aplicación, visualizando actualizaciones sobre el proceso de entrega, para estar informado en todo momento sobre el progreso de mi compra.*  
+
+### **✅ Criterios de Aceptación:**  
+- 📌 **El estado del pedido se actualiza en tiempo real o con la frecuencia establecida.**  
+- 📌 **Se muestra un historial de estados (por ejemplo, Confirmado, En preparación, En camino, Entregado).**  
+- 📌 **La información es clara y accesible desde un panel de "Mis Pedidos".**  
+- 📌 **Se pueden generar notificaciones automáticas al cambiar el estado del pedido.**  
+
+---
+
+## 🔄 5️⃣ Flujo o Navegación  
+### **📍 Desde dónde llega el usuario:**  
+- Desde el **Menú Principal de Clientes** → Opción "Mis Pedidos".  
+
+### **📍 A dónde puede ir desde aquí:**  
+✅ **Detalles del Pedido** → Ver productos, precios y más información.  
+✅ **Pantalla de Inicio** → Regresar al menú principal.  
+✅ **Soporte al Cliente** → Contactar en caso de problemas con el pedido.  
 
 📌 _(Opcional: Agregar un diagrama de flujo para visualizar la navegación.)_  
 
@@ -227,8 +283,9 @@ La pantalla de **Creación de Pedidos** permite a los clientes seleccionar produ
 
 ## 🚀 Siguientes pasos:  
 📌 **Actualizar la ruta de la imagen en la documentación.**  
-📌 **Realizar pruebas de usabilidad con usuarios.**  
-📌 **Verificar integración con el módulo de pagos y logística.**  
+📌 **Probar la actualización de estados en tiempo real.**  
+📌 **Validar el envío de notificaciones push a los clientes.**  
+
 
  
 
