@@ -164,6 +164,71 @@ La presente vista no tiene una historia de usuario totalmente definida, pero se 
 ✅ **Entregas Programadas** → Visualización de entregas futuras.  
 
 
+---
+
+# 📝 Vista: Creación de Pedidos desde la App 📦  
+
+## 📸 1️⃣ Captura de pantalla de la vista  
+<img width="275" alt="Captura de pantalla 2025-03-14 a la(s) 7 22 50 p m" src="https://github.com/user-attachments/assets/9cde9fbe-66e1-4cd3-b9d5-db7bc21c2d01" />
+
+
+
+---
+
+## ⚙️ 2️⃣ Descripción de la Funcionalidad  
+La pantalla de **Creación de Pedidos** permite a los clientes seleccionar productos, definir cantidades y confirmar su compra de manera sencilla.  
+
+### **Elementos clave en la pantalla:**  
+🔍 **Buscador de productos** → Permite filtrar productos por nombre o categoría.  
+📋 **Listado de productos** → Muestra imagen, nombre y stock disponible.  
+➕ **Selección de cantidad** → Campo para definir la cantidad deseada de un producto.  
+🛒 **Carrito de compras** → Resumen de productos seleccionados con sus precios y cantidades.  
+✅ **Botón "Confirmar Orden"** → Finaliza la compra y envía la orden.  
+
+---
+
+## 👥 3️⃣ Usuario que interactúa en esta pantalla  
+### **Usuarios:**  
+- **Clientes registrados:** Que desean realizar compras dentro de la app.  
+
+### **Interacción:**  
+1️⃣ El usuario accede a la vista desde el **Menú Principal de Clientes**.  
+2️⃣ Busca o selecciona los productos de la lista.  
+3️⃣ Define la cantidad de cada producto deseado.  
+4️⃣ Revisa el carrito con los productos seleccionados.  
+5️⃣ Confirma el pedido y procede a la siguiente etapa de pago o entrega.  
+
+---
+
+## 📖 4️⃣ Relación con la Historia de Usuario  
+### **📌 Historia de Usuario: Creación de Pedidos desde la App**  
+> *Yo, como cliente, quiero seleccionar productos, definir cantidades y confirmar mi pedido desde la aplicación móvil, para realizar mis compras de forma rápida y sencilla.*  
+
+### **✅ Criterios de Aceptación:**  
+- 📌 **La app permite navegar y buscar productos de forma intuitiva.**  
+- 📌 **Al seleccionar un producto, se muestra su información detallada y stock disponible.**  
+- 📌 **El cliente puede agregar múltiples productos al carrito.**  
+- 📌 **Al confirmar el pedido, se muestra un resumen y la opción de editar antes de finalizar.**  
+
+---
+
+## 🔄 5️⃣ Flujo o Navegación  
+### **📍 Desde dónde llega el usuario:**  
+- Desde el **Menú Principal de Clientes** → Opción "Crear Pedido".  
+
+### **📍 A dónde puede ir desde aquí:**  
+✅ **Edición del Pedido** → Modificar cantidades o eliminar productos.  
+✅ **Confirmación de Orden** → Validación final antes del pago o despacho.  
+✅ **Regreso al Menú Principal** → Volver sin confirmar el pedido.  
+
+📌 _(Opcional: Agregar un diagrama de flujo para visualizar la navegación.)_  
+
+---
+
+## 🚀 Siguientes pasos:  
+📌 **Actualizar la ruta de la imagen en la documentación.**  
+📌 **Realizar pruebas de usabilidad con usuarios.**  
+📌 **Verificar integración con el módulo de pagos y logística.**  
 
  
 
