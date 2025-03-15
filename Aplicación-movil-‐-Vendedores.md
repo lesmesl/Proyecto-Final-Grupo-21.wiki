@@ -550,6 +550,82 @@ Esta funcionalidad permite a los vendedores **visualizar y gestionar sus cliente
 
 ---
 
+# 🗺️ Historia de Usuario: Consulta de Ruta Diaria de Visitas  
+
+## 📸 1️⃣ Captura de pantalla de la vista  
+<img width="736" alt="Captura de pantalla 2025-03-14 a la(s) 10 26 38 p m" src="https://github.com/user-attachments/assets/6b89b550-2498-4a6f-96ab-3e3fb01444e0" />
+
+
+---
+
+## ⚙️ 2️⃣ Descripción de la Funcionalidad  
+Esta funcionalidad permite a los vendedores consultar su **ruta de visitas diarias**, visualizando la secuencia de clientes a visitar y sus direcciones, con el objetivo de optimizar el recorrido y maximizar la eficiencia en campo.  
+
+### **Elementos clave en la pantalla:**  
+- 📍 **Mapa interactivo** → Muestra la ruta optimizada de visitas.  
+- 📜 **Listado de direcciones y clientes** → Organización de la secuencia de visitas.  
+- 📅 **Selector de fecha** → Permite elegir la fecha para visualizar la ruta.  
+- 🔄 **Botón "Actualizar ruta"** → Recarga la información con los últimos cambios.  
+
+---
+
+## 🏷️ 3️⃣ Funcionalidades Disponibles  
+### 📌 **1. Visualización de Ruta**  
+- Permite ver la ruta diaria en un **mapa interactivo**.  
+- Se resaltan los puntos de visita en el orden correcto.  
+
+### 📌 **2. Consulta de Clientes Asignados**  
+- Muestra una lista con los clientes programados para el día seleccionado.  
+- Incluye datos como dirección y horario de visita.  
+
+### 📌 **3. Selección de Fecha**  
+- Permite elegir una fecha específica para visualizar la ruta de ese día.  
+- Se puede acceder a rutas pasadas o futuras según la planificación.  
+
+### 📌 **4. Reorganización de Visitas**  
+- Opción para modificar el orden de las visitas si es necesario.  
+- Se genera una nueva ruta optimizada basada en los cambios.  
+
+### 📌 **5. Indicaciones de Navegación**  
+- Se integra con un sistema de mapas para proporcionar **direcciones paso a paso**.  
+- Permite iniciar la navegación desde la ubicación actual.  
+
+---
+
+## 👥 4️⃣ Usuario que interactúa en esta pantalla  
+**Usuarios:**  
+- Vendedores registrados en la plataforma.  
+
+**Interacción:**  
+1️⃣ Acceden a la pantalla de **Ruta de Visitas**.  
+2️⃣ Seleccionan una fecha para visualizar la ruta correspondiente.  
+3️⃣ Revisan la **lista de clientes y mapa interactivo**.  
+4️⃣ Pueden **modificar el orden de visitas** si es necesario.  
+5️⃣ Inician la **navegación paso a paso** hasta cada cliente.  
+
+---
+
+## 📖 5️⃣ Relación con la Historia de Usuario  
+### **📌 Historia de Usuario: Consulta de Ruta Diaria de Visitas**  
+> *Yo, como vendedor, quiero consultar mi ruta de visitas para un día específico, visualizando la secuencia y direcciones de cada cliente, para optimizar mi recorrido y maximizar el tiempo en campo.*  
+
+### **✅ Criterios de Aceptación:**  
+- 📌 **El vendedor debe ver su ruta en un mapa interactivo y en formato lista.**  
+- 📌 **Debe poder seleccionar una fecha para consultar la ruta de ese día.**  
+- 📌 **El sistema debe permitir modificar el orden de visitas.**  
+- 📌 **Deben estar disponibles indicaciones de navegación paso a paso.**  
+
+---
+
+## 🔄 6️⃣ Flujo o Navegación  
+### **📍 Desde dónde llega el usuario:**  
+- Accede desde el **Panel Principal del Vendedor**.  
+
+### **📍 A dónde puede ir desde aquí:**  
+✅ **Lista de Clientes Asignados**  
+✅ **Registro de Visita a Clientes**  
+✅ **Navegación en Mapa**  
+✅ **Optimización de Ruta**  
 
 
 
