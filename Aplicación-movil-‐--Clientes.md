@@ -280,6 +280,68 @@ La pantalla de **Consulta de Estado de Pedidos** permite a los clientes visualiz
 
 ---
 
+# 📝 Vista: Consulta de Entregas Programadas 📦  
+
+## 📸 1️⃣ Captura de pantalla de la vista 
+ 
+<img width="641" alt="Captura de pantalla 2025-03-14 a la(s) 7 53 07 p m" src="https://github.com/user-attachments/assets/cc6d831d-1f67-46d7-b2ab-3acd4a2c1119" />
+
+
+---
+
+## ⚙️ 2️⃣ Descripción de la Funcionalidad  
+La pantalla de **Consulta de Entregas Programadas** permite a los clientes visualizar el calendario de sus entregas futuras, asegurándose de estar disponibles en el momento de la recepción.  
+
+### **Elementos clave en la pantalla:**  
+📌 **Lista de entregas programadas** → Muestra todas las entregas futuras del cliente.  
+📅 **Fecha y hora de la entrega** → Indica cuándo se realizará la entrega.  
+📍 **Dirección de entrega** → Muestra la ubicación donde llegará el pedido.  
+🔍 **Filtro de búsqueda** → Permite buscar entregas específicas por fecha o dirección.  
+📆 **Calendario interactivo** → Para seleccionar fechas y ver entregas asociadas.  
+🗺️ **Mapa interactivo** → Muestra la ruta de la entrega en tiempo real.  
+
+---
+
+## 👥 3️⃣ Usuario que interactúa en esta pantalla  
+### **Usuarios:**  
+- **Clientes registrados:** Que desean consultar la programación de sus entregas.  
+
+### **Interacción:**  
+1️⃣ El usuario accede a la vista desde el **Menú Principal de Clientes**.  
+2️⃣ Visualiza la lista de entregas programadas.  
+3️⃣ Puede filtrar las entregas por **fecha** o **dirección**.  
+4️⃣ Al seleccionar una entrega, puede ver detalles adicionales.  
+5️⃣ Puede visualizar la ruta de entrega en el **mapa interactivo**.  
+
+---
+
+## 📖 4️⃣ Relación con la Historia de Usuario  
+### **📌 Historia de Usuario: Consulta de Entregas Programadas**  
+> *Yo, como cliente, quiero consultar en la aplicación móvil la programación de entregas futuras, visualizando fechas y horarios, para coordinar y asegurarse de estar presente en el momento de la entrega.*  
+
+### **✅ Criterios de Aceptación:**  
+- 📌 **La aplicación muestra una lista o calendario con las entregas programadas.**  
+- 📌 **Cada entrega incluye detalles como fecha, hora y dirección.**  
+- 📌 **Se permite filtrar o buscar entregas por fecha y otros criterios relevantes.**  
+- 📌 **La información se actualiza en tiempo real en caso de cambios en la programación.**  
+
+---
+
+## 🔄 5️⃣ Flujo o Navegación  
+### **📍 Desde dónde llega el usuario:**  
+- Desde el **Menú Principal de Clientes** → Opción "Mis Pedidos".  
+
+### **📍 A dónde puede ir desde aquí:**  
+✅ **Detalles de la Entrega** → Para más información sobre la entrega específica.  
+✅ **Mapa Interactivo** → Para visualizar la ruta de entrega.  
+✅ **Pantalla de Inicio** → Para regresar al menú principal.  
+✅ **Soporte al Cliente** → Para resolver dudas o cambios en la entrega.  
+
+
+---
+
+
+
  
 
 
