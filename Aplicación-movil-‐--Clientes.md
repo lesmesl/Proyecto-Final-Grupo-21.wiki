@@ -277,14 +277,10 @@ La pantalla de **Consulta de Estado de Pedidos** permite a los clientes visualiz
 ✅ **Pantalla de Inicio** → Regresar al menú principal.  
 ✅ **Soporte al Cliente** → Contactar en caso de problemas con el pedido.  
 
-📌 _(Opcional: Agregar un diagrama de flujo para visualizar la navegación.)_  
 
 ---
 
-## 🚀 Siguientes pasos:  
-📌 **Actualizar la ruta de la imagen en la documentación.**  
-📌 **Probar la actualización de estados en tiempo real.**  
-📌 **Validar el envío de notificaciones push a los clientes.**  
+ 
 
 
  
