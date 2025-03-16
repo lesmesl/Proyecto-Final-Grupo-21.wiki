@@ -1,6 +1,6 @@
 # 🛒 Diagrama de flujo: Flujo movil 👤 
 
-<img width="3776" alt="Untitled" src="https://github.com/user-attachments/assets/3b93760d-bcc4-47cf-9830-1ecf39df607b" />
+<img width="3776" alt="Flujo movil - APP CCP" src="https://github.com/user-attachments/assets/f5e812ed-586d-49d6-8b35-e470dd509f24" />
 
 
 # 📝 Vista: Inicio de Sesión 🔑  
