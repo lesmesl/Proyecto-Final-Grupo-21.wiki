@@ -1,5 +1,6 @@
 # 🛒 Diagrama de flujo: Flujo movil 👤  
-<img width="3776" alt="Untitled" src="https://github.com/user-attachments/assets/6ba52a89-7ff0-47ac-8057-fea6bca99f13" />
+
+<img width="3776" alt="Flujo movil - APP CCP" src="https://github.com/user-attachments/assets/398e7f34-f152-4689-b131-67a36bbf9e28" />
 
 
 # 🛒 Vista: Panel Principal del Vendedor 👤  
