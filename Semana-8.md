@@ -19,6 +19,12 @@
 * 📂 **Evidencia:** [**Documentación Técnica del Prototipo**](https://github.com/lesmesl/Proyecto-Final-Grupo-21/wiki/Documentaci%C3%B3n-T%C3%A9cnica-del-Prototipo-CCP)  
 * 📂 **Evidencia:** [**Guía de Usuario del Prototipo**](https://github.com/lesmesl/Proyecto-Final-Grupo-21/wiki/Gu%C3%ADa-de-Usuario-%E2%80%90-CCP)  
 
+### 🔍 **Refinamiento de Estrategia de Pruebas**  
+✔️ Se ajustó la **estrategia de pruebas** según los aprendizajes de la iteración.  
+
+* 📂 **Evidencia:** [**Documento de Estrategia de Pruebas Refinado**](https://github.com/user-attachments/files/19274785/Estrategia.de.pruebas.grupo.21.-.semana.8.pdf)
+
+
 ### 📖 **Documento de Lecciones Aprendidas - Proyecto I**  
 ✔️ Se documentaron las **lecciones aprendidas** del Proyecto I, incluyendo mejoras para futuras iteraciones.  
 
