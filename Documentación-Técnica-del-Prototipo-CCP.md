@@ -11,14 +11,14 @@ El sistema se diseñó utilizando Figma para diagramar el prototipo de la soluci
 ### 🔹 **Componentes Principales**
 1. **Frontend Web**: Angular 
 2. **Aplicación Móvil**: Ionic
-3. **Backend**: FastAPI + PostgreSQL + AWS ECS.
+3. **Backend**: FastAPI + PostgreSQL + AWS Lambda.
 4. **Sistema de Mensajería**: AWS SQS para comunicación entre microservicios.
 5. **Base de Datos**:
    - **PostgreSQL (AWS RDS)**: Almacenamiento de datos estructurados.
    - **AWS Timestream**: Análisis de datos de series temporales.
 6. **AWS Kinesis**: Procesamiento de Datos en Tiempo Real para captura de eventos GPS.
 7. **Infraestructura y Seguridad**:
-   - Despliegue en **AWS ECS** con escalado automático.
+   - Despliegue en **AWS  lambda** con escalado automático.
    - Autenticación segura con JWT.
 
 ## **Stack Tecnológico y Justificación**
@@ -28,7 +28,7 @@ El sistema se diseñó utilizando Figma para diagramar el prototipo de la soluci
 | **Angular** | Desarrollo del frontend web modular y escalable |
 | **Ionic** | Aplicación móvil con compatibilidad para Android, iOS y PWA |
 | **Playwright** | Pruebas automatizadas en frontend y backend |
-| **AWS ECS** | Orquestación de contenedores para microservicios |
+| **AWS  lambda** | Para los microservicios |
 | **AWS SQS** | Sistema de mensajería asíncrona para eventos |
 | **AWS Kinesis** | Procesamiento de datos en tiempo real (rastreo GPS y optimización logística) |
 | **AWS RDS (PostgreSQL)** | Base de datos relacional con alta disponibilidad |
@@ -55,8 +55,8 @@ El prototipo abarca múltiples funcionalidades para distintos perfiles de usuari
 - Permite a los vendedores definir objetivos diarios/semanales y gestionar su agenda de visitas.
 - Integrado con herramientas de geolocalización.
 
-#### **4️⃣ Consulta de Reportes e Indicadores de Desempeño**
-- Panel con métricas clave sobre ventas y clientes.
+#### **4️⃣ Consulta de Reportes de Desempeño**
+- Panel con métricas clave sobre ventas.
 - Posibilidad de aplicar filtros y obtener reportes personalizados.
 
 #### **5️⃣ Búsqueda y Localización de Productos en Bodegas**
@@ -106,7 +106,7 @@ El sistema fue diseñado con énfasis en los siguientes atributos de calidad:
 ### **Desempeño**
 - Validación en menos de **2 segundos** en transacciones críticas.
 - Consulta de stock y reportes en el menor tiempo posible de acuerdo a los requerimientos del negocio. 
-- Uso de **FastAPI y AWS ECS** para optimizar latencia.
+- Uso de **FastAPI y AWS Lambda** para optimizar latencia.
 
 ### **Disponibilidad**
 - **99.9% uptime** garantizado con **infraestructura en la nube**.
@@ -117,7 +117,7 @@ El sistema fue diseñado con énfasis en los siguientes atributos de calidad:
 
 ### **Escalabilidad**
 - Arquitectura basada en **microservicios**.
-- **Autoescalado en AWS ECS** para manejar carga variable.
+- **Autoescalado en AWS Lambda** para manejar carga variable.
 
 
 El **prototipo del Proyecto CCP** ha sido diseñado para abordar los principales desafíos en **gestión de compras, inventarios, ventas y logística** en un entorno de consumo masivo. 
