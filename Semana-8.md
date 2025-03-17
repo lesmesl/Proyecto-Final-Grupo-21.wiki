@@ -39,4 +39,4 @@
 ### 🎥 **Showcase - Presentación de Avance Final**  
 ✔️ Se entregó un **video con evidencias del cierre del Proyecto I y la preparación para el Proyecto Final 2**.  
 
-* 📂 **Evidencia:** [**Video de Entrega 8 Semana 8 Proyecto Final 1 Grupo 21 Cierre Proyecto 1**]()  
+* 📂 **Evidencia:** [**Video de Entrega 8 Semana 8 Proyecto Final 1 Grupo 21 Cierre Proyecto 1**](https://uniandes.voicethread.com/myvoice/thread/30143111/170424162)  
