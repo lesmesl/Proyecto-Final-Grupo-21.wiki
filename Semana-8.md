@@ -8,7 +8,7 @@
 ### 📋 **Historias de Usuario Detalladas - Sprint 1 Proyecto Final 2**  
 ✔️ Se documentaron las **historias de usuario detalladas** para el Sprint 1 del Proyecto Final 2.  
 
-* 📂 **Evidencia:** [**Historias de Usuario - Sprint 1**](https://uniandes-my.sharepoint.com/:w:/g/personal/i_sinning_uniandes_edu_co/EfoLbvMvC7JEmQcQueeW8MYBCpbHEJOgtWFbAOtV0hZL3A?e=8gKXJD)  
+* 📂 **Evidencia:** [**Historias de Usuario - Sprint 1**](https://proyecto-final-grupo-21-andes.atlassian.net/jira/software/projects/PFG2/boards/1/backlog)  
 
 ### 📱 **Presentación del Prototipo Web/Móvil Final**  
 ✔️ Se entregó el **prototipo final** con todas las funcionalidades definidas.  
