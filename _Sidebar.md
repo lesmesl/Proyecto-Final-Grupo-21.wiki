@@ -9,7 +9,7 @@
 * [**Semana 8**](https://github.com/lesmesl/Proyecto-Final-Grupo-21/wiki/Semana-8)
 
 # Entregables Proyecto Final II
-* **Semana 1**
+* [**Semana 1**](https://github.com/lesmesl/Proyecto-Final-Grupo-21/wiki/Semana-1-Proyecto-Final-II)
 * **Semana 2**
 * **Semana 3**
 * **Semana 4**
