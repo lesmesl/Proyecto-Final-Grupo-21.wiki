@@ -20,7 +20,6 @@
 #### 🗂️ **Sprint Backlog y Asignación por Integrante**  
 ✔️ Se continua con el backlog inicial y se asignaron tareas por integrante en JIRA y GitHub Projects.  
 * 📂 **Evidencia:** [**Sprint Backlog en JIRA**](https://proyecto-final-grupo-21-andes.atlassian.net/jira/software/projects/PFG2/boards/1/backlog)  
-* 📂 **Evidencia:** [**Tablero en GitHub Projects**](https://github.com/users/lesmesl/projects/3/views/1)
 
 #### 🔃 **Commits / Pull Requests** (15 puntos)  
 ✔️ Se inició el flujo de trabajo con ramas por feature.  
@@ -93,7 +92,7 @@
 
 * 📂 **Evidencia:** [**Tablero en JIRA de Desarrollo del Proyecto**](https://proyecto-final-grupo-21-andes.atlassian.net/jira/software/projects/PFG2/boards/1)  
 * 📂 **Evidencia:** [**Tablero en JIRA de Reportes**](https://proyecto-final-grupo-21-andes.atlassian.net/jira/software/projects/PFG2/boards/1)  
-* 📂 **Evidencia:** [**Tablero Planning Github Projects**](https://github.com/users/lesmesl/projects/3/views/1)
+* 📂 **Evidencia:** [**Tablero Team Planning Github Projects**](https://github.com/users/lesmesl/projects/3/views/1)
 
 
 ### 🎥 **Showcase - Video con Evidencias**
