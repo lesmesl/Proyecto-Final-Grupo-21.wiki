@@ -8,25 +8,26 @@
 * 📂 **Evidencia:** [**Enlace Repositorio Frontend Web**]()
 * 📂 **Evidencia:** [**Enlace Repositorio Frontend Mobile**]()
 * 📂 **Evidencia:** [**Configuración del ambiente de trabajo DevOps**]()
+   * [**Configuración del ambiente de trabajo DevOps Frontend Web **](https://main.d2sk28qnzn31cz.amplifyapp.com/) 
 
 #### 🔄 **Parametrización Integración y Despliegue Continuo- CI/CD** 
 ✔️ Se parametrizó el pipeline base de integración y despliegue usando GitHub Actions.  
 ✔️ Se definieron pasos para pruebas automáticas y despliegue en entorno de pruebas.  
 
 * 📂 **Evidencia:** [**Repositorio Backend con Workflows CI/CD**]()
-* 📂 **Evidencia:** [**Repositorio Frontend Web con Workflows CI/CD**]()
-* 📂 **Evidencia:** [**Repositorio Frontend Mobile con Workflows CI/CD**]()
+* 📂 **Evidencia:** [**Repositorio Frontend Web con Workflows CI/CD**](https://github.com/Mayistikar/Proyecto-Final-FE-Web/tree/main/.github/workflows)
+* 📂 **Evidencia:** [**Repositorio Frontend Mobile con Workflows CI/CD**](https://github.com/Apelaez3/Proyecto-final-2-app-movil-CCP/tree/master/.github/workflows)
 
 #### 🗂️ **Sprint Backlog y Asignación por Integrante**  
 ✔️ Se continua con el backlog inicial y se asignaron tareas por integrante en JIRA y GitHub Projects.  
 * 📂 **Evidencia:** [**Sprint Backlog en JIRA**](https://proyecto-final-grupo-21-andes.atlassian.net/jira/software/projects/PFG2/boards/1/backlog)  
 
-#### 🔃 **Commits / Pull Requests** (15 puntos)  
+#### 🔃 **Commits / Pull Requests**  
 ✔️ Se inició el flujo de trabajo con ramas por feature.  
 ✔️ Se registraron commits para el trabajo desarrollado actualmente.  
 ✔️ Se abrieron Pull Requests para revisión colaborativa.  
 
-* 📂 **Evidencia:** [**Repositorio Backend Commits y PRs en GitHub**](https://github.com/lesmesl/Proyecto-Final-Grupo-21/pulls)
+* 📂 **Evidencia:** [**Repositorio Backend Commits y PRs en GitHub**]()
 * 📂 **Evidencia:** [**Repositorio Frontend Web Commits y PRs en GitHub**]()
 * 📂 **Evidencia:** [**Repositorio Frontend Mobile Commits y PRs en GitHub**]()
 
@@ -35,27 +36,29 @@
 ✔️ Se estableció versionamiento semántico (v1.0 - Release Sprint 1, v2.0 - Realease Sprint 2, v3.0 - Release Sprint 3 ) para los despliegues.
 
 * 📂 **Evidencia:** [**Flujos de Trabajo**](https://github.com/lesmesl/Proyecto-Final-Grupo-21/wiki/Flujos-de-trabajo)
-* 📂 **Evidencia:** [**Repositorio Backend v1.0 - Release Sprint 1**](https://github.com/lesmesl/Proyecto-Final-Grupo-21/pulls)
+* 📂 **Evidencia:** [**Repositorio Backend v1.0 - Release Sprint 1**]()
 * 📂 **Evidencia:** [**Repositorio Frontend Web v1.0 - Release Sprint 1**]()
 * 📂 **Evidencia:** [**Repositorio Frontend Mobile v1.0 - Release Sprint 1**]()
 
 ### 🧪 **Ejecución de Pruebas Iniciales** 
 ✔️ Se implementaron pruebas básicas para validación de módulos iniciales.  
 
-* 📂 **Evidencia:** [**Repositorio Backend Pruebas Sprint 1**](https://github.com/lesmesl/Proyecto-Final-Grupo-21/pulls)
+* 📂 **Evidencia:** [**Repositorio Backend Pruebas Sprint 1**]()
 * 📂 **Evidencia:** [**Repositorio Frontend Web Pruebas Sprint 1**]()
 * 📂 **Evidencia:** [**Repositorio Frontend Mobile Pruebas Sprint 1**]()
+
+**Hacerlo en la entrega**
 
 #### 👥 **Peer Review (Opcional)**  
 ✔️ Se realizaron revisiones cruzadas de código antes del merge.
 
-* 📂 **Evidencia:** [**Repositorio Backend Peer Review Sprint 1**](https://github.com/lesmesl/Proyecto-Final-Grupo-21/pulls)
+* 📂 **Evidencia:** [**Repositorio Backend Peer Review Sprint 1**]()
 * 📂 **Evidencia:** [**Repositorio Frontend Web Peer Review Sprint 1**]()
 * 📂 **Evidencia:** [**Repositorio Frontend Mobile Peer Review Sprint 1**]()
 
 #### 🤖 **Revisión Automática de Código (Opcional)**  
 ✔️ Se configuró en GitHub Actions para revisión automática de estilo y errores comunes.  
-* 📂 **Evidencia:** [**Repositorio Backend Revisión automática de código Sprint 1**](https://github.com/lesmesl/Proyecto-Final-Grupo-21/pulls)
+* 📂 **Evidencia:** [**Repositorio Backend Revisión automática de código Sprint 1**]()
 * 📂 **Evidencia:** [**Repositorio Frontend Web Revisión automática de código Sprint 1**]()
 * 📂 **Evidencia:** [**Repositorio Frontend Mobile Revisión automática de código Sprint 1**]()
 
