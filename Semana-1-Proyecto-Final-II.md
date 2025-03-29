@@ -5,7 +5,7 @@
 ✔️ Se incluyó la configuración base de los servicios en la nube AWS.
 
 * 📂 **Evidencia:** [**Enlace Repositorio Backend**]()
-* 📂 **Evidencia:** [**Enlace Repositorio Frontend Web**]()
+* 📂 **Evidencia:** [**Enlace Repositorio Frontend Web**](https://github.com/Mayistikar/Proyecto-Final-FE-Web)
 * 📂 **Evidencia:** [**Enlace Repositorio Frontend Mobile**]()
 * 📂 **Evidencia:** [**Configuración del ambiente de trabajo DevOps**]()
    * [**Configuración del ambiente de trabajo DevOps Frontend Web**](https://main.d2sk28qnzn31cz.amplifyapp.com/) 
@@ -29,6 +29,8 @@
 
 * 📂 **Evidencia:** [**Repositorio Backend Commits y PRs en GitHub**]()
 * 📂 **Evidencia:** [**Repositorio Frontend Web Commits y PRs en GitHub**]()
+    * **[**Frontend Web Commits**](https://github.com/Mayistikar/Proyecto-Final-FE-Web/graphs/contributors)
+    * **[**Frontend Web PRs**](https://github.com/Mayistikar/Proyecto-Final-FE-Web/pulse)
 * 📂 **Evidencia:** [**Repositorio Frontend Mobile Commits y PRs en GitHub**]()
 
 #### 🧬 **Flujo de Trabajo y Estrategia de Versionamiento** 
