@@ -8,7 +8,7 @@
 * 📂 **Evidencia:** [**Enlace Repositorio Frontend Web**]()
 * 📂 **Evidencia:** [**Enlace Repositorio Frontend Mobile**]()
 * 📂 **Evidencia:** [**Configuración del ambiente de trabajo DevOps**]()
-   * [**Configuración del ambiente de trabajo DevOps Frontend Web **](https://main.d2sk28qnzn31cz.amplifyapp.com/) 
+   * [**Configuración del ambiente de trabajo DevOps Frontend Web**](https://main.d2sk28qnzn31cz.amplifyapp.com/) 
 
 #### 🔄 **Parametrización Integración y Despliegue Continuo- CI/CD** 
 ✔️ Se parametrizó el pipeline base de integración y despliegue usando GitHub Actions.  
