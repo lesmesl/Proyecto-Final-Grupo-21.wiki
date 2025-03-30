@@ -14,9 +14,11 @@
 #### 🔄 **Parametrización Integración y Despliegue Continuo- CI/CD** 
 ✔️ Se parametrizó el pipeline base de integración y despliegue usando GitHub Actions.  
 ✔️ Se definieron pasos para pruebas automáticas y despliegue en entorno de pruebas.  
-
+* 📂 **Evidencia:** [**Repositorio Backend Actions CI/CD**](https://github.com/lesmesl/Proyecto-Final-FE-backend/actions)
 * 📂 **Evidencia:** [**Repositorio Backend con Workflows CI/CD**](https://github.com/lesmesl/Proyecto-Final-FE-backend/tree/main/.github/workflows)
+* 📂 **Evidencia:** [**Repositorio Frontend Web Actions CI/CD**](https://github.com/Mayistikar/Proyecto-Final-FE-Web/actions)
 * 📂 **Evidencia:** [**Repositorio Frontend Web con Workflows CI/CD**](https://github.com/Mayistikar/Proyecto-Final-FE-Web/tree/main/.github/workflows)
+* 📂 **Evidencia:** [**Repositorio Frontend Mobile Actions CI/CD**](https://github.com/Apelaez3/Proyecto-final-2-app-movil-CCP/actions)
 * 📂 **Evidencia:** [**Repositorio Frontend Mobile con Workflows CI/CD**](https://github.com/Apelaez3/Proyecto-final-2-app-movil-CCP/tree/master/.github/workflows)
 
 #### 🗂️ **Sprint Backlog y Asignación por Integrante**  
@@ -44,35 +46,35 @@
 ✔️ Se estableció versionamiento semántico para los despliegues.
 
 * 📂 **Evidencia:** [**Flujos de Trabajo**](https://github.com/lesmesl/Proyecto-Final-Grupo-21/wiki/Flujos-de-trabajo)
-* 📂 **Evidencia:** [**Repositorio Frontend Web v1.0 - Release Sprint 1**](https://github.com/Mayistikar/Proyecto-Final-FE-Web/releases/tag/v1.1.0-alpha)
+* 📂 **Evidencia:** [**Repositorio Frontend Web v1.1.0**](https://github.com/Mayistikar/Proyecto-Final-FE-Web/releases/tag/v1.1.0-alpha)
 
 ### 🧪 **Ejecución de Pruebas Iniciales** 
 ✔️ Se implementaron pruebas básicas para validación de módulos iniciales.  
 * 📂 **Evidencia:** **Repositorio Backend Pruebas Sprint 1**
-        * [**Código Tests Backend Sprint 1**](https://github.com/lesmesl/Proyecto-Final-FE-backend/tree/main/tests)
-        * [**Code Coverage Tests Backend Sprint 1**](https://github.com/user-attachments/assets/50583ce7-2cac-42d7-981a-b64efc02ac7f)
+    * [**Código Tests Backend Sprint 1**](https://github.com/lesmesl/Proyecto-Final-FE-backend/tree/main/tests)
+    * [**Code Coverage Tests Backend Sprint 1**](https://github.com/user-attachments/assets/50583ce7-2cac-42d7-981a-b64efc02ac7f)
 * 📂 **Evidencia:** **Repositorio Frontend Web Pruebas Sprint 1**
-        * [**Código Tests Frontend Web Sprint 1**](https://github.com/Mayistikar/Proyecto-Final-FE-Web/blob/main/src/app/app.component.spec.ts)
-        * [**Code Coverage Tests Frontend Web Sprint 1**](https://github.com/user-attachments/assets/8efabea1-dc3f-4a25-8a0b-22f27975acbf)
+    * [**Código Tests Frontend Web Sprint 1**](https://github.com/Mayistikar/Proyecto-Final-FE-Web/blob/main/src/app/app.component.spec.ts)
+    * [**Code Coverage Tests Frontend Web Sprint 1**](https://github.com/user-attachments/assets/8efabea1-dc3f-4a25-8a0b-22f27975acbf)
 
 ### 📆 **Evidencias de Avance Semanal**   
 ✔️ Se consolidaron enlaces a informes, tableros, y entregables.
 
 ####  📉 **Burndown Chart**  
 ✔️ Se generó el gráfico de seguimiento de tareas del sprint.  
-* 📂 **Evidencia:** [**Burndown Chart JIRA de Desarrollo**]()
-* 📂 **Evidencia:** [**Burndown Chart JIRA de Reportes**]()
+* 📂 **Evidencia:** [**Burndown Chart JIRA en Tablero de Reportes**](https://uniandes-proyecto-final-1-grupo-21.atlassian.net/jira/software/c/projects/RPFG2/boards/68/reports/burndown-chart?sprint=35)
+* 📂 **Evidencia:** [**Burndown Chart Backup Manual en Excel**](https://uniandes-my.sharepoint.com/:x:/g/personal/i_sinning_uniandes_edu_co/EUsbi_e259pGnkgyyq_auSkBA_Fa3zWSGYjnuECjg9CcRQ?e=HHGZ7L&nav=MTVfezAwMDAwMDAwLTAwMDEtMDAwMC0wMDAwLTAwMDAwMDAwMDAwMH0)
 
 
 ####  📈 **Velocity Chart** 
 ✔️ Se generó el gráfico de velocidad del equipo.  
-* 📂 **Evidencia:** [**Velocity Chart JIRA de Desarrollo**]()
-* 📂 **Evidencia:** [**Velocity Chart JIRA de Reportes**]()
+* 📂 **Evidencia:** [**Velocity Chart JIRA en Tablero de Reportes**](https://uniandes-proyecto-final-1-grupo-21.atlassian.net/jira/software/c/projects/RPFG2/boards/68/reports/velocity-chart)
+* 📂 **Evidencia:** [**Velocity Chart Backup Manual en Excel**](https://uniandes-my.sharepoint.com/:x:/g/personal/i_sinning_uniandes_edu_co/EUsbi_e259pGnkgyyq_auSkBA_Fa3zWSGYjnuECjg9CcRQ?e=kTApck&nav=MTVfezAwMDAwMDAwLTAwMDEtMDAwMC0wMjAwLTAwMDAwMDAwMDAwMH0)
 
 
 ####  💰 **Value Chart** 
 ✔️ Se asignaron valores de negocio a las historias de usuario y se graficaron con base en puntos completados.  
-* 📂 **Evidencia:** [**Value Chart Semana 1**]()
+* 📂 **Evidencia:** [**Value Chart Semana 1 Backup Manual en Excel**](https://uniandes-my.sharepoint.com/:x:/g/personal/i_sinning_uniandes_edu_co/EUsbi_e259pGnkgyyq_auSkBA_Fa3zWSGYjnuECjg9CcRQ?e=17uxJX&nav=MTVfezAwMDAwMDAwLTAwMDEtMDAwMC0wMTAwLTAwMDAwMDAwMDAwMH0)
 * 📂 **Evidencia:** [**Documento Value Chart Semana 1**]()
 
 
