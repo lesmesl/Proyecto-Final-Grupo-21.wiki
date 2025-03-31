@@ -32,11 +32,11 @@
 ✔️ Se abrieron Pull Requests para revisión colaborativa.  
 
 * 📂 **Evidencia:** **Repositorio Backend Commits y PRs en GitHub**
-    * **[**Frontend Backend Commits**](https://github.com/lesmesl/Proyecto-Final-FE-backend/graphs/contributors)
-    * **[**Frontend Backend PRs**](https://github.com/lesmesl/Proyecto-Final-FE-backend/pulse)
+    * [**Frontend Backend Commits**](https://github.com/lesmesl/Proyecto-Final-FE-backend/graphs/contributors)
+    * [**Frontend Backend PRs**](https://github.com/lesmesl/Proyecto-Final-FE-backend/pulse)
 * 📂 **Evidencia:** **Repositorio Frontend Web Commits y PRs en GitHub**
-    * **[**Frontend Web Commits**](https://github.com/Mayistikar/Proyecto-Final-FE-Web/graphs/contributors)
-    * **[**Frontend Web PRs**](https://github.com/Mayistikar/Proyecto-Final-FE-Web/pulse)
+    * [**Frontend Web Commits**](https://github.com/Mayistikar/Proyecto-Final-FE-Web/graphs/contributors)
+    * [**Frontend Web PRs**](https://github.com/Mayistikar/Proyecto-Final-FE-Web/pulse)
 * 📂 **Evidencia:** **Repositorio Frontend Mobile Commits y PRs en GitHub**
     * **[**Frontend Mobile Commits**](https://github.com/Apelaez3/Proyecto-final-2-app-movil-CCP/graphs/contributors)
     * **[**Frontend Mobile PRs**](https://github.com/Apelaez3/Proyecto-final-2-app-movil-CCP/pulse)
