@@ -60,6 +60,8 @@
 ### 📆 **Evidencias de Avance Semanal**   
 ✔️ Se consolidaron enlaces a informes, tableros, y entregables.
 
+* [**Documento Avance semanal**](https://github.com/lesmesl/Proyecto-Final-Grupo-21/wiki/Avance-Semanal-Semana-1-%E2%80%93-Proyecto-Final-2-CCP) 
+
 ####  📉 **Burndown Chart**  
 ✔️ Se generó el gráfico de seguimiento de tareas del sprint.  
 * 📂 **Evidencia:** [**Burndown Chart JIRA en Tablero de Reportes**](https://uniandes-proyecto-final-1-grupo-21.atlassian.net/jira/software/c/projects/RPFG2/boards/68/reports/burndown-chart?sprint=35)
@@ -76,7 +78,7 @@
 ✔️ Se asignaron valores de negocio a las historias de usuario y se graficaron con base en puntos completados.  
 * 📂 **Evidencia:** [**Value Chart Semana 1 Backup Manual en Excel**](https://uniandes-my.sharepoint.com/:x:/g/personal/i_sinning_uniandes_edu_co/EUsbi_e259pGnkgyyq_auSkBA_Fa3zWSGYjnuECjg9CcRQ?e=17uxJX&nav=MTVfezAwMDAwMDAwLTAwMDEtMDAwMC0wMTAwLTAwMDAwMDAwMDAwMH0)
 
-#### [Documento Avance semanal**](https://github.com/lesmesl/Proyecto-Final-Grupo-21/wiki/Avance-Semanal-Semana-1-%E2%80%93-Proyecto-Final-2-CCP) 
+
 
 
 ### 🧩 **Tablero del Proyecto**
