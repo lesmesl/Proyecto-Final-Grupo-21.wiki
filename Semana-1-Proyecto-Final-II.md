@@ -75,7 +75,6 @@
 ####  💰 **Value Chart** 
 ✔️ Se asignaron valores de negocio a las historias de usuario y se graficaron con base en puntos completados.  
 * 📂 **Evidencia:** [**Value Chart Semana 1 Backup Manual en Excel**](https://uniandes-my.sharepoint.com/:x:/g/personal/i_sinning_uniandes_edu_co/EUsbi_e259pGnkgyyq_auSkBA_Fa3zWSGYjnuECjg9CcRQ?e=17uxJX&nav=MTVfezAwMDAwMDAwLTAwMDEtMDAwMC0wMTAwLTAwMDAwMDAwMDAwMH0)
-* 📂 **Evidencia:** [**Documento Value Chart Semana 1**]()
 
 
 ### 🧩 **Tablero del Proyecto**
