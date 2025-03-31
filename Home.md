@@ -28,7 +28,8 @@ El flujo de trabajo para el desarrollo se encuentra en [**Flujos de Trabajo**](h
 * [**Invitación al tablero de jira**](https://id.atlassian.com/invite/p/jira-software?id=caFxmqGFROit2GHXifTPlA)
 * 📂 [**Historias de Usuario en JIRA**](https://proyecto-final-grupo-21-andes.atlassian.net/jira/software/projects/PFG2/boards/1/backlog?issueType=10003) 
 * 📂 [**Escenarios de Calidad - ASR- en JIRA**](https://proyecto-final-grupo-21-andes.atlassian.net/jira/software/projects/PFG2/boards/1/backlog?issueType=10012) 
-* 📂 [**Tablero JIRA actualizado**](https://proyecto-final-grupo-21-andes.atlassian.net/jira/software/projects/PFG2/boards/1/backlog)
+* 📂 [**Tablero Sprint Backlog en JIRA - Proyecto final 2 con Avances de Actividades y Reportes de Sprint**](https://uniandes-proyecto-final-1-grupo-21.atlassian.net/jira/software/c/projects/RPFG2/boards/68)
+* 📂 [**Tablero Sprint Backlog en JIRA - Proyecto final 1**](https://proyecto-final-grupo-21-andes.atlassian.net/jira/software/projects/PFG2/boards/1/backlog) 
 
 # Entregables Proyecto Final I
 * 📅 [**Semana 1**](https://github.com/lesmesl/Proyecto-Final-Grupo-21/wiki/Semana-1)
