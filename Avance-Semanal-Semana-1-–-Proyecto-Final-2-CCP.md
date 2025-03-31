@@ -11,7 +11,7 @@ Se configuró y generó el **Burndown Chart** correspondiente al Sprint actual, 
 - **Story Points Totales Iniciales:** 28  
 - **Story Points En desarrollo (al 30 de marzo):** 9  
 
-Hasta el cierre de esta semana, se han avanzado en **3 historias de usuario**, cada una con **3 Story Points**, manteniéndose el progreso alineado con la línea guía establecida.
+Hasta el cierre de esta semana, se han avanzado en la ejecución y desarrollo de actividades de **3 historias de usuario**, cada una con **3 Story Points**, manteniéndose el progreso alineado con la línea guía establecida.
 
 * ![image](https://github.com/user-attachments/assets/fdfc3589-9988-43bc-9272-984da60fc2eb)
 
