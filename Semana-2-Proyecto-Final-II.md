@@ -1,1 +1,111 @@
-Semana 2 Proyecto Final II 
+## 📅 Semana 2 – Proyecto Final II | Cierre de Sprint 1 y Planeación de Sprint 2
+
+Durante la segunda semana del proyecto se finalizó con éxito el Sprint 1 y se realizó la planeación del Sprint 2. Por consiguiente, se presentan las evidencias correspondientes al trabajo técnico, operativo y de gestión, organizadas de acuerdo con los criterios de evaluación establecidos.
+
+---
+
+### ✅ Avance DevOps 
+
+### ⚙️ **Ambientes de Trabajo DevOps** 
+* 📂 **Evidencia:** [**Enlace Repositorio Backend**](https://github.com/lesmesl/Proyecto-Final-FE-backend)
+   * [**Ambiente de trabajo DevOps Backend**](https://kxa0nfrh14.execute-api.us-east-1.amazonaws.com/prod/api/swagger#/) 
+   * [**Repositorio Backend Actions CI/CD**](https://github.com/lesmesl/Proyecto-Final-FE-backend/actions)
+   * [**Repositorio Backend con Workflows CI/CD**](https://github.com/lesmesl/Proyecto-Final-FE-backend/tree/main/.github/workflows)
+* 📂 **Evidencia:** [**Enlace Repositorio Frontend Web**](https://github.com/Mayistikar/Proyecto-Final-FE-Web)
+   * [**Ambiente de trabajo DevOps Frontend Web**](https://main.d2sk28qnzn31cz.amplifyapp.com/)
+   * [**Repositorio Frontend Web Actions CI/CD**](https://github.com/Mayistikar/Proyecto-Final-FE-Web/actions)
+   * [**Repositorio Frontend Web con Workflows CI/CD**](https://github.com/Mayistikar/Proyecto-Final-FE-Web/tree/main/.github/workflows)
+* 📂 **Evidencia:** [**Enlace Repositorio Frontend Mobile**](https://github.com/Mayistikar/proyecto-final-fe-app)
+   * [**Ambiente de trabajo DevOps Frontend Mobile**]()
+   * [**Repositorio Frontend Mobile Actions CI/CD**](https://github.com/Mayistikar/proyecto-final-fe-app/actions)
+   * [**Repositorio Frontend Mobile con Workflows CI/CD**](https://github.com/Mayistikar/proyecto-final-fe-app/tree/main/.github/workflows)
+
+#### 🔃 Commits y Pull Requests  
+* 📂 **Evidencia:** [**Commits y PRs Backend**](https://github.com/lesmesl/Proyecto-Final-FE-backend/pulse) 
+* 📂 **Evidencia:** [**Commits y PRs Frontend Web**](https://github.com/Mayistikar/Proyecto-Final-FE-Web/pulse)  
+* 📂 **Evidencia:** [**Commits y PRs Frontend Mobile**]()
+
+#### 🧬 Flujo de trabajo y estrategia de versionamiento  
+Se siuó la estrategia [**Git Flow**](https://github.com/lesmesl/Proyecto-Final-Grupo-21/wiki/Flujos-de-trabajo) simplificada, y se aplicó versionamiento semántico para los artefactos entregables.  
+* 📂 **Evidencia:** [**Release Backend**]()
+* 📂 **Evidencia:** [**Release Frontend Web**]()
+* 📂 **Evidencia:** [**Release Frontend Mobile**]()
+
+#### 🧪 Ejecución de pruebas 
+Se realizaron y ejecutaron pruebas unitarias y de integración en los repositorios. Estas pruebas se ejecutan automáticamente mediante GitHub Actions.  
+* 📂 **Evidencia:** [**Actions Backend**](https://github.com/lesmesl/Proyecto-Final-FE-backend/actions)
+* 📂 **Evidencia:** [**Tests Backend**](https://github.com/lesmesl/Proyecto-Final-FE-backend/tree/main/tests)  
+* 📂 **Evidencia:** [**Coverage Backend**]()  
+* 📂 **Evidencia:** [**Actions Frontend Web**](https://github.com/Mayistikar/Proyecto-Final-FE-Web/actions/workflows/merge-to-develop.yml)
+* 📂 **Evidencia:** [**Tests Frontend Web**](https://github.com/Mayistikar/Proyecto-Final-FE-Web/blob/main/src/app/app.component.spec.ts)  
+* 📂 **Evidencia:** [**Coverage Frontend Web**]()
+* 📂 **Evidencia:** [**Actions Frontend Mobile**](https://github.com/Mayistikar/proyecto-final-fe-app/actions/workflows/develop.yml)
+* 📂 **Evidencia:** [**Tests Frontend Mobile**](https://github.com/Mayistikar/proyecto-final-fe-app/blob/main/src/app/app.component.spec.ts)  
+* 📂 **Evidencia:** [**Coverage Frontend MObile**]()
+
+#### 🔍 Peer Review y Revisión automática de código  
+* 📂 **Evidencia:** 
+
+---
+
+### 📊 Evidencias de cierre de Sprint 1 
+
+#### 📉 Burndown Chart  
+Se realizó el seguimiento de avances de puntos de historias de usuario completados y monitoreo del trabajo del Sprint.  
+* 📂 **Evidencia:** [**Burndown Chart JIRA**](https://uniandes-proyecto-final-1-grupo-21.atlassian.net/jira/software/c/projects/RPFG2/boards/68/reports/burndown-chart?sprint=35)  
+* 📂 **Evidencia:** [**Burndown Chart Manual**]()
+* 📂 **Evidencia:** [**Burndown Chart Wiki**]()
+
+#### 📈 Velocity Chart  
+Se realizó el seguimiento de la velocidad del equipo por los puntos de historia de usuario completados, El equipo alcanzó la velocidad objetivo, validando la capacidad planeada vs. ejecutada.  
+* 📂 **Evidencia:** [**Velocity Chart JIRA**](https://uniandes-proyecto-final-1-grupo-21.atlassian.net/jira/software/c/projects/RPFG2/boards/68/reports/velocity-chart)  
+* 📂 **Evidencia:** [**Velocity Chart Manual Excel**]()
+* 📂 **Evidencia:** [**Velocity Chart Wiki**]()
+
+#### 💰 Value Chart  
+Se representó gráficamente el valor de negocio entregado, alineado con los puntos de historia completados.  
+* 📂 **Evidencia:** [**Value Chart Manual Excel**]()
+* 📂 **Evidencia:** [**Value Chart Wiki**]()
+
+#### 🚀 Release Burndown Chart  
+Monitoreo continuo del avance hacia el entregable final (MVP).  
+* 📂 **Evidencia:** [**Release Burndown Chart JIRA**]() 
+* 📂 **Evidencia:** [**Release Burndown Chart Manual Excel**]()
+* 📂 **Evidencia:** [**Release Burndown Chart Wiki**]()
+
+#### 🧪 Code Coverage  
+Se alcanzó una cobertura promedio superior al 70% en los módulos críticos.  
+* 📂 **Evidencia:** [**Coverage Report Backend**](https://github.com/lesmesl/Proyecto-Final-FE-backend/coverage/index.html)  
+* 📂 **Evidencia:** [**Coverage Report Frontend Web**](https://github.com/Mayistikar/Proyecto-Final-FE-Web/coverage/index.html)
+* 📂 **Evidencia:** [**Coverage Report Frontend Mobile**](https://github.com/Mayistikar/Proyecto-Final-FE-Web/coverage/index.html)
+
+#### 🔁 Retrospectiva del Sprint  
+Se documentaron hallazgos clave, lecciones aprendidas y acuerdos de mejora continua para el Sprint 2.  
+* 📂 **Evidencia:** [**Retrospectiva Sprint 1 - Wiki**](https://github.com/lesmesl/Proyecto-Final-Grupo-21/wiki/Retrospectiva-Sprint-1)
+* 📂 **Evidencia:** [**Video Retrospectiva Sprint 1**]()
+
+---
+
+### 🧩 Historias de Usuario Detalladas - Sprint 2
+
+Se definieron, estimaron y priorizaron las historias de usuario del Sprint 2. Cada historia cuenta con criterios de aceptación, tareas técnicas, y valor de negocio asignado.  
+* 📂 **Evidencia:** [**Backlog en JIRA Historias de Usuario Sprint 2**]()
+* 📂 **Evidencia:** [**Historias de Usuario Sprint 2**](https://github.com/lesmesl/Proyecto-Final-Grupo-21/wiki/Historias-de-Usuario-Sprint-2)
+
+---
+
+### 🗂️ Tablero del Proyecto 
+El tablero se mantuvo actualizado durante el Sprint 1 y fue reprocesado para el Sprint 2. Incluye responsables, estados, etiquetas y flujos personalizados por tipo de tarea.  
+* 📂 **Evidencia:** [**Tablero Sprint Backlog en JIRA - Proyecto final 2 con Avances de Actividades y Reportes de Sprint**](https://uniandes-proyecto-final-1-grupo-21.atlassian.net/jira/software/c/projects/RPFG2/boards/68)
+* 📂 **Evidencia:** [**Tablero Sprint Backlog en JIRA - Proyecto final 1**](https://proyecto-final-grupo-21-andes.atlassian.net/jira/software/projects/PFG2/boards/1/backlog) 
+* 📂 **Evidencia:** [**Tablero Team Planning Github Projects**](https://github.com/users/lesmesl/projects/3/views/1)
+
+---
+
+### 🎥 Video con Evidencias y Funcionalidad (15 puntos)
+
+Se realizó un showcase técnico que evidencia el desarrollo funcional del Sprint 1, incluyendo flujos de usuario, arquitectura, automatización, pruebas y despliegue.  
+* 📂 **Evidencia:** [**Video en VoiceThread Entrega 2 Semana 2 Proyecto Final 2**]()
+* 📂 **Evidencia:** [**Video Demostración Funcionalidades Implementadas del Sprint 1**]()
+
+---
