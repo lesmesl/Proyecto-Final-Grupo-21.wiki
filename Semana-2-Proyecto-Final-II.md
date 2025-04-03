@@ -7,26 +7,32 @@ Durante la segunda semana del proyecto se finalizó con éxito el Sprint 1 y se 
 ### ✅ Avance DevOps 
 
 ### ⚙️ **Ambientes de Trabajo DevOps** 
-* 📂 **Evidencia:** [**Enlace Repositorio Backend**](https://github.com/lesmesl/Proyecto-Final-FE-backend)
-   * [**Ambiente de trabajo DevOps Backend**](https://kxa0nfrh14.execute-api.us-east-1.amazonaws.com/prod/api/swagger#/) 
+* 📂 **Evidencia:** [**Ambiente de trabajo DevOps Backend**](https://kxa0nfrh14.execute-api.us-east-1.amazonaws.com/prod/api/swagger#/) 
+   + [**Enlace Repositorio Backend**](https://github.com/lesmesl/Proyecto-Final-FE-backend)
    * [**Repositorio Backend Actions CI/CD**](https://github.com/lesmesl/Proyecto-Final-FE-backend/actions)
    * [**Repositorio Backend con Workflows CI/CD**](https://github.com/lesmesl/Proyecto-Final-FE-backend/tree/main/.github/workflows)
-* 📂 **Evidencia:** [**Enlace Repositorio Frontend Web**](https://github.com/Mayistikar/Proyecto-Final-FE-Web)
-   * [**Ambiente de trabajo DevOps Frontend Web**](https://main.d2sk28qnzn31cz.amplifyapp.com/)
+* 📂 **Evidencia:** [**Ambiente de trabajo DevOps Frontend Web**](https://main.d2sk28qnzn31cz.amplifyapp.com/)
+   * [**Enlace Repositorio Frontend Web**](https://github.com/Mayistikar/Proyecto-Final-FE-Web)
    * [**Repositorio Frontend Web Actions CI/CD**](https://github.com/Mayistikar/Proyecto-Final-FE-Web/actions)
    * [**Repositorio Frontend Web con Workflows CI/CD**](https://github.com/Mayistikar/Proyecto-Final-FE-Web/tree/main/.github/workflows)
-* 📂 **Evidencia:** [**Enlace Repositorio Frontend Mobile**](https://github.com/Mayistikar/proyecto-final-fe-app)
-   * [**Ambiente de trabajo DevOps Frontend Mobile**]()
+* 📂 **Evidencia:** [**Ambiente de trabajo DevOps Frontend Mobile**]()
+   * [**Enlace Repositorio Frontend Mobile**](https://github.com/Mayistikar/proyecto-final-fe-app)
    * [**Repositorio Frontend Mobile Actions CI/CD**](https://github.com/Mayistikar/proyecto-final-fe-app/actions)
    * [**Repositorio Frontend Mobile con Workflows CI/CD**](https://github.com/Mayistikar/proyecto-final-fe-app/tree/main/.github/workflows)
 
-#### 🔃 Commits y Pull Requests  
-* 📂 **Evidencia:** [**Commits y PRs Backend**](https://github.com/lesmesl/Proyecto-Final-FE-backend/pulse) 
-* 📂 **Evidencia:** [**Commits y PRs Frontend Web**](https://github.com/Mayistikar/Proyecto-Final-FE-Web/pulse)  
-* 📂 **Evidencia:** [**Commits y PRs Frontend Mobile**]()
+#### 🔃 Commits y Pull Requests 
+* 📂 **Evidencia:** **Commits y PRs Backend** 
+    * [**Backend Commits**](https://github.com/lesmesl/Proyecto-Final-FE-backend/graphs/contributors)
+    * [**Backend PRs**](https://github.com/lesmesl/Proyecto-Final-FE-backend/pulse)
+* 📂 **Evidencia:** **Commits y PRs Frontend Web**
+    * [**Frontend Web Commits**](https://github.com/Mayistikar/Proyecto-Final-FE-Web/graphs/contributors)
+    * [**Frontend Web PRs**](https://github.com/Mayistikar/Proyecto-Final-FE-Web/pulse)  
+* 📂 **Evidencia:** **Commits y PRs Frontend Mobile**
+    * [**Frontend Mobile Commits**](https://github.com/Mayistikar/proyecto-final-fe-app/graphs/contributors)
+    * [**Frontend Mobile PRs**](https://github.com/Mayistikar/proyecto-final-fe-app/pulse)
 
 #### 🧬 Flujo de trabajo y estrategia de versionamiento  
-Se siuó la estrategia [**Git Flow**](https://github.com/lesmesl/Proyecto-Final-Grupo-21/wiki/Flujos-de-trabajo) simplificada, y se aplicó versionamiento semántico para los artefactos entregables.  
+Se siguió la estrategia [**Git Flow**](https://github.com/lesmesl/Proyecto-Final-Grupo-21/wiki/Flujos-de-trabajo) simplificada, y se aplicó versionamiento semántico para los artefactos entregables.  
 * 📂 **Evidencia:** [**Release Backend**]()
 * 📂 **Evidencia:** [**Release Frontend Web**]()
 * 📂 **Evidencia:** [**Release Frontend Mobile**]()
@@ -49,29 +55,32 @@ Se realizaron y ejecutaron pruebas unitarias y de integración en los repositori
 ---
 
 ### 📊 Evidencias de cierre de Sprint 1 
+✔️ Se consolidaron enlaces a informes, tableros, y entregables.
+
+* [**Documento Sprint 1 Review**](https://github.com/lesmesl/Proyecto-Final-Grupo-21/wiki/Sprint-1-Review-%E2%80%90-CCP)
 
 #### 📉 Burndown Chart  
 Se realizó el seguimiento de avances de puntos de historias de usuario completados y monitoreo del trabajo del Sprint.  
 * 📂 **Evidencia:** [**Burndown Chart JIRA**](https://uniandes-proyecto-final-1-grupo-21.atlassian.net/jira/software/c/projects/RPFG2/boards/68/reports/burndown-chart?sprint=35)  
 * 📂 **Evidencia:** [**Burndown Chart Manual**]()
-* 📂 **Evidencia:** [**Burndown Chart Wiki**]()
+* 📂 **Evidencia:** [**Burndown Chart Wiki**](https://github.com/lesmesl/Proyecto-Final-Grupo-21/wiki/Sprint-1-Burndown-Chart)
 
 #### 📈 Velocity Chart  
 Se realizó el seguimiento de la velocidad del equipo por los puntos de historia de usuario completados, El equipo alcanzó la velocidad objetivo, validando la capacidad planeada vs. ejecutada.  
 * 📂 **Evidencia:** [**Velocity Chart JIRA**](https://uniandes-proyecto-final-1-grupo-21.atlassian.net/jira/software/c/projects/RPFG2/boards/68/reports/velocity-chart)  
 * 📂 **Evidencia:** [**Velocity Chart Manual Excel**]()
-* 📂 **Evidencia:** [**Velocity Chart Wiki**]()
+* 📂 **Evidencia:** [**Velocity Chart Wiki**](https://github.com/lesmesl/Proyecto-Final-Grupo-21/wiki/Sprint-1-Velocity-Chart)
 
 #### 💰 Value Chart  
 Se representó gráficamente el valor de negocio entregado, alineado con los puntos de historia completados.  
 * 📂 **Evidencia:** [**Value Chart Manual Excel**]()
-* 📂 **Evidencia:** [**Value Chart Wiki**]()
+* 📂 **Evidencia:** [**Value Chart Wiki**](https://github.com/lesmesl/Proyecto-Final-Grupo-21/wiki/Sprint-1-Value-Chart)
 
 #### 🚀 Release Burndown Chart  
 Monitoreo continuo del avance hacia el entregable final (MVP).  
 * 📂 **Evidencia:** [**Release Burndown Chart JIRA**]() 
 * 📂 **Evidencia:** [**Release Burndown Chart Manual Excel**]()
-* 📂 **Evidencia:** [**Release Burndown Chart Wiki**]()
+* 📂 **Evidencia:** [**Release Burndown Chart Wiki**](https://github.com/lesmesl/Proyecto-Final-Grupo-21/wiki/Release-Burndown-Chart)
 
 #### 🧪 Code Coverage  
 Se alcanzó una cobertura promedio superior al 70% en los módulos críticos.  
@@ -81,8 +90,9 @@ Se alcanzó una cobertura promedio superior al 70% en los módulos críticos.
 
 #### 🔁 Retrospectiva del Sprint  
 Se documentaron hallazgos clave, lecciones aprendidas y acuerdos de mejora continua para el Sprint 2.  
-* 📂 **Evidencia:** [**Retrospectiva Sprint 1 - Wiki**](https://github.com/lesmesl/Proyecto-Final-Grupo-21/wiki/Retrospectiva-Sprint-1)
 * 📂 **Evidencia:** [**Video Retrospectiva Sprint 1**]()
+* 📂 **Evidencia:** [**Retrospectiva Sprint 1 - Wiki**](https://github.com/lesmesl/Proyecto-Final-Grupo-21/wiki/Retrospectiva-Sprint-1)
+
 
 ---
 
