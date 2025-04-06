@@ -46,7 +46,7 @@ Se realizaron y ejecutaron pruebas unitarias y de integración en los repositori
 * **Frontend Web**
 * 📂 **Evidencia:** [**Actions Frontend Web**](https://github.com/Mayistikar/Proyecto-Final-FE-Web/actions/workflows/merge-to-develop.yml)
 * 📂 **Evidencia:** [**Tests Frontend Web**](https://github.com/Mayistikar/Proyecto-Final-FE-Web/blob/main/src/app/app.component.spec.ts)  
-* 📂 **Evidencia:** [**Coverage Frontend Web**]()
+* 📂 **Evidencia:** [**Coverage Frontend Web**](https://github.com/user-attachments/assets/0eb1b51b-6ce1-4526-ac0f-d8ab26c0017f)
 * **Frontend Mobile**
 * 📂 **Evidencia:** [**Actions Frontend Mobile**](https://github.com/Mayistikar/proyecto-final-fe-app/actions/workflows/develop.yml)
 * 📂 **Evidencia:** [**Tests Frontend Mobile**](https://github.com/Mayistikar/proyecto-final-fe-app/blob/main/src/app/app.component.spec.ts)  
@@ -114,7 +114,7 @@ El tablero se mantuvo actualizado durante el Sprint 1 y fue reprocesado para el 
 
 ---
 
-### 🎥 Video con Evidencias y Funcionalidad (15 puntos)
+### 🎥 Video con Evidencias y Funcionalidad
 
 Se realizó un showcase técnico que evidencia el desarrollo funcional del Sprint 1, incluyendo flujos de usuario, arquitectura, automatización, pruebas y despliegue.  
 * 📂 **Evidencia:** [**Video en VoiceThread Entrega 2 Semana 2 Proyecto Final 2**]()
