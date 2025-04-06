@@ -38,19 +38,19 @@ Se siguió la estrategia [**Git Flow**](https://github.com/lesmesl/Proyecto-Fina
 * 📂 **Evidencia:** [**Release Frontend Mobile**]()
 
 #### 🧪 Ejecución de pruebas 
-Se realizaron y ejecutaron pruebas unitarias y de integración en los repositorios. Estas pruebas se ejecutan automáticamente mediante GitHub Actions.  
+Se realizaron y ejecutaron pruebas unitarias y de integración en los repositorios. Estas pruebas se ejecutan automáticamente mediante GitHub Actions.
+* **Backend**
 * 📂 **Evidencia:** [**Actions Backend**](https://github.com/lesmesl/Proyecto-Final-FE-backend/actions)
 * 📂 **Evidencia:** [**Tests Backend**](https://github.com/lesmesl/Proyecto-Final-FE-backend/tree/main/tests)  
 * 📂 **Evidencia:** [**Coverage Backend**]()  
+* **Frontend Web**
 * 📂 **Evidencia:** [**Actions Frontend Web**](https://github.com/Mayistikar/Proyecto-Final-FE-Web/actions/workflows/merge-to-develop.yml)
 * 📂 **Evidencia:** [**Tests Frontend Web**](https://github.com/Mayistikar/Proyecto-Final-FE-Web/blob/main/src/app/app.component.spec.ts)  
 * 📂 **Evidencia:** [**Coverage Frontend Web**]()
+* **Frontend Mobile**
 * 📂 **Evidencia:** [**Actions Frontend Mobile**](https://github.com/Mayistikar/proyecto-final-fe-app/actions/workflows/develop.yml)
 * 📂 **Evidencia:** [**Tests Frontend Mobile**](https://github.com/Mayistikar/proyecto-final-fe-app/blob/main/src/app/app.component.spec.ts)  
 * 📂 **Evidencia:** [**Coverage Frontend MObile**]()
-
-#### 🔍 Peer Review y Revisión automática de código  
-* 📂 **Evidencia:** 
 
 ---
 
@@ -62,31 +62,31 @@ Se realizaron y ejecutaron pruebas unitarias y de integración en los repositori
 #### 📉 Burndown Chart  
 Se realizó el seguimiento de avances de puntos de historias de usuario completados y monitoreo del trabajo del Sprint.  
 * 📂 **Evidencia:** [**Burndown Chart JIRA**](https://uniandes-proyecto-final-1-grupo-21.atlassian.net/jira/software/c/projects/RPFG2/boards/68/reports/burndown-chart?sprint=35)  
-* 📂 **Evidencia:** [**Burndown Chart Manual**]()
+* 📂 **Evidencia:** [**Burndown Chart Manual**](https://uniandes-my.sharepoint.com/:x:/g/personal/i_sinning_uniandes_edu_co/EYME6sDeXRRCinrbaX6pxsIBs2BPaFqcVAtX5RqRCxYadg?e=vetrA4&nav=MTVfezAwMDAwMDAwLTAwMDEtMDAwMC0wMDAwLTAwMDAwMDAwMDAwMH0)
 * 📂 **Evidencia:** [**Burndown Chart Wiki**](https://github.com/lesmesl/Proyecto-Final-Grupo-21/wiki/Sprint-1-Burndown-Chart)
 
 #### 📈 Velocity Chart  
 Se realizó el seguimiento de la velocidad del equipo por los puntos de historia de usuario completados, El equipo alcanzó la velocidad objetivo, validando la capacidad planeada vs. ejecutada.  
 * 📂 **Evidencia:** [**Velocity Chart JIRA**](https://uniandes-proyecto-final-1-grupo-21.atlassian.net/jira/software/c/projects/RPFG2/boards/68/reports/velocity-chart)  
-* 📂 **Evidencia:** [**Velocity Chart Manual Excel**]()
+* 📂 **Evidencia:** [**Velocity Chart Manual Excel**](https://uniandes-my.sharepoint.com/:x:/g/personal/i_sinning_uniandes_edu_co/EYME6sDeXRRCinrbaX6pxsIBs2BPaFqcVAtX5RqRCxYadg?e=3UXMqT&nav=MTVfezAwMDAwMDAwLTAwMDEtMDAwMC0wMjAwLTAwMDAwMDAwMDAwMH0)
 * 📂 **Evidencia:** [**Velocity Chart Wiki**](https://github.com/lesmesl/Proyecto-Final-Grupo-21/wiki/Sprint-1-Velocity-Chart)
 
 #### 💰 Value Chart  
 Se representó gráficamente el valor de negocio entregado, alineado con los puntos de historia completados.  
-* 📂 **Evidencia:** [**Value Chart Manual Excel**]()
+* 📂 **Evidencia:** [**Value Chart Manual Excel**](https://uniandes-my.sharepoint.com/:x:/g/personal/i_sinning_uniandes_edu_co/EYME6sDeXRRCinrbaX6pxsIBs2BPaFqcVAtX5RqRCxYadg?e=GUSZkw&nav=MTVfezAwMDAwMDAwLTAwMDEtMDAwMC0wMTAwLTAwMDAwMDAwMDAwMH0)
 * 📂 **Evidencia:** [**Value Chart Wiki**](https://github.com/lesmesl/Proyecto-Final-Grupo-21/wiki/Sprint-1-Value-Chart)
 
 #### 🚀 Release Burndown Chart  
 Monitoreo continuo del avance hacia el entregable final (MVP).  
-* 📂 **Evidencia:** [**Release Burndown Chart JIRA**]() 
-* 📂 **Evidencia:** [**Release Burndown Chart Manual Excel**]()
+* 📂 **Evidencia:** [**Release Burndown Chart Backupl**](https://uniandes-my.sharepoint.com/:x:/g/personal/i_sinning_uniandes_edu_co/EYME6sDeXRRCinrbaX6pxsIBs2BPaFqcVAtX5RqRCxYadg?e=dzYRde&nav=MTVfezAwMDAwMDAwLTAwMDEtMDAwMC0wMzAwLTAwMDAwMDAwMDAwMH0)
+* 📂 **Evidencia:** [**Release Burndown Chart JIRA**](https://uniandes-proyecto-final-1-grupo-21.atlassian.net/jira/software/c/projects/RPFG2/boards/68/reports/version-report?version=10000) 
 * 📂 **Evidencia:** [**Release Burndown Chart Wiki**](https://github.com/lesmesl/Proyecto-Final-Grupo-21/wiki/Release-Burndown-Chart)
 
 #### 🧪 Code Coverage  
 Se alcanzó una cobertura promedio superior al 70% en los módulos críticos.  
-* 📂 **Evidencia:** [**Coverage Report Backend**](https://github.com/lesmesl/Proyecto-Final-FE-backend/coverage/index.html)  
-* 📂 **Evidencia:** [**Coverage Report Frontend Web**](https://github.com/Mayistikar/Proyecto-Final-FE-Web/coverage/index.html)
-* 📂 **Evidencia:** [**Coverage Report Frontend Mobile**](https://github.com/Mayistikar/Proyecto-Final-FE-Web/coverage/index.html)
+* 📂 **Evidencia:** [**Coverage Report Backend**]()  
+* 📂 **Evidencia:** [**Coverage Report Frontend Web**]()
+* 📂 **Evidencia:** [**Coverage Report Frontend Mobile**]()
 
 #### 🔁 Retrospectiva del Sprint  
 Se documentaron hallazgos clave, lecciones aprendidas y acuerdos de mejora continua para el Sprint 2.  
@@ -99,8 +99,9 @@ Se documentaron hallazgos clave, lecciones aprendidas y acuerdos de mejora conti
 ### 🧩 Historias de Usuario Detalladas - Sprint 2
 
 Se definieron, estimaron y priorizaron las historias de usuario del Sprint 2. Cada historia cuenta con criterios de aceptación, tareas técnicas, y valor de negocio asignado.  
-* 📂 **Evidencia:** [**Backlog en JIRA Historias de Usuario Sprint 2**]()
-* 📂 **Evidencia:** [**Historias de Usuario Sprint 2**](https://github.com/lesmesl/Proyecto-Final-Grupo-21/wiki/Historias-de-Usuario-Sprint-2)
+* 📂 **Evidencia:** [**Backlog en JIRA Historias de Usuario Sprint 2 Actual- Proyecto Final 2**](https://uniandes-proyecto-final-1-grupo-21.atlassian.net/jira/software/c/projects/RPFG2/boards/68/backlog)
+* 📂 **Evidencia:** [**Hoja de Trabajo Historias de Usuario Sprint 2 Actual- Proyecto Final 2**]**](https://uniandes-my.sharepoint.com/:w:/g/personal/i_sinning_uniandes_edu_co/EZX0vT6kp7dEiIZ77W3g02IBk54VNoMAPNQo-ofKFri_vA?e=CHZzoy)
+* 📂 **Evidencia:** [**Historias de Usuario Sprint 2 con HU Arquitectura - Proyecto Final 1**](https://proyecto-final-grupo-21-andes.atlassian.net/jira/software/projects/PFG2/boards/1/backlog)
 
 ---
 
