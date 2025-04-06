@@ -84,6 +84,7 @@ Monitoreo continuo del avance hacia el entregable final (MVP).
 
 #### 🧪 Code Coverage  
 Se alcanzó una cobertura promedio superior al 70% en los módulos críticos.  
+* 📂 **Evidencia:** [**Code Coverage Chart Backup**](https://uniandes-my.sharepoint.com/:x:/g/personal/i_sinning_uniandes_edu_co/EYME6sDeXRRCinrbaX6pxsIBs2BPaFqcVAtX5RqRCxYadg?e=yVEqIW&nav=MTVfezAwMDAwMDAwLTAwMDEtMDAwMC0wNDAwLTAwMDAwMDAwMDAwMH0) 
 * 📂 **Evidencia:** [**Coverage Report Backend**]()  
 * 📂 **Evidencia:** [**Coverage Report Frontend Web**]()
 * 📂 **Evidencia:** [**Coverage Report Frontend Mobile**]()
