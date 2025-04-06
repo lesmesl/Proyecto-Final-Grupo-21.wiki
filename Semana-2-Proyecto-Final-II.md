@@ -50,7 +50,7 @@ Se realizaron y ejecutaron pruebas unitarias y de integración en los repositori
 * **Frontend Mobile**
 * 📂 **Evidencia:** [**Actions Frontend Mobile**](https://github.com/Mayistikar/proyecto-final-fe-app/actions/workflows/develop.yml)
 * 📂 **Evidencia:** [**Tests Frontend Mobile**](https://github.com/Mayistikar/proyecto-final-fe-app/blob/main/src/app/app.component.spec.ts)  
-* 📂 **Evidencia:** [**Coverage Frontend MObile**]()
+* 📂 **Evidencia:** [**Coverage Frontend MObile**](https://github.com/user-attachments/assets/58449799-525d-4dad-8c46-a25242bdbd90)
 
 ---
 
@@ -87,7 +87,7 @@ Se alcanzó una cobertura promedio superior al 70% en los módulos críticos.
 * 📂 **Evidencia:** [**Code Coverage Chart Backup**](https://uniandes-my.sharepoint.com/:x:/g/personal/i_sinning_uniandes_edu_co/EYME6sDeXRRCinrbaX6pxsIBs2BPaFqcVAtX5RqRCxYadg?e=yVEqIW&nav=MTVfezAwMDAwMDAwLTAwMDEtMDAwMC0wNDAwLTAwMDAwMDAwMDAwMH0) 
 * 📂 **Evidencia:** [**Coverage Report Backend**]()  
 * 📂 **Evidencia:** [**Coverage Report Frontend Web**]()
-* 📂 **Evidencia:** [**Coverage Report Frontend Mobile**]()
+* 📂 **Evidencia:** [**Coverage Report Frontend Mobile**](https://github.com/user-attachments/assets/58449799-525d-4dad-8c46-a25242bdbd90)
 
 #### 🔁 Retrospectiva del Sprint  
 Se documentaron hallazgos clave, lecciones aprendidas y acuerdos de mejora continua para el Sprint 2.  
