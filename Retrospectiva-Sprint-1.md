@@ -1,4 +1,4 @@
-# 🌀 Retrospectiva Sprint 1 – Proyecto Final | Equipo 21  
+# Retrospectiva Sprint 1 – Proyecto Final | Equipo 21  
 **Fecha:** 6 de Abril 2025  
 **Sprint:** 1  
 **Duración:** 2 semanas  
@@ -7,13 +7,13 @@
 
 ---
 
-## 🎯 Propósito de la Retrospectiva
+## Propósito de la Retrospectiva
 
 Como equipo, llevamos a cabo esta retrospectiva con el objetivo de **inspeccionar nuestro trabajo durante el Sprint 1** y **adaptar nuestras prácticas** para mejorar el rendimiento, la colaboración y la entrega de valor en los próximos sprints. Esta dinámica promueve un ambiente de mejora continua basado en la confianza, la transparencia y la acción.
 
 ---
 
-## 🧭 Análisis de la Retrospectiva (Formato Estrella de Mar)
+## Análisis de la Retrospectiva (Formato Estrella de Mar)
 
 * ![image](https://github.com/user-attachments/assets/62bb4709-9c4a-4927-87d4-ea5732f63dff)
 * [**Enlace a MIRO**](https://miro.com/app/board/uXjVLo4gaZw=/?share_link_id=844503485130)
