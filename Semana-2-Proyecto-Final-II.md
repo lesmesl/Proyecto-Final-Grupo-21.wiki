@@ -121,6 +121,6 @@ El tablero se mantuvo actualizado durante el Sprint 1 y fue reprocesado para el 
 
 Se realizó un showcase técnico que evidencia el desarrollo funcional del Sprint 1, incluyendo flujos de usuario, arquitectura, automatización, pruebas y despliegue.  
 * 📂 **Evidencia:** [**Video en VoiceThread Entrega 2 Semana 2 Proyecto Final 2**]()
-* 📂 **Evidencia:** [**Video Demostración Funcionalidades Implementadas del Sprint 1**]()
+* 📂 **Evidencia:** [**Video Demostración Funcionalidades Implementadas del Sprint 1**](https://uniandes-my.sharepoint.com/:v:/g/personal/i_sinning_uniandes_edu_co/EVnWVvlWqHBIpO3eAu6pzTcBJ_ARsgBpzSosGh7CWfigqA?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=0VBRIe)
 
 ---
