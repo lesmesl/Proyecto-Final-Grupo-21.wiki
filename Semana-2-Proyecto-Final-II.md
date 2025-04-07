@@ -33,16 +33,19 @@ Durante la segunda semana del proyecto se finalizó con éxito el Sprint 1 y se 
 
 #### 🧬 Flujo de trabajo y estrategia de versionamiento  
 Se siguió la estrategia [**Git Flow**](https://github.com/lesmesl/Proyecto-Final-Grupo-21/wiki/Flujos-de-trabajo) simplificada, y se aplicó versionamiento semántico para los artefactos entregables.  
-* 📂 **Evidencia:** [**Release Backend**]()
+* 📂 **Evidencia:** [**Release Backend**](https://github.com/lesmesl/Proyecto-Final-FE-backend/releases)
+* 📂 **Evidencia:** [**Release Backend Sprint 1**](https://github.com/lesmesl/Proyecto-Final-FE-backend/releases/tag/release%2Fv1.1.0-beta)
 * 📂 **Evidencia:** [**Release Frontend Web**]()
+* 📂 **Evidencia:** [**Release Frontend Web Sprint 1**]()
 * 📂 **Evidencia:** [**Release Frontend Mobile**]()
+* 📂 **Evidencia:** [**Release Frontend Mobile Sprint 1**]()
 
 #### 🧪 Ejecución de pruebas 
 Se realizaron y ejecutaron pruebas unitarias y de integración en los repositorios. Estas pruebas se ejecutan automáticamente mediante GitHub Actions.
 * **Backend**
 * 📂 **Evidencia:** [**Actions Backend**](https://github.com/lesmesl/Proyecto-Final-FE-backend/actions)
 * 📂 **Evidencia:** [**Tests Backend**](https://github.com/lesmesl/Proyecto-Final-FE-backend/tree/main/tests)  
-* 📂 **Evidencia:** [**Coverage Backend**]()  
+* 📂 **Evidencia:** [**Coverage Backend**](https://github.com/user-attachments/assets/676b2f55-23bb-411f-be14-5376e70659e2)
 * **Frontend Web**
 * 📂 **Evidencia:** [**Actions Frontend Web**](https://github.com/Mayistikar/Proyecto-Final-FE-Web/actions/workflows/merge-to-develop.yml)
 * 📂 **Evidencia:** [**Tests Frontend Web**](https://github.com/Mayistikar/Proyecto-Final-FE-Web/blob/main/src/app/app.component.spec.ts)  
@@ -85,7 +88,7 @@ Monitoreo continuo del avance hacia el entregable final (MVP).
 #### 🧪 Code Coverage  
 Se alcanzó una cobertura promedio superior al 70% en los módulos críticos.  
 * 📂 **Evidencia:** [**Code Coverage Chart Backup**](https://uniandes-my.sharepoint.com/:x:/g/personal/i_sinning_uniandes_edu_co/EYME6sDeXRRCinrbaX6pxsIBs2BPaFqcVAtX5RqRCxYadg?e=yVEqIW&nav=MTVfezAwMDAwMDAwLTAwMDEtMDAwMC0wNDAwLTAwMDAwMDAwMDAwMH0) 
-* 📂 **Evidencia:** [**Coverage Report Backend**]()  
+* 📂 **Evidencia:** [**Coverage Report Backend**](https://github.com/user-attachments/assets/676b2f55-23bb-411f-be14-5376e70659e2)  
 * 📂 **Evidencia:** [**Coverage Report Frontend Web**](https://github.com/user-attachments/assets/0eb1b51b-6ce1-4526-ac0f-d8ab26c0017f)
 * 📂 **Evidencia:** [**Coverage Report Frontend Mobile**](https://github.com/user-attachments/assets/58449799-525d-4dad-8c46-a25242bdbd90)
 
