@@ -35,10 +35,10 @@ Durante la segunda semana del proyecto se finalizó con éxito el Sprint 1 y se 
 Se siguió la estrategia [**Git Flow**](https://github.com/lesmesl/Proyecto-Final-Grupo-21/wiki/Flujos-de-trabajo) simplificada, y se aplicó versionamiento semántico para los artefactos entregables.  
 * 📂 **Evidencia:** [**Release Backend**](https://github.com/lesmesl/Proyecto-Final-FE-backend/releases)
 * 📂 **Evidencia:** [**Release Backend Sprint 1**](https://github.com/lesmesl/Proyecto-Final-FE-backend/releases/tag/release%2Fv1.1.0-beta)
-* 📂 **Evidencia:** [**Release Frontend Web**]()
-* 📂 **Evidencia:** [**Release Frontend Web Sprint 1**]()
-* 📂 **Evidencia:** [**Release Frontend Mobile**]()
-* 📂 **Evidencia:** [**Release Frontend Mobile Sprint 1**]()
+* 📂 **Evidencia:** [**Release Frontend Web**](https://github.com/Mayistikar/Proyecto-Final-FE-Web/releases/tag/v1.2.0-alpha)
+* 📂 **Evidencia:** [**Release Frontend Web Sprint 1**](https://github.com/Mayistikar/Proyecto-Final-FE-Web/releases/tag/v1.2.0-alpha)
+* 📂 **Evidencia:** [**Release Frontend Mobile**](https://github.com/Mayistikar/proyecto-final-fe-app/releases/tag/v1.1.0-alpha)
+* 📂 **Evidencia:** [**Release Frontend Mobile Sprint 1**](https://github.com/Mayistikar/proyecto-final-fe-app/releases/tag/v1.1.0-alpha)
 
 #### 🧪 Ejecución de pruebas 
 Se realizaron y ejecutaron pruebas unitarias y de integración en los repositorios. Estas pruebas se ejecutan automáticamente mediante GitHub Actions.
