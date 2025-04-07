@@ -104,7 +104,7 @@ Se documentaron hallazgos clave, lecciones aprendidas y acuerdos de mejora conti
 
 Se definieron, estimaron y priorizaron las historias de usuario del Sprint 2. Cada historia cuenta con criterios de aceptación, tareas técnicas, y valor de negocio asignado.  
 * 📂 **Evidencia:** [**Backlog en JIRA Historias de Usuario Sprint 2 Actual- Proyecto Final 2**](https://uniandes-proyecto-final-1-grupo-21.atlassian.net/jira/software/c/projects/RPFG2/boards/68/backlog)
-* 📂 **Evidencia:** [**Hoja de Trabajo Historias de Usuario Sprint 2 Actual- Proyecto Final 2**]**](https://uniandes-my.sharepoint.com/:w:/g/personal/i_sinning_uniandes_edu_co/EZX0vT6kp7dEiIZ77W3g02IBk54VNoMAPNQo-ofKFri_vA?e=CHZzoy)
+* 📂 **Evidencia:** [**Hoja de Trabajo Historias de Usuario Sprint 2 Actual- Proyecto Final 2**](https://uniandes-my.sharepoint.com/:w:/g/personal/i_sinning_uniandes_edu_co/EZX0vT6kp7dEiIZ77W3g02IBk54VNoMAPNQo-ofKFri_vA?e=CHZzoy)
 * 📂 **Evidencia:** [**Historias de Usuario Sprint 2 con HU Arquitectura - Proyecto Final 1**](https://proyecto-final-grupo-21-andes.atlassian.net/jira/software/projects/PFG2/boards/1/backlog)
 
 ---
