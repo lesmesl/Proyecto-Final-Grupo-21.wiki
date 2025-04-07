@@ -96,7 +96,7 @@ Se alcanzó una cobertura promedio superior al 70% en los módulos críticos.
 Se documentaron hallazgos clave, lecciones aprendidas y acuerdos de mejora continua para el Sprint 2.  
 * 📂 **Evidencia:** [**Video Retrospectiva Sprint 1**](https://uniandes-my.sharepoint.com/:v:/g/personal/i_sinning_uniandes_edu_co/Ec_HK2fDcMZLqYIetvdK58kBUIRqfohFonWLNuetGXAnlA?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=Ih9AJL)
 * 📂 **Evidencia:** [**Retrospectiva Sprint 1 - Wiki**](https://github.com/lesmesl/Proyecto-Final-Grupo-21/wiki/Retrospectiva-Sprint-1)
-* [**Enlace a MIRO**](https://miro.com/app/board/uXjVLo4gaZw=/?share_link_id=844503485130)
+* 📂 **Evidencia:** [**Enlace a MIRO**](https://miro.com/app/board/uXjVLo4gaZw=/?share_link_id=844503485130)
 
 ---
 
