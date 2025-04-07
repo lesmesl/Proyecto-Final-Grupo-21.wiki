@@ -17,6 +17,7 @@ Como equipo, llevamos a cabo esta retrospectiva con el objetivo de **inspecciona
 
 * ![image](https://github.com/user-attachments/assets/62bb4709-9c4a-4927-87d4-ea5732f63dff)
 * [**Enlace a MIRO**](https://miro.com/app/board/uXjVLo4gaZw=/?share_link_id=844503485130)
+* [**Enlace a Video Retrospectiva**](https://uniandes-my.sharepoint.com/:v:/g/personal/i_sinning_uniandes_edu_co/Ec_HK2fDcMZLqYIetvdK58kBUIRqfohFonWLNuetGXAnlA?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=Ih9AJL)
 
 
 ### ✅ Keep Doing – Continuar haciendo
