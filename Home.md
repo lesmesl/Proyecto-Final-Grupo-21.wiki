@@ -44,7 +44,7 @@ El flujo de trabajo para el desarrollo se encuentra en [**Flujos de Trabajo**](h
 # Entregables Proyecto Final II
 * 📅 [**Semana 1**](https://github.com/lesmesl/Proyecto-Final-Grupo-21/wiki/Semana-1-Proyecto-Final-II)
 * 📅 [**Semana 2**](https://github.com/lesmesl/Proyecto-Final-Grupo-21/wiki/Semana-2-Proyecto-Final-II)
-* 📅 **Semana 3**
+* 📅 [**Semana 3**](https://github.com/lesmesl/Proyecto-Final-Grupo-21/wiki/Semana-3-Proyecto-Final-II)
 * 📅 **Semana 4**
 * 📅 **Semana 5**
 * 📅 **Semana 6**
