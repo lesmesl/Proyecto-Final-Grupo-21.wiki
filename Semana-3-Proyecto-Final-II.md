@@ -6,11 +6,11 @@
 
 * 📂 **Evidencia:** [**Enlace Repositorio Backend**](https://github.com/lesmesl/Proyecto-Final-FE-backend)
 * 📂 **Evidencia:** [**Enlace Repositorio Frontend Web**](https://github.com/Mayistikar/Proyecto-Final-FE-Web)
-* 📂 **Evidencia:** [**Enlace Repositorio Frontend Mobile**]()
+* 📂 **Evidencia:** [**Enlace Repositorio Frontend Mobile**](https://github.com/Mayistikar/proyecto-final-fe-app)
 * 📂 **Evidencia:** **Ambientes de despliegue actualizados**
    * [**Swagger Backend**](https://kxa0nfrh14.execute-api.us-east-1.amazonaws.com/prod/api/swagger#/) 
    * [**Frontend Web en Amplify**](https://main.d2sk28qnzn31cz.amplifyapp.com/)
-   * [**APK de Frontend mobile**](https://main.d2sk28qnzn31cz.amplifyapp.com/)
+   * [**APK de Frontend mobile**]()
 
 #### 🔄 **Parametrización Integración y Despliegue Continuo- CI/CD** 
 ✔️ Se actualizaron pipelines de CI/CD para nuevas ramas de funcionalidades.  
