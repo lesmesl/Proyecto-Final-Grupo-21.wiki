@@ -10,6 +10,7 @@
 * 📂 **Evidencia:** **Ambientes de despliegue actualizados**
    * [**Swagger Backend**](https://kxa0nfrh14.execute-api.us-east-1.amazonaws.com/prod/api/swagger#/) 
    * [**Frontend Web en Amplify**](https://main.d2sk28qnzn31cz.amplifyapp.com/)
+   * [**APK de Frontend mobile**](https://main.d2sk28qnzn31cz.amplifyapp.com/)
 
 #### 🔄 **Parametrización Integración y Despliegue Continuo- CI/CD** 
 ✔️ Se actualizaron pipelines de CI/CD para nuevas ramas de funcionalidades.  
@@ -57,10 +58,14 @@
 
 * 📂 **Evidencia:** **Repositorio Backend Pruebas Sprint 2**
     * [**Código Tests Backend Sprint 2**](https://github.com/lesmesl/Proyecto-Final-FE-backend/tree/main/tests)
-    * [**Code Coverage Tests Backend Sprint 2**](https://github.com/user-attachments/assets/code-coverage-sprint2-backend)
+    * [**Code Coverage Tests Backend Sprint 2**]()
 * 📂 **Evidencia:** **Repositorio Frontend Web Pruebas Sprint 2**
     * [**Código Tests Frontend Web Sprint 2**](https://github.com/Mayistikar/Proyecto-Final-FE-Web/blob/main/src/app/app.component.spec.ts)
-    * [**Code Coverage Tests Frontend Web Sprint 2**](https://github.com/user-attachments/assets/code-coverage-sprint2-frontend)
+    * [**Code Coverage Tests Frontend Web Sprint 2**]()
+* 📂 **Evidencia:** **Repositorio Frontend Mobile Pruebas Sprint 2**
+    * [**Código Tests Frontend Mobile Sprint 2**](https://github.com/Mayistikar/proyecto-final-fe-app/blob/main/src/app/app.component.spec.ts)
+    * [**Code Coverage Tests Frontend Mobile Sprint 2**]()
+
 
 ### 📆 **Evidencias de Avance Semanal**   
 ✔️ Se consolidaron enlaces a informes, tableros, y entregables.
@@ -70,16 +75,16 @@
 ####  📉 **Burndown Chart**  
 ✔️ Se actualizó el gráfico de seguimiento de Sprint 2.  
 * 📂 **Evidencia:** [**Burndown Chart JIRA en Tablero de Reportes**](https://uniandes-proyecto-final-1-grupo-21.atlassian.net/jira/software/c/projects/RPFG2/boards/68/reports/burndown-chart?sprint=36)
-* 📂 **Evidencia:** [**Burndown Chart Backup Manual en Excel**](https://github.com/user-attachments/assets/burndown-sprint2.xlsx)
+* 📂 **Evidencia:** [**Burndown Chart Backup Manual en Excel**]()
 
 ####  📈 **Velocity Chart** 
 ✔️ Se estimó y graficó la velocidad para el Sprint 2.  
 * 📂 **Evidencia:** [**Velocity Chart JIRA en Tablero de Reportes**](https://uniandes-proyecto-final-1-grupo-21.atlassian.net/jira/software/c/projects/RPFG2/boards/68/reports/velocity-chart)
-* 📂 **Evidencia:** [**Velocity Chart Backup Manual en Excel**](https://github.com/user-attachments/assets/velocity-sprint2.xlsx)
+* 📂 **Evidencia:** [**Velocity Chart Backup Manual en Excel**]()
 
 ####  💰 **Value Chart** 
 ✔️ Se asignaron valores de negocio a las nuevas historias de Sprint 2.  
-* 📂 **Evidencia:** [**Value Chart Semana 3 Backup Manual en Excel**](https://github.com/user-attachments/assets/valuechart-sprint2.xlsx)
+* 📂 **Evidencia:** [**Value Chart Semana 3 Backup Manual**]()
 
 ### 🧩 **Tablero del Proyecto**
 ✔️ Se mantuvo sincronización de tareas en GitHub Projects y JIRA.  
@@ -92,4 +97,4 @@
 ### 🎥 **Showcase - Video con Evidencias**
 ✔️ Se grabó video mostrando avances técnicos, funcionalidades implementadas y próximos pasos.  
 
-* 📂 **Evidencia:** [**Video en VoiceThread Entrega 3 Semana 3 Proyecto Final 2**](https://uniandes.voicethread.com)
+* 📂 **Evidencia:** [**Video en VoiceThread Entrega 3 Semana 3 Proyecto Final 2**]()
