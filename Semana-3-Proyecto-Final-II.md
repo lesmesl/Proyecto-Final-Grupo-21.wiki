@@ -42,8 +42,8 @@
     * [**Frontend Web Commits**](https://github.com/Mayistikar/Proyecto-Final-FE-Web/graphs/contributors)
     * [**Frontend Web PRs**](https://github.com/Mayistikar/Proyecto-Final-FE-Web/pulse)
 * 📂 **Evidencia:** **Repositorio Frontend Mobile Commits y PRs en GitHub**
-    * [**Frontend Mobile Commits**](https://github.com/Apelaez3/Proyecto-final-2-app-movil-CCP/graphs/contributors)
-    * [**Frontend Mobile PRs**](https://github.com/Apelaez3/Proyecto-final-2-app-movil-CCP/pulse)
+    * [**Frontend Mobile Commits**](https://github.com/Mayistikar/proyecto-final-fe-app/graphs/contributors)
+    * [**Frontend Mobile PRs**](https://github.com/Mayistikar/proyecto-final-fe-app/pulse)
 
 #### 🧬 **Flujo de Trabajo y Estrategia de Versionamiento** 
 ✔️ Se mantuvo la estrategia Git Flow simplificada con nuevas ramas `feature`.  
