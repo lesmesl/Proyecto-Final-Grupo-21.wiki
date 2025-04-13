@@ -20,8 +20,8 @@
 * 📂 **Evidencia:** [**Repositorio Backend con Workflows CI/CD**](https://github.com/lesmesl/Proyecto-Final-FE-backend/tree/main/.github/workflows)
 * 📂 **Evidencia:** [**Repositorio Frontend Web Actions CI/CD**](https://github.com/Mayistikar/Proyecto-Final-FE-Web/actions)
 * 📂 **Evidencia:** [**Repositorio Frontend Web con Workflows CI/CD**](https://github.com/Mayistikar/Proyecto-Final-FE-Web/tree/main/.github/workflows)
-* 📂 **Evidencia:** [**Repositorio Frontend Mobile Actions CI/CD**]()
-* 📂 **Evidencia:** [**Repositorio Frontend Mobile con Workflows CI/CD**]()
+* 📂 **Evidencia:** [**Repositorio Frontend Mobile Actions CI/CD**](https://github.com/Mayistikar/proyecto-final-fe-app/actions)
+* 📂 **Evidencia:** [**Repositorio Frontend Mobile con Workflows CI/CD**](https://github.com/Mayistikar/proyecto-final-fe-app/tree/main/.github/workflows)
 
 #### 🗂️ **Sprint Backlog y Asignación por Integrante**  
 ✔️ Se definió el backlog del Sprint 2 en JIRA, asignando tareas a cada integrante.  
@@ -50,7 +50,9 @@
 ✔️ Se creó versión `v1.2.0-alpha` para los nuevos módulos de frontend.
 
 * 📂 **Evidencia:** [**Flujos de Trabajo**](https://github.com/lesmesl/Proyecto-Final-Grupo-21/wiki/Flujos-de-trabajo)
-* 📂 **Evidencia:** [**Repositorio Frontend Web v1.2.0-alpha**](https://github.com/Mayistikar/Proyecto-Final-FE-Web/releases/tag/v1.2.0-alpha)
+* 📂 **Evidencia:** [**Release Backend Sprint 2 Inicio**]()
+* 📂 **Evidencia:** [**Release Frontend Web Sprint 2 Inicio**]()
+* 📂 **Evidencia:** [**Release Frontend Mobile Sprint 2 Inicio**]()
 
 ### 🧪 **Ejecución de Pruebas Sprint 2** 
 ✔️ Se implementaron pruebas para nuevos formularios y vistas.  
