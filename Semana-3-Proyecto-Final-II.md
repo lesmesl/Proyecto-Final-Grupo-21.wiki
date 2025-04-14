@@ -47,7 +47,7 @@
 
 #### 🧬 **Flujo de Trabajo y Estrategia de Versionamiento** 
 ✔️ Se mantuvo la estrategia Git Flow simplificada con nuevas ramas `feature`.  
-✔️ Se creó versión `v1.2.0-alpha` para los nuevos módulos de frontend.
+✔️ Se creó versión `v1.2.0-beta` para los nuevos módulos de backend.
 
 * 📂 **Evidencia:** [**Flujos de Trabajo**](https://github.com/lesmesl/Proyecto-Final-Grupo-21/wiki/Flujos-de-trabajo)
 * 📂 **Evidencia:** [**Release Backend Sprint 2 Inicio**](https://github.com/lesmesl/Proyecto-Final-FE-backend/releases/tag/release%2Fv1.2.0-beta)
