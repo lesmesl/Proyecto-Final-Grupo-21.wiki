@@ -36,17 +36,13 @@ Nuestro equipo inicia el desarrollo del sprint 2, durante el seguimiento del spr
 
 **Análisis del avance:**
 
-- En las tres primeras semanas, el equipo logró **superar consistentemente la expectativa de valor entregado**, acumulando un 5% adicional, sumando al 36% desarrollado en el sprint 1 del **41%** 
-- Este resultado evidencia una entrega inicial muy efectiva, con impactos tangibles desde el inicio del sprint.
+- En las tres primeras semanas, el equipo logró **superar consistentemente la expectativa de valor entregado**, acumulando un 5% adicional, sumando al 36% desarrollado en el sprint 1, para un total de avance del **41%** 
+- Este resultado evidencia una entrega inicial adecuada, con impactos tangibles desde el inicio del sprint.
 
-
-**Aspectos destacados:**
-- El arranque fuerte demuestra un enfoque orientado a la generación temprana de valor.
-- La curva real acumulada se posiciona por encima de la proyección durante el primer tramo del sprint.
 
 **Próximos pasos:**
 - Revisar prioridades y dependencias para reactivar la entrega incremental de valor.
-- Aprovechar el impulso inicial como punto de partida para retomar el crecimiento sostenido.
+- Aprovechar el impulso inicial del sprint 1 como punto de partida para retomar el crecimiento sostenido.
 
 ---
 
@@ -64,7 +60,7 @@ Nuestro equipo inicia el desarrollo del sprint 2, durante el seguimiento del spr
 
 - El equipo mantuvo un objetivo de velocidad constante (14-15 puntos por semana).
 - Durante las semanas 1 a 3, se observó un comportamiento positivo, con un pico notable de **19 puntos entregados en la semana 2**.
-- Las semanas siguientes muestran una pausa en la entrega, lo cual abre la oportunidad para revisar capacidad y ajustes en la planificación.
+- Las semanas siguientes muestran un avance progresivo en la entrega, lo cual abre la oportunidad para revisar ajustes en algunas tareas técnicas que pueden limitar el adecuado avance del sprint.
 
 **Aspectos destacados:**
 - Se logró una velocidad efectiva por encima del promedio en las primeras semanas.
@@ -76,19 +72,19 @@ Nuestro equipo inicia el desarrollo del sprint 2, durante el seguimiento del spr
 
 ---
 
-## Conclusiones Generales
+## Conclusiones Generales del Inicio del Sprint 2
 
-- El equipo ha mostrado un **compromiso sólido con los objetivos del sprint**, logrando alcanzar el total de puntos comprometidos.
-- Se destacan entregas de alto valor en las primeras semanas, lo cual refleja un enfoque alineado con los principios de Scrum.
+- El equipo ha mostrado un **compromiso sólido con los objetivos del sprint**, logrando avanzar con los puntos comprometidos.
+- Se destacan entregas de alto valor en las primeros días relacionados a estabilidad de la aplicación, lo cual refleja un enfoque alineado con los principios de Scrum y de calidad.
 - Existen oportunidades para optimizar la consistencia del flujo de trabajo y balancear mejor la carga semanal.
 
 ## Acciones Propuestas para la Siguiente Iteración
 
 - **Anticipar bloqueos:** Reforzar los mecanismos de identificación temprana de impedimentos.
-- **Equilibrar la carga:** Ajustar la distribución del esfuerzo a lo largo del sprint.
+- **Equilibrar la carga:** Ajustar la distribución del esfuerzo a lo largo del sprint de acuerdo a habilidades.
 - **Revisar prioridades:** Garantizar la entrega continua de valor con foco en historias prioritarias.
 - **Celebrar avances:** Reconocer el cumplimiento de objetivos como base de motivación y mejora continua.
 
 ---
 
-Continuamos avanzando con foco en la entrega de valor, inspección constante y mejora continua. Gracias al compromiso del equipo, seguimos construyendo una solución sólida, sostenible y alineada con los objetivos del producto._
+Continuamos avanzando con foco en la entrega de valor, inspección constante y mejora continua. Gracias al compromiso del equipo, seguimos construyendo una solución sólida, sostenible y alineada con los objetivos del producto. 
