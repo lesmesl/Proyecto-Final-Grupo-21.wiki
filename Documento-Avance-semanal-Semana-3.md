@@ -58,7 +58,7 @@ Nuestro equipo inicia el desarrollo del sprint 2, durante el seguimiento del spr
 
 **Análisis del avance:**
 
-- El equipo mantuvo un objetivo de velocidad constante (14-15 puntos por semana).
+- El equipo mantuvo un objetivo de velocidad constante cercana a los objetivos propuestos.
 - Durante las semanas 1 a 3, se observó un comportamiento positivo, con un pico notable de **19 puntos entregados en la semana 2**.
 - Las semanas siguientes muestran un avance progresivo en la entrega, lo cual abre la oportunidad para revisar ajustes en algunas tareas técnicas que pueden limitar el adecuado avance del sprint.
 
