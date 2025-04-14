@@ -10,7 +10,7 @@
 * 📂 **Evidencia:** **Ambientes de despliegue actualizados**
    * [**Swagger Backend**](https://kxa0nfrh14.execute-api.us-east-1.amazonaws.com/prod/api/swagger#/) 
    * [**Frontend Web en Amplify**](https://main.d2sk28qnzn31cz.amplifyapp.com/)
-   * [**APK de Frontend mobile**]()
+
 
 #### 🔄 **Parametrización Integración y Despliegue Continuo- CI/CD** 
 ✔️ Se actualizaron pipelines de CI/CD para nuevas ramas de funcionalidades.  
@@ -51,8 +51,7 @@
 
 * 📂 **Evidencia:** [**Flujos de Trabajo**](https://github.com/lesmesl/Proyecto-Final-Grupo-21/wiki/Flujos-de-trabajo)
 * 📂 **Evidencia:** [**Release Backend Sprint 2 Inicio**]()
-* 📂 **Evidencia:** [**Release Frontend Web Sprint 2 Inicio**]()
-* 📂 **Evidencia:** [**Release Frontend Mobile Sprint 2 Inicio**]()
+
 
 ### 🧪 **Ejecución de Pruebas Sprint 2** 
 ✔️ Se implementaron pruebas para nuevos formularios y vistas.  
@@ -77,16 +76,16 @@
 ####  📉 **Burndown Chart**  
 ✔️ Se actualizó el gráfico de seguimiento de Sprint 2.  
 * 📂 **Evidencia:** [**Burndown Chart JIRA en Tablero de Reportes**](https://uniandes-proyecto-final-1-grupo-21.atlassian.net/jira/software/c/projects/RPFG2/boards/68/reports/burndown-chart?sprint=36)
-* 📂 **Evidencia:** [**Burndown Chart Backup Manual en Excel**]()
+* 📂 **Evidencia:** [**Burndown Chart Backup Manual en Excel**](https://uniandes-my.sharepoint.com/:x:/g/personal/i_sinning_uniandes_edu_co/EYZuhXTLcppFuc3Et_jYN0sBE1zGacMxl2OzOAcNoRVFNg?e=p0Idpo&nav=MTVfezAwMDAwMDAwLTAwMDEtMDAwMC0wMDAwLTAwMDAwMDAwMDAwMH0)
 
 ####  📈 **Velocity Chart** 
 ✔️ Se estimó y graficó la velocidad para el Sprint 2.  
 * 📂 **Evidencia:** [**Velocity Chart JIRA en Tablero de Reportes**](https://uniandes-proyecto-final-1-grupo-21.atlassian.net/jira/software/c/projects/RPFG2/boards/68/reports/velocity-chart)
-* 📂 **Evidencia:** [**Velocity Chart Backup Manual en Excel**]()
+* 📂 **Evidencia:** [**Velocity Chart Backup Manual en Excel**](https://uniandes-my.sharepoint.com/:x:/g/personal/i_sinning_uniandes_edu_co/EYZuhXTLcppFuc3Et_jYN0sBE1zGacMxl2OzOAcNoRVFNg?e=LZKrX1&nav=MTVfezAwMDAwMDAwLTAwMDEtMDAwMC0wMjAwLTAwMDAwMDAwMDAwMH0)
 
 ####  💰 **Value Chart** 
 ✔️ Se asignaron valores de negocio a las nuevas historias de Sprint 2.  
-* 📂 **Evidencia:** [**Value Chart Semana 3 Backup Manual**]()
+* 📂 **Evidencia:** [**Value Chart Semana 3 Backup Manual**](https://uniandes-my.sharepoint.com/:x:/g/personal/i_sinning_uniandes_edu_co/EYZuhXTLcppFuc3Et_jYN0sBE1zGacMxl2OzOAcNoRVFNg?e=GGW4hJ&nav=MTVfezAwMDAwMDAwLTAwMDEtMDAwMC0wMTAwLTAwMDAwMDAwMDAwMH0)
 
 ### 🧩 **Tablero del Proyecto**
 ✔️ Se mantuvo sincronización de tareas en GitHub Projects y JIRA.  
