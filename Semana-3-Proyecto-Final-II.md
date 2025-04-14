@@ -50,7 +50,7 @@
 ✔️ Se creó versión `v1.2.0-alpha` para los nuevos módulos de frontend.
 
 * 📂 **Evidencia:** [**Flujos de Trabajo**](https://github.com/lesmesl/Proyecto-Final-Grupo-21/wiki/Flujos-de-trabajo)
-* 📂 **Evidencia:** [**Release Backend Sprint 2 Inicio**]()
+* 📂 **Evidencia:** [**Release Backend Sprint 2 Inicio**](https://github.com/lesmesl/Proyecto-Final-FE-backend/releases/tag/release%2Fv1.2.0-beta)
 
 
 ### 🧪 **Ejecución de Pruebas Sprint 2** 
@@ -65,7 +65,7 @@
     * [**Code Coverage Tests Frontend Web Sprint 2**]()
 * 📂 **Evidencia:** **Repositorio Frontend Mobile Pruebas Sprint 2**
     * [**Código Tests Frontend Mobile Sprint 2**](https://github.com/Mayistikar/proyecto-final-fe-app/blob/main/src/app/app.component.spec.ts)
-    * [**Code Coverage Tests Frontend Mobile Sprint 2**]()
+
 
 
 ### 📆 **Evidencias de Avance Semanal**   
