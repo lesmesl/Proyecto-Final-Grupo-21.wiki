@@ -6,6 +6,8 @@ Nuestro equipo inicia el desarrollo del sprint 2, durante el seguimiento del spr
 
 ## 1. Sprint Burndown Chart
 * 📂 **Evidencia:** [**Burndown Chart JIRA en Tablero de Reportes**](https://uniandes-proyecto-final-1-grupo-21.atlassian.net/jira/software/c/projects/RPFG2/boards/68/reports/burndown-chart?sprint=36)
+* ![image](https://github.com/user-attachments/assets/4d69363e-7e7a-4a75-9121-31ab74e02ab5)
+
 * 📂 **Evidencia:** [**Burndown Chart Backup Manual en Excel**](https://uniandes-my.sharepoint.com/:x:/g/personal/i_sinning_uniandes_edu_co/EYZuhXTLcppFuc3Et_jYN0sBE1zGacMxl2OzOAcNoRVFNg?e=p0Idpo&nav=MTVfezAwMDAwMDAwLTAwMDEtMDAwMC0wMDAwLTAwMDAwMDAwMDAwMH0)
 * ![image](https://github.com/user-attachments/assets/8eba1552-a58a-4c9e-aac5-91d827b4f52a)
 
@@ -49,6 +51,12 @@ Nuestro equipo inicia el desarrollo del sprint 2, durante el seguimiento del spr
 ---
 
 ## 3. Velocity Time Chart
+* 📂 **Evidencia:** [**Velocity Chart JIRA en Tablero de Reportes**](https://uniandes-proyecto-final-1-grupo-21.atlassian.net/jira/software/c/projects/RPFG2/boards/68/reports/velocity-chart)
+* ![image](https://github.com/user-attachments/assets/72214b8c-92c1-4276-9fc4-0c4f8a4847c9)
+
+* 📂 **Evidencia:** [**Velocity Chart Backup Manual en Excel**](https://uniandes-my.sharepoint.com/:x:/g/personal/i_sinning_uniandes_edu_co/EYZuhXTLcppFuc3Et_jYN0sBE1zGacMxl2OzOAcNoRVFNg?e=LZKrX1&nav=MTVfezAwMDAwMDAwLTAwMDEtMDAwMC0wMjAwLTAwMDAwMDAwMDAwMH0)
+* ![image](https://github.com/user-attachments/assets/17e500df-9ee6-4f3a-ac0a-23fd75440e53)
+
 
 **Descripción:** Compara la velocidad semanal planificada con la efectivamente alcanzada, en términos de puntos de historia completados.
 
