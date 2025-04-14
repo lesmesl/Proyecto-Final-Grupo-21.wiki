@@ -11,9 +11,9 @@ Nuestro equipo inicia el desarrollo del sprint 2, durante el seguimiento del spr
 - **Story Points Totales Iniciales:** 31  
 - **Story Points En desarrollo (al 13 de abril):** 13 
 
-Hasta el cierre de esta semana, se han avanzado en la ejecución y desarrollo de actividades de **4 historias de usuario**, con ** 5 y 3 Story Points**, manteniéndose el progreso alineado con la línea guía establecida.
+Hasta el cierre de esta semana, se han avanzado en la ejecución y desarrollo de actividades de **4 historias de usuario**, con **5 y 3 Story Points**, manteniéndose el progreso alineado con la línea guía establecida.
 
-### Historias: 
+### Historias en desarrollo: 
 
 | Fecha        | Historia   | Descripción                  | Story Points |
 |--------------|------------|-------------------------------|--------------|
