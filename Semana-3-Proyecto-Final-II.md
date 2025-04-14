@@ -98,4 +98,4 @@
 ### 🎥 **Showcase - Video con Evidencias**
 ✔️ Se grabó video mostrando avances técnicos, funcionalidades implementadas y próximos pasos.  
 
-* 📂 **Evidencia:** [**Video en VoiceThread Entrega 3 Semana 3 Proyecto Final 2**]()
+* 📂 **Evidencia:** [**Video en VoiceThread Entrega 3 Semana 3 Proyecto Final 2**](https://uniandes.voicethread.com/myvoice/thread/30622520/172633608)
