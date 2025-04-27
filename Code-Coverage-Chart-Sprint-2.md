@@ -55,7 +55,8 @@ A la fecha de cierre del Sprint 2, entregamos los siguientes avances:
 
 ## Evidencia
 
-![Code Coverage Chart](https://github.com/user-attachments/assets/c2c7cded-d2b5-41ee-a7a0-0e85adbe1aed)
+* ![Code Coverage Chart](https://github.com/user-attachments/assets/c2c7cded-d2b5-41ee-a7a0-0e85adbe1aed)
+* 📂 **Evidencia:** [**Code Coverage Chart Backup**](https://uniandes-my.sharepoint.com/:x:/g/personal/i_sinning_uniandes_edu_co/EXw0xcwQaPpGnEG3Ji0v7j0BQSk0f2lQoyd7kJPY5rj9XA?e=5EXwTj&nav=MTVfezAwMDAwMDAwLTAwMDEtMDAwMC0wNDAwLTAwMDAwMDAwMDAwMH0) 
 
 ---
 
