@@ -50,6 +50,4 @@ El gráfico muestra:
 
 ---
 
-El equipo cerró el Sprint 2 confirmando y completando **31 story points**, logrando consolidar un desempeño **sólido y predecible** que fortalece la ejecución continua del proyecto bajo metodologías ágiles.
-
 
