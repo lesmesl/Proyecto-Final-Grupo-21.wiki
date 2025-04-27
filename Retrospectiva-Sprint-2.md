@@ -24,6 +24,8 @@ La retrospectiva se organizó en varias fases, utilizando la plataforma **Miro**
 
 ## Aportes de los Integrantes
 
+* ![image](https://github.com/user-attachments/assets/e1aa1869-d11e-4469-a796-d31b4aeb33d6)
+
 ### Integrante 1: Anderson Rodríguez
 - Propuso realizar **comunicación diaria breve** para detectar bloqueos y alinear prioridades rápidamente.
 - Sugirió **documentar decisiones** como cambios de alcance y acuerdos importantes.
