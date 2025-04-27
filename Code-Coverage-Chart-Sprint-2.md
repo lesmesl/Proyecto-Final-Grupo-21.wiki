@@ -1,6 +1,6 @@
 # Code Coverage Chart Sprint 2 
 
-Durante el Sprint 2, el **Equipo 21** se enfocó en mejorar la calidad técnica del sistema mediante el incremento de la **cobertura de pruebas** en los módulos de **Backend**, **Frontend Web** y **Frontend Mobile**.  
+Durante el Sprint 2, nos enfocamos en mejorar la calidad técnica del sistema mediante el incremento de la **cobertura de pruebas** en los módulos de **Backend**, **Frontend Web** y **Frontend Mobile**.  
 Nuestro objetivo fue asegurar mayor **confiabilidad**, **mantenibilidad** y **estabilidad** de la solución, siguiendo los principios de calidad continua de la metodología ágil.
 
 ---
