@@ -65,29 +65,29 @@ Se realizaron pruebas unitarias y de integración en todos los módulos.
 #### 📉 Burndown Chart  
 Se realizó el seguimiento de avances de puntos de historias de usuario completados y monitoreo del trabajo del Sprint.  
 * 📂 **Evidencia:** [**Burndown Chart JIRA**](https://uniandes-proyecto-final-1-grupo-21.atlassian.net/jira/software/c/projects/RPFG2/boards/68/reports/burndown-chart?sprint=68)  
-* 📂 **Evidencia:** [**Burndown Chart Manual**]()
+* 📂 **Evidencia:** [**Burndown Chart Manual**](https://uniandes-my.sharepoint.com/:x:/g/personal/i_sinning_uniandes_edu_co/EXw0xcwQaPpGnEG3Ji0v7j0BQSk0f2lQoyd7kJPY5rj9XA?e=adf5yK&nav=MTVfezAwMDAwMDAwLTAwMDEtMDAwMC0wMDAwLTAwMDAwMDAwMDAwMH0)
 * 📂 **Evidencia:** [**Burndown Chart Wiki**](https://github.com/lesmesl/Proyecto-Final-Grupo-21/wiki/Burndown-Chart-Sprint-2)
 
 #### 📈 Velocity Chart  
 Se realizó el seguimiento de la velocidad del equipo por los puntos de historia de usuario completados, El equipo alcanzó la velocidad objetivo, validando la capacidad planeada vs. ejecutada.  
 * 📂 **Evidencia:** [**Velocity Chart JIRA**](https://uniandes-proyecto-final-1-grupo-21.atlassian.net/jira/software/c/projects/RPFG2/boards/68/reports/velocity)  
-* 📂 **Evidencia:** [**Velocity Chart Manual Excel**]()
+* 📂 **Evidencia:** [**Velocity Chart Manual Excel**](https://uniandes-my.sharepoint.com/:x:/g/personal/i_sinning_uniandes_edu_co/EXw0xcwQaPpGnEG3Ji0v7j0BQSk0f2lQoyd7kJPY5rj9XA?e=sNU2IH&nav=MTVfezAwMDAwMDAwLTAwMDEtMDAwMC0wMjAwLTAwMDAwMDAwMDAwMH0)
 * 📂 **Evidencia:** [**Velocity Chart Wiki**](https://github.com/lesmesl/Proyecto-Final-Grupo-21/wiki/Velocity-Chart-Sprint-2)
 
 #### 💰 Value Chart  
 Se representó gráficamente el valor de negocio entregado, alineado con los puntos de historia completados.  
-* 📂 **Evidencia:** [**Value Chart Manual Excel**]()
+* 📂 **Evidencia:** [**Value Chart Manual Excel**](https://uniandes-my.sharepoint.com/:x:/g/personal/i_sinning_uniandes_edu_co/EXw0xcwQaPpGnEG3Ji0v7j0BQSk0f2lQoyd7kJPY5rj9XA?e=Ti2Gam&nav=MTVfezAwMDAwMDAwLTAwMDEtMDAwMC0wMTAwLTAwMDAwMDAwMDAwMH0)
 * 📂 **Evidencia:** [**Value Chart Wiki**](https://github.com/lesmesl/Proyecto-Final-Grupo-21/wiki/Value-Chart-Sprint-2)
 
 #### 🚀 Release Burndown Chart  
 Monitoreo continuo del avance hacia el entregable final (MVP).  
-* 📂 **Evidencia:** [**Release Burndown Chart Backupl**]()
+* 📂 **Evidencia:** [**Release Burndown Chart Backupl**](https://uniandes-my.sharepoint.com/:x:/g/personal/i_sinning_uniandes_edu_co/EXw0xcwQaPpGnEG3Ji0v7j0BQSk0f2lQoyd7kJPY5rj9XA?e=1getAL&nav=MTVfezAwMDAwMDAwLTAwMDEtMDAwMC0wMzAwLTAwMDAwMDAwMDAwMH0)
 * 📂 **Evidencia:** [**Release Burndown Chart JIRA**](https://uniandes-proyecto-final-1-grupo-21.atlassian.net/jira/software/c/projects/RPFG2/boards/68/reports/version-report?version=10001) 
 * 📂 **Evidencia:** [**Release Burndown Chart Wiki**](https://github.com/lesmesl/Proyecto-Final-Grupo-21/wiki/Release-Burndown-Chart-Sprint-2)
 
 #### 🧪 Code Coverage  
 Se alcanzó una cobertura promedio superior al 70% en los módulos críticos.  
-* 📂 **Evidencia:** [**Code Coverage Chart Backup**]() 
+* 📂 **Evidencia:** [**Code Coverage Chart Backup**](https://uniandes-my.sharepoint.com/:x:/g/personal/i_sinning_uniandes_edu_co/EXw0xcwQaPpGnEG3Ji0v7j0BQSk0f2lQoyd7kJPY5rj9XA?e=5EXwTj&nav=MTVfezAwMDAwMDAwLTAwMDEtMDAwMC0wNDAwLTAwMDAwMDAwMDAwMH0) 
 * 📂 **Evidencia:** [**Code Coverage Chart Wiki**](https://github.com/lesmesl/Proyecto-Final-Grupo-21/wiki/Code-Coverage-Chart-Sprint-2) 
 * 📂 **Evidencia:** [**Coverage Report Backend**](https://github.com/user-attachments/assets/90fce8df-bc83-41b3-b07b-78e6acfe28ba)
 * 📂 **Evidencia:** [**Coverage Report Frontend Web**](https://github.com/user-attachments/assets/c969fb5b-665d-4fe1-a2fe-72058442d389)
@@ -104,7 +104,6 @@ Se documentaron hallazgos clave, lecciones aprendidas y acuerdos de mejora conti
 
 Se definieron, estimaron y priorizaron las historias de usuario del Sprint 3. Cada historia cuenta con criterios de aceptación, tareas técnicas, y valor de negocio asignado.  
 * 📂 **Evidencia:** [**Backlog en JIRA Historias de Usuario Sprint 3 Actual- Proyecto Final 2**](https://uniandes-proyecto-final-1-grupo-21.atlassian.net/jira/software/c/projects/RPFG2/boards/68/backlog)
-* 📂 **Evidencia:** [**Hoja de Trabajo Historias de Usuario Sprint 3 Actual- Proyecto Final 2**]()
 * 📂 **Evidencia:** [**Historias de Usuario Sprint 3 con HU Arquitectura - Proyecto Final 1**](https://proyecto-final-grupo-21-andes.atlassian.net/jira/software/projects/PFG2/boards/1/backlog)
 
 ### 🗂️ Tablero del Proyecto 
