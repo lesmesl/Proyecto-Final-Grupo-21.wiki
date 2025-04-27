@@ -50,6 +50,7 @@ Se realizaron pruebas unitarias y de integración en todos los módulos.
 * 📂 **Evidencia:** [**Actions Frontend Mobile**](https://github.com/Mayistikar/proyecto-final-fe-app/actions/workflows/develop.yml)
 * 📂 **Evidencia:** [**Tests Frontend Mobile**](https://github.com/Mayistikar/proyecto-final-fe-app/blob/main/src/app/app.component.spec.ts)  
 * 📂 **Evidencia:** [**Coverage Frontend MObile**](https://github.com/user-attachments/assets/90750cf7-61f1-41dd-b1bd-55729106fe40)
+* **Api Postman**
 * 📂 **Evidencia:** [**Colecciones en Postman**](https://www.postman.com/material-geoscientist-13340023/proyecto-final/collection/tg20pov/backend-proyecto-final-v2)
 * **Avances de Documento de Estrategia de Pruebas**
 * 📂 **Evidencia:** [**Resultados de Pruebas de Cargas - Estrategia de Pruebas**](https://github.com/user-attachments/files/19932035/resultados_carga.pdf)
