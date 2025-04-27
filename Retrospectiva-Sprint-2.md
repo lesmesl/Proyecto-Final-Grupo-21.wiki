@@ -26,6 +26,8 @@ La retrospectiva se organizó en varias fases, utilizando la plataforma **Miro**
 
 * ![image](https://github.com/user-attachments/assets/e1aa1869-d11e-4469-a796-d31b4aeb33d6)
 
+* 📂 **Evidencia:** [**Enlace a MIRO**](https://miro.com/app/board/uXjVLo4noLc=/?share_link_id=517438779820)
+
 ### Integrante 1: Anderson Rodríguez
 - Propuso realizar **comunicación diaria breve** para detectar bloqueos y alinear prioridades rápidamente.
 - Sugirió **documentar decisiones** como cambios de alcance y acuerdos importantes.
@@ -83,12 +85,6 @@ El equipo acordó implementar las siguientes acciones prácticas:
 ### 4. Mejorar la Planificación Técnica
 - **Refinar mejor las historias** antes de iniciar el sprint, asegurando desglose claro y priorización adecuada.
 - **Revisar y ajustar las estimaciones** entre sprints para mejorar la precisión en la planificación.
-
----
-
-## Espacio de Evidencias
-
-* 📂 **Evidencia:** [**Enlace a MIRO**](https://miro.com/app/board/uXjVLo4noLc=/?share_link_id=517438779820)
 
 ---
 
