@@ -42,19 +42,16 @@ Se realizaron pruebas unitarias y de integración en todos los módulos.
 * 📂 **Evidencia:** [**Actions Backend**](https://github.com/lesmesl/Proyecto-Final-FE-backend/actions)
 * 📂 **Evidencia:** [**Tests Backend**](https://github.com/lesmesl/Proyecto-Final-FE-backend/tree/main/tests)  
 * 📂 **Evidencia:** [**Coverage Backend**](https://github.com/user-attachments/assets/6f14b8ab-f7d6-415e-81ce-ccea62bdd510)
-
 * **Frontend Web**
 * 📂 **Evidencia:** [**Actions Frontend Web**](https://github.com/Mayistikar/Proyecto-Final-FE-Web/actions/workflows/merge-to-develop.yml)
 * 📂 **Evidencia:** [**Tests Frontend Web**](https://github.com/Mayistikar/Proyecto-Final-FE-Web/blob/main/src/app/app.component.spec.ts)  
 * 📂 **Evidencia:** [**Coverage Frontend Web**](https://github.com/user-attachments/assets/8adfbe70-5797-4919-8ddd-c28f0f94f1e1)
-
 * **Frontend Mobile**
 * 📂 **Evidencia:** [**Actions Frontend Mobile**](https://github.com/Mayistikar/proyecto-final-fe-app/actions/workflows/develop.yml)
 * 📂 **Evidencia:** [**Tests Frontend Mobile**](https://github.com/Mayistikar/proyecto-final-fe-app/blob/main/src/app/app.component.spec.ts)  
 * 📂 **Evidencia:** [**Coverage Frontend MObile**](https://github.com/user-attachments/assets/90750cf7-61f1-41dd-b1bd-55729106fe40)
-
 * 📂 **Evidencia:** [**Colecciones en Postman**](https://www.postman.com/material-geoscientist-13340023/proyecto-final/collection/tg20pov/backend-proyecto-final-v2)
-
+* **Avances de Documento de Estrategia de Pruebas**
 * 📂 **Evidencia:** [**Resultados de Pruebas de Cargas - Estrategia de Pruebas**](https://github.com/user-attachments/files/19932035/resultados_carga.pdf)
 
 ---
