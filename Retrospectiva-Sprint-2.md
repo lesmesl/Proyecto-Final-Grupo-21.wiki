@@ -25,8 +25,9 @@ La retrospectiva se organizó en varias fases, utilizando la plataforma **Miro**
 ## Aportes de los Integrantes
 
 * ![image](https://github.com/user-attachments/assets/e1aa1869-d11e-4469-a796-d31b4aeb33d6)
-
 * 📂 **Evidencia:** [**Enlace a MIRO**](https://miro.com/app/board/uXjVLo4noLc=/?share_link_id=517438779820)
+* 📂 **Evidencia:** [**Video Retrospectiva Sprint 2**](https://uniandes-my.sharepoint.com/:v:/g/personal/i_sinning_uniandes_edu_co/EZdurufR3DhCopIHDju4poIBcxu4mpPTZd_gN7Z2OuumVw?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=r5l1pB)
+
 
 ### Integrante 1: Anderson Rodríguez
 - Propuso realizar **comunicación diaria breve** para detectar bloqueos y alinear prioridades rápidamente.
