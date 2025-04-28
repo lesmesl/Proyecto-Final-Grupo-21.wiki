@@ -116,7 +116,7 @@ Se definieron, estimaron y priorizaron las historias de usuario del Sprint 3. Ca
 ### 🎥 Video con Evidencias y Funcionalidad
 
 Se realizó un showcase técnico que evidencia el desarrollo funcional del Sprint 2, incluyendo flujos de usuario, arquitectura, automatización, pruebas y despliegue.  
-* 📂 **Evidencia:** [**Video en VoiceThread Entrega 4 Semana 4 Proyecto Final 2**](uniandes.voicethread.com/myvoice/thread/30688797/173148434)
+* 📂 **Evidencia:** [**Video en VoiceThread Entrega 4 Semana 4 Proyecto Final 2**](https://uniandes.voicethread.com/myvoice/thread/30688797/173148434)
 * 📂 **Evidencia:** [**Video Demostración Funcionalidades Implementadas del Sprint 2**]()
 * 📂 **Evidencia:** [**Video Demostración Funcionalidades Implementadas en Mobile del Sprint 2**](https://uniandes-my.sharepoint.com/:v:/g/personal/i_sinning_uniandes_edu_co/EU-KINtlVkFBgwHtb2jgJusBPJB9dl-C2OIb2QnLvngycA?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=up3TkM)
 ---
