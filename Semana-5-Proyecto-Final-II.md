@@ -77,12 +77,12 @@
 
 ####  📉 **Burndown Chart**  
 ✔️ Se actualizó el gráfico de seguimiento de Sprint 3.  
-* 📂 **Evidencia:** [**Burndown Chart JIRA en Tablero de Reportes**]()
+* 📂 **Evidencia:** [**Burndown Chart JIRA en Tablero de Reportes**](https://uniandes-proyecto-final-1-grupo-21.atlassian.net/jira/software/c/projects/RPFG2/boards/68/reports/burndown-chart?sprint=69)
 * 📂 **Evidencia:** [**Burndown Chart Backup Manual en Excel**]()
 
 ####  📈 **Velocity Chart** 
 ✔️ Se estimó y graficó la velocidad para el Sprint 3.  
-* 📂 **Evidencia:** [**Velocity Chart JIRA en Tablero de Reportes**](h)
+* 📂 **Evidencia:** [**Velocity Chart JIRA en Tablero de Reportes**](https://uniandes-proyecto-final-1-grupo-21.atlassian.net/jira/software/c/projects/RPFG2/boards/68/reports/velocity)
 * 📂 **Evidencia:** [**Velocity Chart Backup Manual en Excel**]()
 
 ####  💰 **Value Chart** 
