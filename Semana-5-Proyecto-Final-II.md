@@ -64,10 +64,10 @@
     * [**Code Coverage Tests Backend Sprint 3**]()
 * 📂 **Evidencia:** **Repositorio Frontend Web Pruebas Sprint 3**
     * [**Código Tests Frontend Web Sprint 3**](https://github.com/Mayistikar/Proyecto-Final-FE-Web/blob/main/src/app/app.component.spec.ts)
-    * [**Code Coverage Tests Frontend Web Sprint 3**]()
+    * [**Code Coverage Tests Frontend Web Sprint 3**](https://github.com/user-attachments/assets/1fe24bc9-7fda-4c52-9d96-74b44eeed2b7)
 * 📂 **Evidencia:** **Repositorio Frontend Mobile Pruebas Sprint 3**
     * [**Código Tests Frontend Mobile Sprint 3**](https://github.com/Mayistikar/proyecto-final-fe-app/blob/main/src/app/app.component.spec.ts)
-    * [**Code Coverage Tests Frontend Web Sprint 3**]()
+    * [**Code Coverage Tests Frontend Mobile Sprint 3**]()
 
 
 ### 📆 **Evidencias de Avance Semanal**   
