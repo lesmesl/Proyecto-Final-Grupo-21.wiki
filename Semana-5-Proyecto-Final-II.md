@@ -73,7 +73,7 @@
 ### 📆 **Evidencias de Avance Semanal**   
 ✔️ Se consolidaron enlaces a informes, tableros, y entregables.
 
-* 📂 [**Documento Avance semanal**]()
+* 📂 [**Documento Avance semanal**](https://github.com/lesmesl/Proyecto-Final-Grupo-21/wiki/Documento-Avance-semanal-Semana-5)
 
 ####  📉 **Burndown Chart**  
 ✔️ Se actualizó el gráfico de seguimiento de Sprint 3.  
