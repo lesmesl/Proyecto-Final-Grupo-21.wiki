@@ -9,7 +9,6 @@
 * 📂 **Evidencia:** **Ambientes de despliegue actualizados**
    * [**Swagger Backend**](https://kxa0nfrh14.execute-api.us-east-1.amazonaws.com/prod/api/swagger#/) 
    * [**Frontend Web en Amplify**](https://main.d2sk28qnzn31cz.amplifyapp.com/)
-   * [**Frontend Mobile APK**]()
 
 
 #### 🔄 **Parametrización Integración y Despliegue Continuo- CI/CD** 
@@ -78,16 +77,16 @@
 ####  📉 **Burndown Chart**  
 ✔️ Se actualizó el gráfico de seguimiento de Sprint 3.  
 * 📂 **Evidencia:** [**Burndown Chart JIRA en Tablero de Reportes**](https://uniandes-proyecto-final-1-grupo-21.atlassian.net/jira/software/c/projects/RPFG2/boards/68/reports/burndown-chart?sprint=69)
-* 📂 **Evidencia:** [**Burndown Chart Backup Manual en Excel**]()
+* 📂 **Evidencia:** [**Burndown Chart Backup Manual en Excel**](https://uniandes-my.sharepoint.com/:x:/g/personal/i_sinning_uniandes_edu_co/Eb21wtRf7n1PjoGyhsJzaLAB1ijg9eUcMmnjYwuQTCQ32g?e=aifDvd&nav=MTVfezAwMDAwMDAwLTAwMDEtMDAwMC0wMDAwLTAwMDAwMDAwMDAwMH0)
 
 ####  📈 **Velocity Chart** 
 ✔️ Se estimó y graficó la velocidad para el Sprint 3.  
 * 📂 **Evidencia:** [**Velocity Chart JIRA en Tablero de Reportes**](https://uniandes-proyecto-final-1-grupo-21.atlassian.net/jira/software/c/projects/RPFG2/boards/68/reports/velocity)
-* 📂 **Evidencia:** [**Velocity Chart Backup Manual en Excel**]()
+* 📂 **Evidencia:** [**Velocity Chart Backup Manual en Excel**](https://uniandes-my.sharepoint.com/:x:/g/personal/i_sinning_uniandes_edu_co/Eb21wtRf7n1PjoGyhsJzaLAB1ijg9eUcMmnjYwuQTCQ32g?e=dogJmv&nav=MTVfezAwMDAwMDAwLTAwMDEtMDAwMC0wMjAwLTAwMDAwMDAwMDAwMH0)
 
 ####  💰 **Value Chart** 
 ✔️ Se asignaron valores de negocio a las nuevas historias de Sprint 3.  
-* 📂 **Evidencia:** [**Value Chart Semana 5 Backup Manual**]()
+* 📂 **Evidencia:** [**Value Chart Semana 5 Backup Manual**](https://uniandes-my.sharepoint.com/:x:/g/personal/i_sinning_uniandes_edu_co/Eb21wtRf7n1PjoGyhsJzaLAB1ijg9eUcMmnjYwuQTCQ32g?e=zwWnQE&nav=MTVfezAwMDAwMDAwLTAwMDEtMDAwMC0wMTAwLTAwMDAwMDAwMDAwMH0)
 
 ### 🧩 **Tablero del Proyecto**
 ✔️ Se mantuvo sincronización de tareas en GitHub Projects y JIRA.  
