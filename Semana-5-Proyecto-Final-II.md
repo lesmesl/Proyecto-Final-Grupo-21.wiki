@@ -50,7 +50,7 @@
 ✔️ Se creó versión de release para los nuevos módulos de backend.
 
 * 📂 **Evidencia:** [**Flujos de Trabajo**](https://github.com/lesmesl/Proyecto-Final-Grupo-21/wiki/Flujos-de-trabajo)
-* 📂 **Evidencia:** [**Release Backend Sprint 3 Inicio**]()
+* 📂 **Evidencia:** [**Release Backend Sprint 3 Inicio**](https://github.com/lesmesl/Proyecto-Final-FE-backend/releases/tag/release%2Fv1.4.0-beta)
 * 📂 **Evidencia:** [**Release Frontend Web Sprint 3 Inicio**]()
 * 📂 **Evidencia:** [**Release Frontend Mobile Sprint 3 Inicio**]()
 
@@ -61,7 +61,7 @@
 
 * 📂 **Evidencia:** **Repositorio Backend Pruebas Sprint 3**
     * [**Código Tests Backend Sprint 3**](https://github.com/lesmesl/Proyecto-Final-FE-backend/tree/main/tests)
-    * [**Code Coverage Tests Backend Sprint 3**]()
+    * [**Code Coverage Tests Backend Sprint 3**](https://github.com/user-attachments/assets/f4837a54-2079-47b5-9ab2-16ff677f7b90)
 * 📂 **Evidencia:** **Repositorio Frontend Web Pruebas Sprint 3**
     * [**Código Tests Frontend Web Sprint 3**](https://github.com/Mayistikar/Proyecto-Final-FE-Web/blob/main/src/app/app.component.spec.ts)
     * [**Code Coverage Tests Frontend Web Sprint 3**](https://github.com/user-attachments/assets/1fe24bc9-7fda-4c52-9d96-74b44eeed2b7)
