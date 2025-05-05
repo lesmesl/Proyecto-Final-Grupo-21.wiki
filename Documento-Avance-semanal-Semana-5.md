@@ -111,7 +111,7 @@ Durante la **semana 5**, el equipo alcanzó una velocidad de **14 puntos de hist
 
 - El equipo ha logrado **entregas clave en backend**, con avance técnico que permite sustentar próximos desarrollos.
 - Se han alcanzado **65 puntos de valor acumulado**, superando lo esperado hasta la fecha.
-- La **velocidad del equipo es estable** y permite proyectar un buen cierre para el Sprint 6.
+- La **velocidad del equipo es estable** y permite proyectar un buen cierre para el Sprint.
 
 ## Acciones Propuestas para la Siguiente Iteración
 
