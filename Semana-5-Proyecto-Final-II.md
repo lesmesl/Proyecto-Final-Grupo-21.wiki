@@ -51,7 +51,6 @@
 * 📂 **Evidencia:** [**Flujos de Trabajo**](https://github.com/lesmesl/Proyecto-Final-Grupo-21/wiki/Flujos-de-trabajo)
 * 📂 **Evidencia:** [**Release Backend Sprint 3 Inicio**](https://github.com/lesmesl/Proyecto-Final-FE-backend/releases/tag/release%2Fv1.4.0-beta)
 * 📂 **Evidencia:** [**Release Frontend Web Sprint 3 Inicio**]()
-* 📂 **Evidencia:** [**Release Frontend Mobile Sprint 3 Inicio**]()
 
 
 ### 🧪 **Ejecución de Pruebas Sprint 3** 
@@ -66,8 +65,7 @@
     * [**Code Coverage Tests Frontend Web Sprint 3**](https://github.com/user-attachments/assets/1fe24bc9-7fda-4c52-9d96-74b44eeed2b7)
 * 📂 **Evidencia:** **Repositorio Frontend Mobile Pruebas Sprint 3**
     * [**Código Tests Frontend Mobile Sprint 3**](https://github.com/Mayistikar/proyecto-final-fe-app/blob/main/src/app/app.component.spec.ts)
-    * [**Code Coverage Tests Frontend Mobile Sprint 3**]()
-
+    * [**Code Coverage Tests Frontend Mobile Sprint 3**](https://github.com/user-attachments/assets/0723c2eb-7661-46ef-82e3-a3e730bbbdb9)
 
 ### 📆 **Evidencias de Avance Semanal**   
 ✔️ Se consolidaron enlaces a informes, tableros, y entregables.
