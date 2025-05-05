@@ -50,7 +50,6 @@
 
 * 📂 **Evidencia:** [**Flujos de Trabajo**](https://github.com/lesmesl/Proyecto-Final-Grupo-21/wiki/Flujos-de-trabajo)
 * 📂 **Evidencia:** [**Release Backend Sprint 3 Inicio**](https://github.com/lesmesl/Proyecto-Final-FE-backend/releases/tag/release%2Fv1.4.0-beta)
-* 📂 **Evidencia:** [**Release Frontend Web Sprint 3 Inicio**]()
 
 
 ### 🧪 **Ejecución de Pruebas Sprint 3** 
@@ -97,4 +96,4 @@
 ### 🎥 **Showcase - Video con Evidencias**
 ✔️ Se grabó video mostrando avances técnicos, funcionalidades implementadas y próximos pasos.  
 
-* 📂 **Evidencia:** [**Video en VoiceThread Entrega 5 Semana 5 Proyecto Final 2**]()
+* 📂 **Evidencia:** [**Video en VoiceThread Entrega 5 Semana 5 Proyecto Final 2**](https://uniandes.voicethread.com/myvoice/thread/30721725)
