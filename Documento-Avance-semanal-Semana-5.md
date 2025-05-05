@@ -19,7 +19,7 @@ Durante esta semana se trabajó principalmente en tareas técnicas del backend, 
 
 | Fecha       | Historia   | Descripción                         | Story Points |
 |-------------|------------|--------------------------------------|--------------|
-| 30-abr-2025 | [RPFG2-20]https://uniandes-proyecto-final-1-grupo-21.atlassian.net/browse/RPFG2-20) | Consulta de reportes de desempeño   | 3           |
+| 30-abr-2025 | [RPFG2-20](https://uniandes-proyecto-final-1-grupo-21.atlassian.net/browse/RPFG2-20) | Consulta de reportes de desempeño   | 3           |
 | 1-may-2025  | [RPFG2-18](https://uniandes-proyecto-final-1-grupo-21.atlassian.net/browse/RPFG2-18) | Creación de pedidos desde la app| 8|
 | 1-may-2025  | [RPFG2-17](https://uniandes-proyecto-final-1-grupo-21.atlassian.net/browse/RPFG2-17) | Procesamiento de video para recomendaciones| 5|
 
