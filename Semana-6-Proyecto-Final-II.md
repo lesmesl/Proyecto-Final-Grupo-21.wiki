@@ -43,15 +43,15 @@
 ✔️ Se continuó la integración frecuente mediante commits y PRs.  
 ✔️ Se revisaron y aprobaron múltiples ramas feature.
 
-* 📂 **Evidencia:** **Backend**  
-    * [**Commits**](https://github.com/lesmesl/Proyecto-Final-FE-backend/graphs/contributors)  
-    * [**Pull Requests**](https://github.com/lesmesl/Proyecto-Final-FE-backend/pulse)  
-* 📂 **Evidencia:** **Frontend Web**  
-    * [**Commits**](https://github.com/Mayistikar/Proyecto-Final-FE-Web/graphs/contributors)  
-    * [**Pull Requests**](https://github.com/Mayistikar/Proyecto-Final-FE-Web/pulse)  
-* 📂 **Evidencia:** **Frontend Mobile**  
-    * [**Commits**](https://github.com/Mayistikar/proyecto-final-fe-app/graphs/contributors)  
-    * [**Pull Requests**](https://github.com/Mayistikar/proyecto-final-fe-app/pulse)
+* 📂 **Evidencia:** **Repositorio Backend Commits y PRs en GitHub**
+    * [**Backend Commits**](https://github.com/lesmesl/Proyecto-Final-FE-backend/graphs/contributors)
+    * [**Backend PRs**](https://github.com/lesmesl/Proyecto-Final-FE-backend/pulse)
+* 📂 **Evidencia:** **Repositorio Frontend Web Commits y PRs en GitHub**
+    * [**Frontend Web Commits**](https://github.com/Mayistikar/Proyecto-Final-FE-Web/graphs/contributors)
+    * [**Frontend Web PRs**](https://github.com/Mayistikar/Proyecto-Final-FE-Web/pulse)
+* 📂 **Evidencia:** **Repositorio Frontend Mobile Commits y PRs en GitHub**
+    * [**Frontend Mobile Commits**](https://github.com/Mayistikar/proyecto-final-fe-app/graphs/contributors)
+    * [**Frontend Mobile PRs**](https://github.com/Mayistikar/proyecto-final-fe-app/pulse)
 
 ---
 
