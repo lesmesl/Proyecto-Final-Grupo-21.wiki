@@ -1,7 +1,6 @@
 ## 📅 **Semana 6 Proyecto Final II - Avance Parcial del Sprint 3 y Fortalecimiento de Funcionalidades**
 
-### ⚙️ **Avance Continuo en Historias de Usuario y Mantenimiento del Entorno DevOps**
-
+### ⚙️ **Ambiente de Trabajo DevOps y Desarrollo de Historias de Usuario en Sprint 3** 
 ✔️ Se dio continuidad al desarrollo del Sprint 3, con enfoque en la consolidación de funcionalidades clave, mantenimiento del flujo DevOps y soporte a pruebas.
 
 * 📂 **Evidencia:** [**Enlace Repositorio Backend**](https://github.com/lesmesl/Proyecto-Final-FE-backend)  
@@ -10,10 +9,11 @@
 * 📂 **Evidencia:** **Ambientes de despliegue actualizados**  
    * [**Swagger Backend**](https://kxa0nfrh14.execute-api.us-east-1.amazonaws.com/prod/api/swagger#/)  
    * [**Frontend Web en Amplify**](https://main.d2sk28qnzn31cz.amplifyapp.com/)
+   * [**APK Mobile**]()
 
 ---
 
-#### 🔄 **Actualizaciones de Pipelines CI/CD y Despliegue Continuo**
+#### 🔄 **Parametrización Integración y Despliegue Continuo- CI/CD** 
 
 ✔️ Se mantuvieron y ajustaron los workflows CI/CD ante nuevas funcionalidades y hotfixes.  
 ✔️ Se validaron despliegues exitosos para los tres entornos.
@@ -27,7 +27,7 @@
 
 ---
 
-#### 🗂️ **Gestión del Sprint Backlog y Distribución de Tareas**
+#### 🗂️ **Sprint Backlog y Asignación por Integrante**
 
 ✔️ Se mantuvo actualizado el tablero del Sprint 3 con nuevas historias, bugs corregidos y tareas técnicas distribuidas.  
 ✔️ Se evidenció la participación activa por integrante.
@@ -38,7 +38,7 @@
 
 ---
 
-#### 🔃 **Commits / Pull Requests Semanales**
+#### 🔃 **Commits / Pull Requests**  
 
 ✔️ Se continuó la integración frecuente mediante commits y PRs.  
 ✔️ Se revisaron y aprobaron múltiples ramas feature.
@@ -55,34 +55,35 @@
 
 ---
 
-#### 🧬 **Control de Versiones y Flujo Git**
+#### 🧬 **Flujo de Trabajo y Estrategia de Versionamiento**
 
 ✔️ Se sostuvieron los lineamientos GitFlow simplificados.  
-✔️ Se crearon ramas `feature`, `hotfix` y se avanzó en la preparación de `release/v1.4.1-beta`.
+✔️ Se crearon ramas `feature`, `hotfix` y se avanzó en las funcionalidades. 
 
 * 📂 **Evidencia:** [**Flujos de Trabajo Git**](https://github.com/lesmesl/Proyecto-Final-Grupo-21/wiki/Flujos-de-trabajo)  
-* 📂 **Evidencia:** [**Release Backend Sprint 3**](https://github.com/lesmesl/Proyecto-Final-FE-backend/releases/tag/release%2Fv1.4.0-beta)
+* 📂 **Evidencia:** [**Release Backend Sprint 3**]()
+* 📂 **Evidencia:** [**Release Frontend Web Sprint 3**]()
+* 📂 **Evidencia:** [**Release Frontend Mobile Sprint 3**]()
 
 ---
 
-### 🧪 **Pruebas Automatizadas y Cobertura en Curso**
+### 🧪 **Ejecución de Pruebas Sprint 3** 
+✔️ Se implementaron pruebas para nuevas vistas.  
+✔️ Se midió cobertura de código.
 
-✔️ Se ejecutaron nuevas pruebas para validación de componentes.  
-✔️ Se evaluó avance de cobertura y casos pendientes.
-
-* 📂 **Evidencia:** **Backend**  
-    * [**Tests**](https://github.com/lesmesl/Proyecto-Final-FE-backend/tree/main/tests)  
-    * [**Cobertura**](https://github.com/user-attachments/assets/f4837a54-2079-47b5-9ab2-16ff677f7b90)  
-* 📂 **Evidencia:** **Frontend Web**  
-    * [**Tests**](https://github.com/Mayistikar/Proyecto-Final-FE-Web/blob/main/src/app/app.component.spec.ts)  
-    * [**Cobertura**](https://github.com/user-attachments/assets/1fe24bc9-7fda-4c52-9d96-74b44eeed2b7)  
-* 📂 **Evidencia:** **Frontend Mobile**  
-    * [**Tests**](https://github.com/Mayistikar/proyecto-final-fe-app/blob/main/src/app/app.component.spec.ts)  
-    * [**Cobertura**](https://github.com/user-attachments/assets/0723c2eb-7661-46ef-82e3-a3e730bbbdb9)
+* 📂 **Evidencia:** **Repositorio Backend Pruebas Sprint 3**
+    * [**Código Tests Backend Sprint 3**](https://github.com/lesmesl/Proyecto-Final-FE-backend/tree/main/tests)
+    * [**Code Coverage Tests Backend Sprint 3**]()
+* 📂 **Evidencia:** **Repositorio Frontend Web Pruebas Sprint 3**
+    * [**Código Tests Frontend Web Sprint 3**](https://github.com/Mayistikar/Proyecto-Final-FE-Web/blob/main/src/app/app.component.spec.ts)
+    * [**Code Coverage Tests Frontend Web Sprint 3**]()
+* 📂 **Evidencia:** **Repositorio Frontend Mobile Pruebas Sprint 3**
+    * [**Código Tests Frontend Mobile Sprint 3**](https://github.com/Mayistikar/proyecto-final-fe-app/blob/main/src/app/app.component.spec.ts)
+    * [**Code Coverage Tests Frontend Mobile Sprint 3**]()
 
 ---
 
-### 📆 **Evidencias Consolidadas de Avance**
+### 📆 **Evidencias de Avance Semanal**
 
 ✔️ Se registraron y organizaron los avances parciales de la semana.
 
@@ -95,7 +96,7 @@
 ✔️ Se actualizó seguimiento al sprint.
 
 * 📂 **Evidencia:** [**Burndown Chart JIRA**](https://uniandes-proyecto-final-1-grupo-21.atlassian.net/jira/software/c/projects/RPFG2/boards/68/reports/burndown-chart?sprint=69)  
-* 📂 **Evidencia:** [**Burndown Chart Manual**](...)
+* 📂 **Evidencia:** [**Burndown Chart Manual**]()
 
 ---
 
@@ -104,7 +105,7 @@
 ✔️ Se continuó el monitoreo de velocidad del equipo.
 
 * 📂 **Evidencia:** [**Velocity Chart JIRA**](https://uniandes-proyecto-final-1-grupo-21.atlassian.net/jira/software/c/projects/RPFG2/boards/68/reports/velocity)  
-* 📂 **Evidencia:** [**Velocity Chart Manual**](...)
+* 📂 **Evidencia:** [**Velocity Chart Manual**]()
 
 ---
 
@@ -112,23 +113,22 @@
 
 ✔️ Se actualizaron los valores asignados por historia.
 
-* 📂 **Evidencia:** [**Value Chart Semana 6 Manual**](...)
+* 📂 **Evidencia:** [**Value Chart Semana 6 Manual**]()
 
 ---
 
-### 🧩 **Consolidación del Tablero de Proyecto**
+### 🧩 **Tablero del Proyecto**
 
 ✔️ Se mantuvo alineación entre GitHub Projects y JIRA.  
 ✔️ Se organizó avance y dependencia de funcionalidades.
 
-* 📂 [**JIRA Proyecto final 2**](https://uniandes-proyecto-final-1-grupo-21.atlassian.net/jira/software/c/projects/RPFG2/boards/68)  
-* 📂 [**JIRA Proyecto final 1**](https://proyecto-final-grupo-21-andes.atlassian.net/jira/software/projects/PFG2/boards/1/backlog)  
-* 📂 [**GitHub Projects**](https://github.com/users/lesmesl/projects/3/views/1)
-
+* 📂 **Evidencia:** [**Tablero Sprint Backlog en JIRA - Proyecto final 2 con Avances de Actividades y Reportes de Sprint**](https://uniandes-proyecto-final-1-grupo-21.atlassian.net/jira/software/c/projects/RPFG2/boards/68)
+* 📂 **Evidencia:** [**Tablero Sprint Backlog en JIRA - Proyecto final 1**](https://proyecto-final-grupo-21-andes.atlassian.net/jira/software/projects/PFG2/boards/1/backlog) 
+* 📂 **Evidencia:** [**Tablero Team Planning Github Projects**](https://github.com/users/lesmesl/projects/3/views/1)
 ---
 
-### 🎥 **Showcase Semana 6**
+### 🎥 **Showcase - Video con Evidencias**
 
-✔️ Se preparó grabación preliminar con avances de desarrollo y pruebas.
+✔️ Se preparó grabación con avances de desarrollo y pruebas.
 
-* 📂 **Evidencia:** [**Video Semana 6 - Entrega Intermedia Proyecto Final 2**](https://uniandes.voicethread.com/myvoice/thread/30721725)
+* 📂 **Evidencia:** [**Video en VoiceThread Entrega 6 Semana 6 Proyecto Final II**]()
