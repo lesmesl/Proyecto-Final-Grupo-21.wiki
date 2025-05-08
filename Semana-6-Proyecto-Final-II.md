@@ -32,7 +32,7 @@
 ✔️ Se mantuvo actualizado el tablero del Sprint 3 con nuevas historias, bugs corregidos y tareas técnicas distribuidas.  
 ✔️ Se evidenció la participación activa por integrante.
 
-* 📂 **Evidencia:** [**Sprint Backlog en JIRA - Proyecto final 2**](https://uniandes-proyecto-final-1-grupo-21.atlassian.net/jira/software/c/projects/RPFG2/boards/68)  
+* 📂 **Evidencia:** [**Sprint Backlog en JIRA - Proyecto final 2 - Actividades Actuales**](https://uniandes-proyecto-final-1-grupo-21.atlassian.net/jira/software/c/projects/RPFG2/boards/68)  
 * 📂 **Evidencia:** [**Sprint Backlog en JIRA - Proyecto final 1**](https://proyecto-final-grupo-21-andes.atlassian.net/jira/software/projects/PFG2/boards/1/backlog)  
 * 📂 **Evidencia:** [**Tablero Team Planning GitHub Projects**](https://github.com/users/lesmesl/projects/3/views/1)
 
@@ -96,7 +96,7 @@
 ✔️ Se actualizó seguimiento al sprint.
 
 * 📂 **Evidencia:** [**Burndown Chart JIRA**](https://uniandes-proyecto-final-1-grupo-21.atlassian.net/jira/software/c/projects/RPFG2/boards/68/reports/burndown-chart?sprint=69)  
-* 📂 **Evidencia:** [**Burndown Chart Manual**]()
+* 📂 **Evidencia:** [**Burndown Chart Manual**](https://uniandes-my.sharepoint.com/:x:/g/personal/i_sinning_uniandes_edu_co/EcRFEyd4nT1Nt6BKHVxN3IQB3AwIEdCa2NOPLiaYBrSyTw?e=50zFbF&nav=MTVfezAwMDAwMDAwLTAwMDEtMDAwMC0wMDAwLTAwMDAwMDAwMDAwMH0)
 
 ---
 
@@ -105,7 +105,7 @@
 ✔️ Se continuó el monitoreo de velocidad del equipo.
 
 * 📂 **Evidencia:** [**Velocity Chart JIRA**](https://uniandes-proyecto-final-1-grupo-21.atlassian.net/jira/software/c/projects/RPFG2/boards/68/reports/velocity)  
-* 📂 **Evidencia:** [**Velocity Chart Manual**]()
+* 📂 **Evidencia:** [**Velocity Chart Manual**](https://uniandes-my.sharepoint.com/:x:/g/personal/i_sinning_uniandes_edu_co/EcRFEyd4nT1Nt6BKHVxN3IQB3AwIEdCa2NOPLiaYBrSyTw?e=QE0w3g&nav=MTVfezAwMDAwMDAwLTAwMDEtMDAwMC0wMjAwLTAwMDAwMDAwMDAwMH0)
 
 ---
 
@@ -113,7 +113,7 @@
 
 ✔️ Se actualizaron los valores asignados por historia.
 
-* 📂 **Evidencia:** [**Value Chart Semana 6 Manual**]()
+* 📂 **Evidencia:** [**Value Chart Semana 6 Manual**](https://uniandes-my.sharepoint.com/:x:/g/personal/i_sinning_uniandes_edu_co/EcRFEyd4nT1Nt6BKHVxN3IQB3AwIEdCa2NOPLiaYBrSyTw?e=sgEzLA&nav=MTVfezAwMDAwMDAwLTAwMDEtMDAwMC0wMTAwLTAwMDAwMDAwMDAwMH0)
 
 ---
 
