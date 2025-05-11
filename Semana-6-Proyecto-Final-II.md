@@ -61,7 +61,6 @@
 
 * 📂 **Evidencia:** [**Flujos de Trabajo Git**](https://github.com/lesmesl/Proyecto-Final-Grupo-21/wiki/Flujos-de-trabajo)  
 * 📂 **Evidencia:** [**Release Backend Sprint 3**]()
-* 📂 **Evidencia:** [**Release Frontend Web Sprint 3**]()
 
 ---
 
