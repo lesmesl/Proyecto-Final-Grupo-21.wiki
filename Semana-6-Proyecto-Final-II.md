@@ -60,7 +60,7 @@
 ✔️ Se crearon ramas `feature`, `hotfix` y se avanzó en las funcionalidades. 
 
 * 📂 **Evidencia:** [**Flujos de Trabajo Git**](https://github.com/lesmesl/Proyecto-Final-Grupo-21/wiki/Flujos-de-trabajo)  
-* 📂 **Evidencia:** [**Release Backend Sprint 3**]()
+* 📂 **Evidencia:** [**Release Backend Sprint 3**](https://github.com/lesmesl/Proyecto-Final-FE-backend/releases/tag/release%2Fv1.5.0-beta)
 
 ---
 
@@ -70,7 +70,7 @@
 
 * 📂 **Evidencia:** **Repositorio Backend Pruebas Sprint 3**
     * [**Código Tests Backend Sprint 3**](https://github.com/lesmesl/Proyecto-Final-FE-backend/tree/main/tests)
-    * [**Code Coverage Tests Backend Sprint 3**]()
+    * [**Code Coverage Tests Backend Sprint 3**](https://github.com/lesmesl/Proyecto-Final-FE-backend/actions/runs/14959757907/job/42020138691#step:12:41)
 * 📂 **Evidencia:** **Repositorio Frontend Web Pruebas Sprint 3**
     * [**Código Tests Frontend Web Sprint 3**](https://github.com/Mayistikar/Proyecto-Final-FE-Web/blob/main/src/app/app.component.spec.ts)
     * [**Code Coverage Tests Frontend Web Sprint 3**](https://github.com/user-attachments/assets/78edab07-5733-49ad-846a-fa5c18e06e13)
