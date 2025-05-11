@@ -9,7 +9,6 @@
 * 📂 **Evidencia:** **Ambientes de despliegue actualizados**  
    * [**Swagger Backend**](https://kxa0nfrh14.execute-api.us-east-1.amazonaws.com/prod/api/swagger#/)  
    * [**Frontend Web en Amplify**](https://main.d2sk28qnzn31cz.amplifyapp.com/)
-   * [**APK Mobile**]()
 
 ---
 
@@ -63,7 +62,6 @@
 * 📂 **Evidencia:** [**Flujos de Trabajo Git**](https://github.com/lesmesl/Proyecto-Final-Grupo-21/wiki/Flujos-de-trabajo)  
 * 📂 **Evidencia:** [**Release Backend Sprint 3**]()
 * 📂 **Evidencia:** [**Release Frontend Web Sprint 3**]()
-* 📂 **Evidencia:** [**Release Frontend Mobile Sprint 3**]()
 
 ---
 
@@ -79,8 +77,7 @@
     * [**Code Coverage Tests Frontend Web Sprint 3**](https://github.com/user-attachments/assets/78edab07-5733-49ad-846a-fa5c18e06e13)
 * 📂 **Evidencia:** **Repositorio Frontend Mobile Pruebas Sprint 3**
     * [**Código Tests Frontend Mobile Sprint 3**](https://github.com/Mayistikar/proyecto-final-fe-app/blob/main/src/app/app.component.spec.ts)
-    * [**Code Coverage Tests Frontend Mobile Sprint 3**]()
-
+    * [**Code Coverage Tests Frontend Mobile Sprint 3**](https://github.com/user-attachments/assets/ba70099e-b354-4345-82e9-459b0695a464)
 ---
 
 ### 📆 **Evidencias de Avance Semanal**
