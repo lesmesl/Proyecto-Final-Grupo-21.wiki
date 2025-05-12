@@ -50,7 +50,7 @@ Se realizaron pruebas unitarias y de integración en todos los módulos.
 * **Frontend Mobile**
 * 📂 **Evidencia:** [**Actions Frontend Mobile**](https://github.com/Mayistikar/proyecto-final-fe-app/actions/workflows/develop.yml)
 * 📂 **Evidencia:** [**Tests Frontend Mobile**](https://github.com/Mayistikar/proyecto-final-fe-app/blob/main/src/app/app.component.spec.ts)  
-* 📂 **Evidencia:** [**Coverage Frontend MObile**]()
+* 📂 **Evidencia:** [**Coverage Frontend Mobile**]()
 * **API Postman**
 * 📂 **Evidencia:** [**Colecciones en Postman**]()
 * **Ejecución de Estrategia de Pruebas**
@@ -63,37 +63,37 @@ Se realizaron pruebas unitarias y de integración en todos los módulos.
 ### 📊 Evidencias de cierre de Sprint 3 
 ✔️ Se consolidaron los reportes y gráficos clave de desempeño del Sprint 3.
 
-* [**Documento Sprint 3 Review**]()
+* [**Documento Sprint 3 Review**](https://github.com/lesmesl/Proyecto-Final-Grupo-21/wiki/Sprint-3-Review)
 
 #### 📉 Burndown Chart  
 * 📂 **Evidencia:** [**Burndown Chart JIRA**]()  
 * 📂 **Evidencia:** [**Burndown Chart Manual**]()
-* 📂 **Evidencia:** [**Burndown Chart Wiki**]()
+* 📂 **Evidencia:** [**Burndown Chart Wiki**](https://github.com/lesmesl/Proyecto-Final-Grupo-21/wiki/Burndown-Chart-Sprint-3)
 
 #### 📈 Velocity Chart  
 * 📂 **Evidencia:** [**Velocity Chart JIRA**]()  
 * 📂 **Evidencia:** [**Velocity Chart Manual Excel**]()
-* 📂 **Evidencia:** [**Velocity Chart Wiki**]()
+* 📂 **Evidencia:** [**Velocity Chart Wiki**](https://github.com/lesmesl/Proyecto-Final-Grupo-21/wiki/Velocity-Chart-Sprint-3)
 
 #### 💰 Value Chart  
 * 📂 **Evidencia:** [**Value Chart Manual Excel**]()
-* 📂 **Evidencia:** [**Value Chart Wiki**]()
+* 📂 **Evidencia:** [**Value Chart Wiki**](https://github.com/lesmesl/Proyecto-Final-Grupo-21/wiki/Value-Chart-Sprint-3)
 
 #### 🚀 Release Burndown Chart  
 * 📂 **Evidencia:** [**Release Burndown Chart Backupl**]()
 * 📂 **Evidencia:** [**Release Burndown Chart JIRA**]() 
-* 📂 **Evidencia:** [**Release Burndown Chart Wiki**]()
+* 📂 **Evidencia:** [**Release Burndown Chart Wiki**](https://github.com/lesmesl/Proyecto-Final-Grupo-21/wiki/Release-Burndown-Chart-Sprint-3)
 
 #### 🧪 Code Coverage  
 * 📂 **Evidencia:** [**Code Coverage Chart Backup**]() 
-* 📂 **Evidencia:** [**Code Coverage Chart Wiki**]() 
+* 📂 **Evidencia:** [**Code Coverage Chart Wiki**](https://github.com/lesmesl/Proyecto-Final-Grupo-21/wiki/Code-Coverage-Chart-Sprint-3) 
 * 📂 **Evidencia:** [**Coverage Report Backend**]()
 * 📂 **Evidencia:** [**Coverage Report Frontend Web**]()
 * 📂 **Evidencia:** [**Coverage Report Frontend Mobile**]()
 
 #### 🔁 Retrospectiva del Sprint  
 * 📂 **Evidencia:** [**Video Retrospectiva Sprint 3**]()
-* 📂 **Evidencia:** [**Retrospectiva Sprint 3 - Wiki**]()
+* 📂 **Evidencia:** [**Retrospectiva Sprint 3 - Wiki**](https://github.com/lesmesl/Proyecto-Final-Grupo-21/wiki/Retrospectiva-Sprint-3)
 * 📂 **Evidencia:** [**Enlace a MIRO**]()
 
 
@@ -102,12 +102,12 @@ Se realizaron pruebas unitarias y de integración en todos los módulos.
 ### 📚 Documentación del Producto Final
 
 #### Documentación técnica del producto 
-* 📂 **Evidencia:** [**Documentación Técnica Backend**]()
-* 📂 **Evidencia:** [**Documentación Técnica Frontend Web**]()
-* 📂 **Evidencia:** [**Documentación Técnica Frontend Mobile**]()
+* 📂 **Evidencia:** [**Documentación Técnica Backend**](https://github.com/lesmesl/Proyecto-Final-Grupo-21/wiki/Documentaci%C3%B3n-T%C3%A9cnica-Backend)
+* 📂 **Evidencia:** [**Documentación Técnica Frontend Web**](https://github.com/lesmesl/Proyecto-Final-Grupo-21/wiki/Documentaci%C3%B3n-T%C3%A9cnica-Frontend-Web)
+* 📂 **Evidencia:** [**Documentación Técnica Frontend Mobile**](https://github.com/lesmesl/Proyecto-Final-Grupo-21/wiki/Documentaci%C3%B3n-T%C3%A9cnica-Frontend-Mobile)
 
 #### 📘 Instructivo de usuario para el uso del producto 
-* 📂 **Evidencia:** [**Manual de Usuario Web y Mobile**]()
+* 📂 **Evidencia:** [**Manual de Usuario Web y Mobile**](https://github.com/lesmesl/Proyecto-Final-Grupo-21/wiki/Manual-de-Usuario-Web-y-Mobile)
 
 ---
 
