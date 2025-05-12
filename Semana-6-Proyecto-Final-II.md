@@ -127,4 +127,4 @@
 
 ✔️ Se preparó grabación con avances de desarrollo y pruebas.
 
-* 📂 **Evidencia:** [**Video en VoiceThread Entrega 6 Semana 6 Proyecto Final II**]()
+* 📂 **Evidencia:** [**Video en VoiceThread Entrega 6 Semana 6 Proyecto Final II**](https://uniandes-my.sharepoint.com/:v:/g/personal/i_sinning_uniandes_edu_co/EfXmDXpIjNNKq3-kiWs1mXkB7P_Navx518Ff7KeP9XK6yg?e=bLPazQ)
