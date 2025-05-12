@@ -1,1 +1,125 @@
-# Semana 7 Proyecto Final II
+## 📅 Semana 7 – Proyecto Final II | Cierre de Sprint 3 y Consolidación del Producto
+
+Durante la séptima semana del proyecto se finalizó exitosamente el Sprint 3. Se presentan a continuación las evidencias correspondientes al trabajo técnico, operativo y de gestión realizado, organizadas según los criterios de evaluación establecidos.
+
+---
+
+### ✅ Avance DevOps 
+
+### ⚙️ **Ambientes de Trabajo DevOps** 
+* 📂 **Evidencia:** [**Ambiente de trabajo DevOps Backend**](https://kxa0nfrh14.execute-api.us-east-1.amazonaws.com/prod/api/swagger#/) 
+   + [**Enlace Repositorio Backend**](https://github.com/lesmesl/Proyecto-Final-FE-backend)
+   * [**Repositorio Backend Actions CI/CD**](https://github.com/lesmesl/Proyecto-Final-FE-backend/actions)
+   * [**Repositorio Backend con Workflows CI/CD**](https://github.com/lesmesl/Proyecto-Final-FE-backend/tree/main/.github/workflows)
+* 📂 **Evidencia:** [**Ambiente de trabajo DevOps Frontend Web**](https://main.d2sk28qnzn31cz.amplifyapp.com/)
+   * [**Enlace Repositorio Frontend Web**](https://github.com/Mayistikar/Proyecto-Final-FE-Web)
+   * [**Repositorio Frontend Web Actions CI/CD**](https://github.com/Mayistikar/Proyecto-Final-FE-Web/actions)
+   * [**Repositorio Frontend Web con Workflows CI/CD**](https://github.com/Mayistikar/Proyecto-Final-FE-Web/tree/main/.github/workflows)
+* 📂 **Evidencia:** [**Ambiente de trabajo DevOps Frontend Mobile**](https://fe-app-v1.s3.us-east-2.amazonaws.com/apk/app-debug+(1).apk)
+   * [**Enlace Repositorio Frontend Mobile**](https://github.com/Mayistikar/proyecto-final-fe-app)
+   * [**Repositorio Frontend Mobile Actions CI/CD**](https://github.com/Mayistikar/proyecto-final-fe-app/actions)
+   * [**Repositorio Frontend Mobile con Workflows CI/CD**](https://github.com/Mayistikar/proyecto-final-fe-app/tree/main/.github/workflows)
+
+#### 🔃 Commits y Pull Requests 
+* 📂 **Evidencia:** **Commits y PRs Backend** 
+    * [**Backend Commits**](https://github.com/lesmesl/Proyecto-Final-FE-backend/graphs/contributors)
+    * [**Backend PRs**](https://github.com/lesmesl/Proyecto-Final-FE-backend/pulse)
+* 📂 **Evidencia:** **Commits y PRs Frontend Web**
+    * [**Frontend Web Commits**](https://github.com/Mayistikar/Proyecto-Final-FE-Web/graphs/contributors)
+    * [**Frontend Web PRs**](https://github.com/Mayistikar/Proyecto-Final-FE-Web/pulse)  
+* 📂 **Evidencia:** **Commits y PRs Frontend Mobile**
+    * [**Frontend Mobile Commits**](https://github.com/Mayistikar/proyecto-final-fe-app/graphs/contributors)
+    * [**Frontend Mobile PRs**](https://github.com/Mayistikar/proyecto-final-fe-app/pulse)
+
+#### 🧬 Flujo de trabajo y estrategia de versionamiento  
+Se siguió la estrategia [**Git Flow**](https://github.com/lesmesl/Proyecto-Final-Grupo-21/wiki/Flujos-de-trabajo) simplificada, y se aplicó versionamiento semántico para los artefactos entregables.  
+* 📂 **Evidencia:** [**Release Backend Sprint 3**]()
+* 📂 **Evidencia:** [**Release Frontend Web Sprint 3**]()
+* 📂 **Evidencia:** [**Release Frontend Mobile Sprint 3**]()
+
+#### 🧪 Ejecución de pruebas 
+Se realizaron pruebas unitarias y de integración en todos los módulos. 
+* **Backend**
+* 📂 **Evidencia:** [**Actions Backend**](https://github.com/lesmesl/Proyecto-Final-FE-backend/actions)
+* 📂 **Evidencia:** [**Tests Backend**](https://github.com/lesmesl/Proyecto-Final-FE-backend/tree/main/tests)  
+* 📂 **Evidencia:** [**Coverage Backend**]()
+* **Frontend Web**
+* 📂 **Evidencia:** [**Actions Frontend Web**](https://github.com/Mayistikar/Proyecto-Final-FE-Web/actions/workflows/merge-to-develop.yml)
+* 📂 **Evidencia:** [**Tests Frontend Web**](https://github.com/Mayistikar/Proyecto-Final-FE-Web/blob/main/src/app/app.component.spec.ts)  
+* 📂 **Evidencia:** [**Coverage Frontend Web**]()
+* **Frontend Mobile**
+* 📂 **Evidencia:** [**Actions Frontend Mobile**](https://github.com/Mayistikar/proyecto-final-fe-app/actions/workflows/develop.yml)
+* 📂 **Evidencia:** [**Tests Frontend Mobile**](https://github.com/Mayistikar/proyecto-final-fe-app/blob/main/src/app/app.component.spec.ts)  
+* 📂 **Evidencia:** [**Coverage Frontend MObile**]()
+* **API Postman**
+* 📂 **Evidencia:** [**Colecciones en Postman**]()
+* **Ejecución de Estrategia de Pruebas**
+* 📂 **Evidencia:** [**Resultados de Pruebas de Cargas - Estrategia de Pruebas**](https://github.com/user-attachments/files/19932035/resultados_carga.pdf)
+* 📂 **Evidencia:** [**Resultados de Pruebas E2E - Estrategia de Pruebas**]()
+* 📂 **Evidencia:** [**Resultados de Pruebas de Accesibilidad con AxE - Estrategia de Pruebas**]()
+
+---
+
+### 📊 Evidencias de cierre de Sprint 3 
+✔️ Se consolidaron los reportes y gráficos clave de desempeño del Sprint 3.
+
+* [**Documento Sprint 3 Review**]()
+
+#### 📉 Burndown Chart  
+* 📂 **Evidencia:** [**Burndown Chart JIRA**]()  
+* 📂 **Evidencia:** [**Burndown Chart Manual**]()
+* 📂 **Evidencia:** [**Burndown Chart Wiki**]()
+
+#### 📈 Velocity Chart  
+* 📂 **Evidencia:** [**Velocity Chart JIRA**]()  
+* 📂 **Evidencia:** [**Velocity Chart Manual Excel**]()
+* 📂 **Evidencia:** [**Velocity Chart Wiki**]()
+
+#### 💰 Value Chart  
+* 📂 **Evidencia:** [**Value Chart Manual Excel**]()
+* 📂 **Evidencia:** [**Value Chart Wiki**]()
+
+#### 🚀 Release Burndown Chart  
+* 📂 **Evidencia:** [**Release Burndown Chart Backupl**]()
+* 📂 **Evidencia:** [**Release Burndown Chart JIRA**]() 
+* 📂 **Evidencia:** [**Release Burndown Chart Wiki**]()
+
+#### 🧪 Code Coverage  
+* 📂 **Evidencia:** [**Code Coverage Chart Backup**]() 
+* 📂 **Evidencia:** [**Code Coverage Chart Wiki**]() 
+* 📂 **Evidencia:** [**Coverage Report Backend**]()
+* 📂 **Evidencia:** [**Coverage Report Frontend Web**]()
+* 📂 **Evidencia:** [**Coverage Report Frontend Mobile**]()
+
+#### 🔁 Retrospectiva del Sprint  
+* 📂 **Evidencia:** [**Video Retrospectiva Sprint 3**]()
+* 📂 **Evidencia:** [**Retrospectiva Sprint 3 - Wiki**]()
+* 📂 **Evidencia:** [**Enlace a MIRO**]()
+
+
+---
+
+### 📚 Documentación del Producto Final
+
+#### Documentación técnica del producto 
+* 📂 **Evidencia:** [**Documentación Técnica Backend**]()
+* 📂 **Evidencia:** [**Documentación Técnica Frontend Web**]()
+* 📂 **Evidencia:** [**Documentación Técnica Frontend Mobile**]()
+
+#### 📘 Instructivo de usuario para el uso del producto 
+* 📂 **Evidencia:** [**Manual de Usuario Web y Mobile**]()
+
+---
+
+### 🗂️ Tablero del Proyecto 
+* 📂 **Evidencia:** [**Tablero Sprint Backlog en JIRA - Proyecto final 2 con Avances de Actividades y Reportes de Sprint**](https://uniandes-proyecto-final-1-grupo-21.atlassian.net/jira/software/c/projects/RPFG2/boards/68)
+* 📂 **Evidencia:** [**Tablero Sprint Backlog en JIRA - Proyecto final 1**](https://proyecto-final-grupo-21-andes.atlassian.net/jira/software/projects/PFG2/boards/1/backlog) 
+* 📂 **Evidencia:** [**Tablero Team Planning Github Projects**](https://github.com/users/lesmesl/projects/3/views/1)
+
+---
+
+### 🎥 Video con Evidencias y Funcionalidad
+
+Se realizó un showcase técnico que evidencia el desarrollo funcional del Sprint 3, incluyendo flujos de usuario, arquitectura, automatización, pruebas y despliegue.  
+* 📂 **Evidencia:** [**Video en VoiceThread Entrega 7 Semana 7 Proyecto Final 2**]()
+* 📂 **Evidencia:** [**Video Demostración Funcionalidades Implementadas del Sprint 3**]()
