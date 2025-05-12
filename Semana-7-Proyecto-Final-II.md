@@ -66,26 +66,26 @@ Se realizaron pruebas unitarias y de integración en todos los módulos.
 * [**Documento Sprint 3 Review**](https://github.com/lesmesl/Proyecto-Final-Grupo-21/wiki/Sprint-3-Review)
 
 #### 📉 Burndown Chart  
-* 📂 **Evidencia:** [**Burndown Chart JIRA**]()  
-* 📂 **Evidencia:** [**Burndown Chart Manual**]()
+* 📂 **Evidencia:** [**Burndown Chart JIRA**](https://uniandes-proyecto-final-1-grupo-21.atlassian.net/jira/software/c/projects/RPFG2/boards/68/reports/burndown-chart?sprint=69)  
+* 📂 **Evidencia:** [**Burndown Chart Manual**](https://uniandes-my.sharepoint.com/:x:/g/personal/i_sinning_uniandes_edu_co/EdxuEVouSGJPm2-515wO3CsBQZbUET52ns9xvnFs6VrKNg?e=rLpFZL&nav=MTVfezAwMDAwMDAwLTAwMDEtMDAwMC0wMDAwLTAwMDAwMDAwMDAwMH0)
 * 📂 **Evidencia:** [**Burndown Chart Wiki**](https://github.com/lesmesl/Proyecto-Final-Grupo-21/wiki/Burndown-Chart-Sprint-3)
 
 #### 📈 Velocity Chart  
-* 📂 **Evidencia:** [**Velocity Chart JIRA**]()  
-* 📂 **Evidencia:** [**Velocity Chart Manual Excel**]()
+* 📂 **Evidencia:** [**Velocity Chart JIRA**](https://uniandes-proyecto-final-1-grupo-21.atlassian.net/jira/software/c/projects/RPFG2/boards/68/reports/velocity)  
+* 📂 **Evidencia:** [**Velocity Chart Manual Excel**](https://uniandes-my.sharepoint.com/:x:/g/personal/i_sinning_uniandes_edu_co/EdxuEVouSGJPm2-515wO3CsBQZbUET52ns9xvnFs6VrKNg?e=65qi2R&nav=MTVfezAwMDAwMDAwLTAwMDEtMDAwMC0wMjAwLTAwMDAwMDAwMDAwMH0)
 * 📂 **Evidencia:** [**Velocity Chart Wiki**](https://github.com/lesmesl/Proyecto-Final-Grupo-21/wiki/Velocity-Chart-Sprint-3)
 
 #### 💰 Value Chart  
-* 📂 **Evidencia:** [**Value Chart Manual Excel**]()
+* 📂 **Evidencia:** [**Value Chart Manual Excel**](https://uniandes-my.sharepoint.com/:x:/g/personal/i_sinning_uniandes_edu_co/EdxuEVouSGJPm2-515wO3CsBQZbUET52ns9xvnFs6VrKNg?e=4nqmLh&nav=MTVfezAwMDAwMDAwLTAwMDEtMDAwMC0wMTAwLTAwMDAwMDAwMDAwMH0)
 * 📂 **Evidencia:** [**Value Chart Wiki**](https://github.com/lesmesl/Proyecto-Final-Grupo-21/wiki/Value-Chart-Sprint-3)
 
 #### 🚀 Release Burndown Chart  
-* 📂 **Evidencia:** [**Release Burndown Chart Backupl**]()
-* 📂 **Evidencia:** [**Release Burndown Chart JIRA**]() 
+* 📂 **Evidencia:** [**Release Burndown Chart Backup**](https://uniandes-my.sharepoint.com/:x:/g/personal/i_sinning_uniandes_edu_co/EdxuEVouSGJPm2-515wO3CsBQZbUET52ns9xvnFs6VrKNg?e=ElXzSJ&nav=MTVfezAwMDAwMDAwLTAwMDEtMDAwMC0wMzAwLTAwMDAwMDAwMDAwMH0)
+* 📂 **Evidencia:** [**Release Burndown Chart JIRA**](https://uniandes-proyecto-final-1-grupo-21.atlassian.net/jira/software/c/projects/RPFG2/boards/68/reports/version-report?version=10002) 
 * 📂 **Evidencia:** [**Release Burndown Chart Wiki**](https://github.com/lesmesl/Proyecto-Final-Grupo-21/wiki/Release-Burndown-Chart-Sprint-3)
 
 #### 🧪 Code Coverage  
-* 📂 **Evidencia:** [**Code Coverage Chart Backup**]() 
+* 📂 **Evidencia:** [**Code Coverage Chart Backup**](https://uniandes-my.sharepoint.com/:x:/g/personal/i_sinning_uniandes_edu_co/EdxuEVouSGJPm2-515wO3CsBQZbUET52ns9xvnFs6VrKNg?e=f2KFEX&nav=MTVfezAwMDAwMDAwLTAwMDEtMDAwMC0wNDAwLTAwMDAwMDAwMDAwMH0) 
 * 📂 **Evidencia:** [**Code Coverage Chart Wiki**](https://github.com/lesmesl/Proyecto-Final-Grupo-21/wiki/Code-Coverage-Chart-Sprint-3) 
 * 📂 **Evidencia:** [**Coverage Report Backend**]()
 * 📂 **Evidencia:** [**Coverage Report Frontend Web**]()
@@ -94,7 +94,7 @@ Se realizaron pruebas unitarias y de integración en todos los módulos.
 #### 🔁 Retrospectiva del Sprint  
 * 📂 **Evidencia:** [**Video Retrospectiva Sprint 3**]()
 * 📂 **Evidencia:** [**Retrospectiva Sprint 3 - Wiki**](https://github.com/lesmesl/Proyecto-Final-Grupo-21/wiki/Retrospectiva-Sprint-3)
-* 📂 **Evidencia:** [**Enlace a MIRO**]()
+* 📂 **Evidencia:** [**Enlace a MIRO**](https://miro.com/app/board/uXjVLo4iunE=/?share_link_id=601397152613)
 
 
 ---
