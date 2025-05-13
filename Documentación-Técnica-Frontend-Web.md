@@ -30,23 +30,20 @@ Se informa a los Stakeholders **toda** la información técnica del **Frontend W
 
 | Aspecto | Descripción |
 |---------|-------------|
-| **Framework** | Angular 19 (stand-alone components) + Vite plugin (`@analogjs/vite-plugin-angular`) |
-| **Paradigma** | SPA modular con carga perezosa por dominio funcional |
+| **Framework** | Angular 19 |
+| **Paradigma** | Modular por dominio funcional |
 | **Roles Cubiertos** | Fabricantes, Vendedores, Administradores, Gerentes y Logística|
 | **Funciones Principales** | Registro/autenticación, creación y carga de productos, creación y gestión de planes de venta, dashboards de roles, búsqueda de productos, consulta de reporte de desempeño |
 | **Persistencia** | HTTPS ⇄ Backend API + AWS API Gateway (JWT Bearer) |
 | **i18n** | `ngx-translate` (`es` / `en`) |
-| **UI Kit** | Angular Material 19, Bootstrap 5.3, FontAwesome 6 |
+| **UI Kit** | Angular Material 19, Bootstrap 5.3 |
 | **Notificaciones** | `ngx-toastr` |
 | **Pruebas** | Unitarias/integración (Karma + Jasmine),  cobertura ≥ 80 %, E2E (Playwright) |
 | **CI/CD** | GitHub Actions → lint → test → build → deploy (AWS Amplify) |
 
 ---
 
-## Arquitectura
 ## Arquitectura del Sistema
-El sistema se diseñó utilizando Figma para diagramar el prototipo de la solución para visualizar la **arquitectura** propuesta para el desarrollo de la solución, que garantice la **disponibilidad, escalabilidad y desempeño del sistema**.
-
 ### 🔹 **Componentes Principales**
 1. **Frontend Web**: Angular 
 2. **Backend**: FastAPI + PostgreSQL + AWS Lambda.
@@ -70,9 +67,8 @@ El sistema se diseñó utilizando Figma para diagramar el prototipo de la soluci
 ### Principios Aplicados
 * Stand-alone Components → menos boilerplate, mejor tree-shaking.
 * RxJS con Observables fuertemente tipados.
-* Guards & Interceptors para rutas protegidas y manejo global de errores.
-* Lazy Loading → Time-to-Interactive bajo.
-* SOLID / DRY en modelos y servicios.
+* Guards para rutas protegidas y manejo global de errores.
+* Modelos y servicios.
 
 ## Estructura de Carpetas proyecto-final-web/
 ```text
@@ -86,7 +82,6 @@ El sistema se diseñó utilizando Figma para diagramar el prototipo de la soluci
 │  │  └─ app.config.ts        # Config global
 │  ├─ assets/
 │  │  └─ i18n/                # es.json | en.json
-│  ├─ environments/           # Variables de entorno
 │  └─ styles.scss
 ```
 
@@ -129,7 +124,7 @@ E2E | Playwright specs: manufacturer-product-full-flow.spec.ts, seller-sales-pla
 Proyecto | BaseURL | Flujo Validado
 -- | -- | --
 Local | http://localhost:4200 | Registro vendedor, subida producto, autorización admin.
-Producción | https://main.<hash>.amplifyapp.com | Smoke post-deploy
+Producción | [https://main.<hash>.amplifyapp.com](https://main.d2sk28qnzn31cz.amplifyapp.com/) | Smoke post-deploy
 
 ## Dependencias y Versionado
 * [**Dependencias del Proyecto**](https://github.com/Mayistikar/Proyecto-Final-FE-Web/blob/main/package.json)  
