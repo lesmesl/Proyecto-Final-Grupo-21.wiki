@@ -117,14 +117,14 @@ E2E | Playwright specs: manufacturer-product-full-flow.spec.ts, seller-sales-pla
 
 ## Pruebas y Calidad
 ###  Unitarias — Karma + Jasmine
-* Cobertura mínima 80 % (npm run coverage).
+* Cobertura mínima 80 %.
 * Mocks con jasmine-auto-spies.
 * Pruebas de pipes, guards, componentes y servicios.
 ### E2E — Playwright
 Proyecto | BaseURL | Flujo Validado
 -- | -- | --
-Local | http://localhost:4200 | Registro vendedor, subida producto, autorización admin.
-Producción | [https://main.<hash>.amplifyapp.com](https://main.d2sk28qnzn31cz.amplifyapp.com/) | Smoke post-deploy
+Local | http://localhost:4200 | Todos Validados
+Producción | [https://main.<hash>.amplifyapp.com](https://main.d2sk28qnzn31cz.amplifyapp.com/) | Todos Validados
 
 ## Dependencias y Versionado
 * [**Dependencias del Proyecto**](https://github.com/Mayistikar/Proyecto-Final-FE-Web/blob/main/package.json)  
@@ -136,5 +136,5 @@ Producción | [https://main.<hash>.amplifyapp.com](https://main.d2sk28qnzn31cz.a
    * [**Repositorio Frontend Web con Workflows CI/CD**](https://github.com/Mayistikar/Proyecto-Final-FE-Web/tree/main/.github/workflows)
 
 ## Ejecución & Despliegue
-* [**README**]https://github.com/Mayistikar/Proyecto-Final-FE-Web/blob/main/README.md
+* [**README**](https://github.com/Mayistikar/Proyecto-Final-FE-Web/blob/main/README.md)
 
