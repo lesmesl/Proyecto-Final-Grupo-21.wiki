@@ -4,24 +4,6 @@
 
 ---
 
-## Tabla de Contenido
-1. [Propósito](#propósito)  
-2. [Resumen Ejecutivo](#resumen-ejecutivo)  
-3. [Arquitectura](#arquitectura)  
-4. [Estructura de Carpetas](#estructura-de-carpetas)  
-5. [Listado Completo de Artefactos](#listado-completo-de-artefactos)  
-6. [Internacionalización (i18n)](#internacionalización-i18n)  
-7. [Estilos & UX](#estilos--ux)  
-8. [Gestión de Estado, Seguridad y Rendimiento](#gestión-de-estado-seguridad-y-rendimiento)  
-9. [Pruebas y Calidad](#pruebas-y-calidad)  
-10. [Dependencias y Versionado](#dependencias-y-versionado)  
-11. [Automatización CI/CD](#automatización-cicd)  
-12. [Guías de Contribución](#guías-de-contribución)  
-13. [Ejecución Local & Despliegue](#ejecución-local--despliegue)  
-14. [Roadmap Próximos Pasos](#roadmap-próximos-pasos)  
-
----
-
 Se informa a los Stakeholders **toda** la información técnica del **Frontend Web** para facilitar onboarding, revisiones de código, auditorías de calidad y transferencias de conocimiento.
 
 ---
