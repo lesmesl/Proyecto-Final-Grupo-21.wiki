@@ -1,13 +1,13 @@
+# Documentación Técnica Proyecto CCP
+---
+# Documentación Técnica — **Backend** del Proyecto CCP
+---
+# Documentación Técnica — **Frontend Mobile** del Proyecto CCP
+---
 # Documentación Técnica — **Frontend Web** del Proyecto CCP
-*Versión 1.0 — 13 de mayo de 2025*  
-**Grupo 21 — MISO**
-
 ---
-
 Se informa a los Stakeholders **toda** la información técnica del **Frontend Web** para facilitar onboarding, revisiones de código, auditorías de calidad y transferencias de conocimiento.
-
 ---
-
 ## Resumen Ejecutivo de implementaciones y tecnologías 
 
 | Aspecto | Descripción |
