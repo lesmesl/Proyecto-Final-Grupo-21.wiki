@@ -6,7 +6,7 @@
 ---
 # Documentación Técnica — **Frontend Web** del Proyecto CCP
 ---
-Se informa a los Stakeholders **toda** la información técnica del **Frontend Web** para facilitar onboarding, revisiones de código, auditorías de calidad y transferencias de conocimiento.
+* Se informa a los Stakeholders **toda** la información técnica del **Frontend Web** para facilitar onboarding, revisiones de código, auditorías de calidad y transferencias de conocimiento.
 ---
 ## Resumen Ejecutivo de implementaciones y tecnologías 
 
