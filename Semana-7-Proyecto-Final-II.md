@@ -52,10 +52,10 @@ Se realizaron pruebas unitarias y de integración en todos los módulos.
 * 📂 **Evidencia:** [**Tests Frontend Mobile**](https://github.com/Mayistikar/proyecto-final-fe-app/blob/main/src/app/app.component.spec.ts)  
 * 📂 **Evidencia:** [**Coverage Frontend Mobile**]()
 * **API Postman**
-* 📂 **Evidencia:** [**Colecciones en Postman**]()
+* 📂 **Evidencia:** [**Colecciones en Postman**](https://www.postman.com/galactic-satellite-509555/proyecto-final/collection/qep7e3z/backend-proyecto-final-v2?action=share&source=copy-link&creator=30632007)
 * **Ejecución de Estrategia de Pruebas**
 * 📂 **Evidencia:** [**Resultados de Pruebas de Cargas - Estrategia de Pruebas**](https://github.com/user-attachments/files/19932035/resultados_carga.pdf)
-* 📂 **Evidencia:** [**Resultados de Pruebas E2E - Estrategia de Pruebas**]()
+* 📂 **Evidencia:** [**Resultados de Pruebas E2E - Estrategia de Pruebas**](https://github.com/lesmesl/Proyecto-Final-Grupo-21/wiki/Pruebas-E2E-con-Playwright)
 * 📂 **Evidencia:** [**Resultados de Pruebas de Accesibilidad con AxE - Estrategia de Pruebas**]()
 
 ---
