@@ -15,7 +15,7 @@ Durante la séptima semana del proyecto se finalizó exitosamente el Sprint 3. S
    * [**Enlace Repositorio Frontend Web**](https://github.com/Mayistikar/Proyecto-Final-FE-Web)
    * [**Repositorio Frontend Web Actions CI/CD**](https://github.com/Mayistikar/Proyecto-Final-FE-Web/actions)
    * [**Repositorio Frontend Web con Workflows CI/CD**](https://github.com/Mayistikar/Proyecto-Final-FE-Web/tree/main/.github/workflows)
-* 📂 **Evidencia:** [**Ambiente de trabajo DevOps Frontend Mobile**](https://fe-app-v1.s3.us-east-2.amazonaws.com/apk/app-debug+(1).apk)
+* 📂 **Evidencia:** [**Ambiente de trabajo DevOps Frontend Mobile**]()
    * [**Enlace Repositorio Frontend Mobile**](https://github.com/Mayistikar/proyecto-final-fe-app)
    * [**Repositorio Frontend Mobile Actions CI/CD**](https://github.com/Mayistikar/proyecto-final-fe-app/actions)
    * [**Repositorio Frontend Mobile con Workflows CI/CD**](https://github.com/Mayistikar/proyecto-final-fe-app/tree/main/.github/workflows)
@@ -42,15 +42,12 @@ Se realizaron pruebas unitarias y de integración en todos los módulos.
 * **Backend**
 * 📂 **Evidencia:** [**Actions Backend**](https://github.com/lesmesl/Proyecto-Final-FE-backend/actions)
 * 📂 **Evidencia:** [**Tests Backend**](https://github.com/lesmesl/Proyecto-Final-FE-backend/tree/main/tests)  
-* 📂 **Evidencia:** [**Coverage Backend**]()
 * **Frontend Web**
 * 📂 **Evidencia:** [**Actions Frontend Web**](https://github.com/Mayistikar/Proyecto-Final-FE-Web/actions/workflows/merge-to-develop.yml)
 * 📂 **Evidencia:** [**Tests Frontend Web**](https://github.com/Mayistikar/Proyecto-Final-FE-Web/blob/main/src/app/app.component.spec.ts)  
-* 📂 **Evidencia:** [**Coverage Frontend Web**]()
 * **Frontend Mobile**
 * 📂 **Evidencia:** [**Actions Frontend Mobile**](https://github.com/Mayistikar/proyecto-final-fe-app/actions/workflows/develop.yml)
 * 📂 **Evidencia:** [**Tests Frontend Mobile**](https://github.com/Mayistikar/proyecto-final-fe-app/blob/main/src/app/app.component.spec.ts)  
-* 📂 **Evidencia:** [**Coverage Frontend Mobile**]()
 * **API Postman**
 * 📂 **Evidencia:** [**Colecciones en Postman**](https://www.postman.com/galactic-satellite-509555/proyecto-final/collection/qep7e3z/backend-proyecto-final-v2?action=share&source=copy-link&creator=30632007)
 * **Ejecución de Estrategia de Pruebas**
@@ -87,24 +84,18 @@ Se realizaron pruebas unitarias y de integración en todos los módulos.
 #### 🧪 Code Coverage  
 * 📂 **Evidencia:** [**Code Coverage Chart Backup**](https://uniandes-my.sharepoint.com/:x:/g/personal/i_sinning_uniandes_edu_co/EdxuEVouSGJPm2-515wO3CsBQZbUET52ns9xvnFs6VrKNg?e=f2KFEX&nav=MTVfezAwMDAwMDAwLTAwMDEtMDAwMC0wNDAwLTAwMDAwMDAwMDAwMH0) 
 * 📂 **Evidencia:** [**Code Coverage Chart Wiki**](https://github.com/lesmesl/Proyecto-Final-Grupo-21/wiki/Code-Coverage-Chart-Sprint-3) 
-* 📂 **Evidencia:** [**Coverage Report Backend**]()
-* 📂 **Evidencia:** [**Coverage Report Frontend Web**]()
-* 📂 **Evidencia:** [**Coverage Report Frontend Mobile**]()
+
 
 #### 🔁 Retrospectiva del Sprint  
 * 📂 **Evidencia:** [**Video Retrospectiva Sprint 3**]()
 * 📂 **Evidencia:** [**Retrospectiva Sprint 3 - Wiki**](https://github.com/lesmesl/Proyecto-Final-Grupo-21/wiki/Retrospectiva-Sprint-3)
 * 📂 **Evidencia:** [**Enlace a MIRO**](https://miro.com/app/board/uXjVLo4iunE=/?share_link_id=601397152613)
-
-
 ---
 
 ### 📚 Documentación del Producto Final
 
 #### Documentación técnica del producto 
-* 📂 **Evidencia:** [**Documentación Técnica Backend**](https://github.com/lesmesl/Proyecto-Final-Grupo-21/wiki/Documentaci%C3%B3n-T%C3%A9cnica-Backend)
-* 📂 **Evidencia:** [**Documentación Técnica Frontend Web**](https://github.com/lesmesl/Proyecto-Final-Grupo-21/wiki/Documentaci%C3%B3n-T%C3%A9cnica-Frontend-Web)
-* 📂 **Evidencia:** [**Documentación Técnica Frontend Mobile**](https://github.com/lesmesl/Proyecto-Final-Grupo-21/wiki/Documentaci%C3%B3n-T%C3%A9cnica-Frontend-Mobile)
+* 📂 **Evidencia:** [**Documentación Técnica Backend, Mobile y Web**](https://github.com/lesmesl/Proyecto-Final-Grupo-21/wiki/Documentaci%C3%B3n-T%C3%A9cnica-Proyecto-CCP)
 
 #### 📘 Instructivo de usuario para el uso del producto 
 * 📂 **Evidencia:** [**Manual de Usuario Web y Mobile**](https://github.com/lesmesl/Proyecto-Final-Grupo-21/wiki/Manual-de-Usuario-Web-y-Mobile)
