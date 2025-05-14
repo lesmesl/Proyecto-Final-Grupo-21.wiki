@@ -14,7 +14,7 @@ El proyecto **CCP Store** requiere validar, mediante pruebas E2E automatizadas, 
 
 ---
 
-## Objetivo SMART
+## Objetivo de la Prueba E2E
 | Criterio | Descripción |
 |----------|-------------|
 | **Específico** | Implementar suites Playwright que ejerzan en un componente aleatorio seleccionados en web y móvil. |
@@ -28,9 +28,9 @@ El proyecto **CCP Store** requiere validar, mediante pruebas E2E automatizadas, 
 ## Entorno y Herramientas
 | Herramienta | Versión | Propósito |
 |-------------|---------|-----------|
-| **Playwright** | 1.41 | Orquestación de pruebas E2E y reporter HTML |
-| **Node.js** | 20  | Entorno de ejecución |
-| **@faker-js/faker** | 8| Datos dinámicos (emails, nombres, etc.) |
+| **Playwright** | 1.52.0 | Orquestación de pruebas E2E y reporter HTML |
+| **Node.js** | 22.15.17 | Entorno de ejecución |
+| **@faker-js/faker** | 8.4.1| Datos dinámicos (emails, nombres, etc.) |
 | **Browsers** | Chromium (desktop) · iPhone 12 (emulación) | Targets web y móvil |
 | **CI/Local** | Windows 10 + VS Code | Ejecución local y prod, integración futura a CI |
 
@@ -49,11 +49,6 @@ El proyecto **CCP Store** requiere validar, mediante pruebas E2E automatizadas, 
 ## Diseño de Casos E2E
 | **Spec** | **Flujo validado** | **Dispositivo** |
 |---------|-------------------|-----------------|
-| `admin-role-flow.spec.ts` | Alta de admin → asignación de rol | Desktop |
-| `login-roles.spec.ts` | Login multi-rol → redirección | Desktop |
-| `manufacturer-registration-flow.spec.ts` | Registro de fabricante → aprobación → login | Desktop |
-| `manufacturer-product-full-flow.spec.ts` | Crear & editar producto | Desktop |
-| `seller-registration-flow.spec.ts` | Registro de vendedor → login | Desktop |
 | `seller-sales-plan-full-flow.spec.ts` | Creación de plan de ventas completo | Desktop |
 | `client-registration-flow.spec.ts` | Registro y login de cliente | iPhone 14 |
 
@@ -69,9 +64,34 @@ El proyecto **CCP Store** requiere validar, mediante pruebas E2E automatizadas, 
 | **Éxito global** | **>90 %** |
 
 
-[Reporte Web](https://uniandes-my.sharepoint.com/:u:/g/personal/i_sinning_uniandes_edu_co/EcqIkonaQtNLirurtE3CS0YBoKcaQ_ehvf3xY-ReEa7spA?e=9ABsM5)
-[Reporte Mobile](https://uniandes-my.sharepoint.com/:u:/g/personal/i_sinning_uniandes_edu_co/EWMOtaedhkdMiS72Y0xhseYBppvGHIOJXQaBxQufXC7UOg?e=CMJc6d)
+* [Reporte Web](https://uniandes-my.sharepoint.com/:u:/g/personal/i_sinning_uniandes_edu_co/EcqIkonaQtNLirurtE3CS0YBoKcaQ_ehvf3xY-ReEa7spA?e=9ABsM5)
+* [Reporte Mobile](https://uniandes-my.sharepoint.com/:u:/g/personal/i_sinning_uniandes_edu_co/EWMOtaedhkdMiS72Y0xhseYBppvGHIOJXQaBxQufXC7UOg?e=CMJc6d)
+
 ---
+
+## **Flujos Validados**
+
+### **Flujo Web**
+
+#### **1. Seller Sales Plan Full Flow**
+- **Objetivo:** Evaluar la creación, visualización y edición completa de planes de ventas por parte del vendedor.
+- **Alcance Técnico:** 
+  - Generación de planes de ventas nuevos.
+  - Validación de campos y reglas de negocio.
+  - Edición y actualización de planes existentes.
+  - Confirmación visual y mensajes informativos.
+
+---
+
+### **Flujo Móvil**
+
+#### **1. Client Registration Flow (Mobile)**
+- **Objetivo:** Confirmar la funcionalidad integral del registro e inicio de sesión del cliente en aplicación móvil (Ionic).
+- **Alcance Técnico:** 
+  - Navegación entre pantallas (login ↔ register).
+  - Completar formulario con validaciones estrictas.
+  - Manejo correcto de mensajes de confirmación y errores.
+
 
 ## Evidencias Adjuntas
 | Caso | Captura pantalla | Video / Trace |
@@ -82,9 +102,9 @@ El proyecto **CCP Store** requiere validar, mediante pruebas E2E automatizadas, 
 ---
 
 ## Conclusionesde las pruenas
-* El sistema alcanzó **estabilidad total** en los flujos principales: registro, login, y gestion de usuarios vitales para el sistema . 
+* El proceso de pruebas E2E llevado a cabo con Playwright ha sido exitoso en validar completamente los flujos críticos y positivos definidos para la plataforma CCP Store, proporcionando resultados altamente confiables y evidenciando la estabilidad funcional del sistema en los entornos probados.
+* El sistema alcanzó **estabilidad total** en los flujos principales: registro, login, y gestion de usuarios vitales para el sistema. 
 * El objetivo **≥ 90 %** se alcanzó lo esperado con éxito**.  
-
 
 ---
 
