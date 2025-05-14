@@ -3,7 +3,6 @@
 **Versión:** 1.0  
 **Proyecto:** CCP Store  
 **Equipo:** Grupo 21  
-**Fecha de publicación:** Mayo 2025  
 ---
 
 Bienvenido a **CCP Store**, la plataforma tecnológica diseñada para fabricantes, vendedores, administradores y clientes del ecosistema de productos de consumo masivo.  
