@@ -63,9 +63,25 @@ El proyecto **CCP Store** requiere validar, mediante pruebas E2E automatizadas, 
 | **Tests aprobados** | 7 |
 | **Éxito global** | **>90 %** |
 
+### Pruebas Web
+Se ejecutaron satisfactoriamente pruebas automatizadas para múltiples flujos clave del sistema en su versión web (Angular), incluyendo:
+Registro e inicio de sesión por rol específico.
+Gestión completa por parte del usuario.
+Creación y modificación del plan de ventas por vendedores.
+Resultado: pruebas web ejecutadas exitosamente. El sistema respondió correctamente en todos los casos planteados, mostrando estabilidad y fiabilidad en los flujo principal del negocio.
+* [**Reporte Web**](https://uniandes-my.sharepoint.com/:f:/g/personal/i_sinning_uniandes_edu_co/Ehs0ENgQ1xBEjhvk04cpk90B0vYehue7t1z0KpuwBk6kdw?e=iUNPt1)
+  * [**Carpeta Test Web**](https://github.com/isinning1/pruebas-e2e-playwright/tree/main/tests/tests)
+  * [**Archivo Test Flujo E2E Web**](https://github.com/isinning1/pruebas-e2e-playwright/blob/main/tests/tests/seller-sales-plan-full-flow.spec.ts)
+  * [**Video Test Flujo E2E Web**](https://github.com/user-attachments/assets/4b267b44-c64d-47eb-931e-961f825acb07)
 
-* [**Reporte Web**](https://uniandes-my.sharepoint.com/:u:/g/personal/i_sinning_uniandes_edu_co/EcqIkonaQtNLirurtE3CS0YBoKcaQ_ehvf3xY-ReEa7spA?e=9ABsM5)
-* [**Reporte Mobile**](https://uniandes-my.sharepoint.com/:u:/g/personal/i_sinning_uniandes_edu_co/EWMOtaedhkdMiS72Y0xhseYBppvGHIOJXQaBxQufXC7UOg?e=CMJc6d)
+### Pruebas Móviles
+Se realizaron pruebas E2E en la versión móvil desarrollada con Ionic, especialmente en:
+Registro e inicio de sesión del cliente.
+Resultado: 90% de éxito.
+* [**Reporte Mobile**](https://uniandes-my.sharepoint.com/:f:/g/personal/i_sinning_uniandes_edu_co/EtyOaLVsDIhMlDMYcTpHKK8B3Zv2KEYs_pzpelMP4uGMxg?e=JGsrRf)
+  * [**Carpeta Test Mobile**](https://github.com/isinning1/pruebas-e2e-playwright/tree/main/tests/mobile)
+  * [**Archivo  Test Flujo E2E Mobile**](https://github.com/isinning1/pruebas-e2e-playwright/blob/main/tests/mobile/client-registration-flow.spec.ts)
+  * [**Video Test Flujo E2E Mobile**](https://github.com/user-attachments/assets/f479a248-f2af-4762-a2e7-095876831fe2)
 
 ---
 
@@ -97,14 +113,12 @@ El proyecto **CCP Store** requiere validar, mediante pruebas E2E automatizadas, 
 | Caso | Captura pantalla | Video / Trace |
 |------|------------------|---------------|
 | Seller Sales Plan Flow | ![Resultados de Prueba Seller Sales Plan](https://github.com/user-attachments/assets/baefe473-a5a8-49b4-80cc-5488ae82dbdc)| [Ver video](https://github.com/user-attachments/assets/4b267b44-c64d-47eb-931e-961f825acb07)|
-| Client register Flow (móvil) | ![Resutlados de Prueba Client Registration](https://github.com/user-attachments/assets/a041a17c-c81d-4d0e-acef-c5536215d9ce)| [Ver video](https://github.com/user-attachments/assets/f479a248-f2af-4762-a2e7-095876831fe2)|
+| Client register Flow (móvil) | ![Resultados de Prueba Client Registration](https://github.com/user-attachments/assets/a041a17c-c81d-4d0e-acef-c5536215d9ce)| [Ver video](https://github.com/user-attachments/assets/f479a248-f2af-4762-a2e7-095876831fe2)|
 
 ---
 
-## Conclusionesde las pruenas
-* El proceso de pruebas E2E llevado a cabo con Playwright ha sido exitoso en validar completamente los flujos críticos y positivos definidos para la plataforma CCP Store, proporcionando resultados altamente confiables y evidenciando la estabilidad funcional del sistema en los entornos probados.
-* El sistema alcanzó **estabilidad total** en los flujos principales: registro, login, y gestion de usuarios vitales para el sistema. 
-* El objetivo **≥ 90 %** se alcanzó lo esperado con éxito**.  
+## Conclusiones de las pruenas
+El proceso de pruebas automatizadas End-to-End (E2E) ejecutado con Playwright ha validado exitosamente los flujos críticos y positivos definidos para la plataforma CCP Store. Los resultados obtenidos demuestran un alto nivel de confiabilidad y aseguran la estabilidad funcional del sistema en los entornos evaluados. Se logró estabilidad total especialmente en los flujos clave, tales como el registro, inicio de sesión y la gestión de usuarios, fundamentales para el funcionamiento del sistema. Finalmente, se cumplió satisfactoriamente con el objetivo planteado, alcanzando y superando el umbral esperado del 90 % de éxito.
 
 ---
 
