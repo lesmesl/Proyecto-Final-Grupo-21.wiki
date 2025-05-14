@@ -17,8 +17,9 @@ De acuerdo  a la evolución del sprint, en el siguiente gráfico se representa l
 | Sprint 2  | 42               |
 | Sprint 3  | 0                |
 
-* ![Release Burndown JIRA](https://github.com/user-attachments/assets/938cd186-df70-4f6a-ad55-2c1b1b03a6d6)
+
 * ![Release Burndown Chart](https://github.com/user-attachments/assets/938cd186-df70-4f6a-ad55-2c1b1b03a6d6)
+* [Release Burndown JIRA](https://uniandes-proyecto-final-1-grupo-21.atlassian.net/jira/software/c/projects/RPFG2/boards/68/reports/version-report?version=10002)
 
 ### Interpretación del Gráfico
 
