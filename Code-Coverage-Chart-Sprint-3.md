@@ -26,6 +26,10 @@ En **CCP**, la cobertura fue abordada como una herramienta estratégica para gar
 
 > **Promedio global del proyecto:** **>87.7%**
 
+
+* ![Cobertura Promedio](https://github.com/user-attachments/assets/d6fb12b4-e779-4def-9e05-255a46d82247)
+* 📂 **Evidencia:** [**Code Coverage Chart Backup**](https://uniandes-my.sharepoint.com/:x:/g/personal/i_sinning_uniandes_edu_co/EdxuEVouSGJPm2-515wO3CsBQZbUET52ns9xvnFs6VrKNg?e=f2KFEX&nav=MTVfezAwMDAwMDAwLTAwMDEtMDAwMC0wNDAwLTAwMDAwMDAwMDAwMH0) 
+* 📂 **Evidencia:** [**Code Coverage Chart Wiki**](https://github.com/lesmesl/Proyecto-Final-Grupo-21/wiki/Code-Coverage-Chart-Sprint-3) 
 ---
 
 ## Análisis Detallado por Módulo
