@@ -1,1 +1,245 @@
-# Manual de Usuario Web y Mobile
+# Manual de Usuario – Plataforma CCP Store
+
+**Versión:** 1.0  
+**Proyecto:** CCP Store  
+**Equipo:** Grupo 21  
+**Fecha de publicación:** Mayo 2025  
+---
+
+Bienvenido a **CCP Store**, la plataforma tecnológica diseñada para fabricantes, vendedores, administradores y clientes del ecosistema de productos de consumo masivo.  
+Este manual tiene como objetivo acompañarte en el uso eficiente de la plataforma en sus dos interfaces principales:
+
+- **Aplicación Móvil**: diseñada para clientes finales y algunas funcionalidades de vendedores.
+- **Aplicación Web**: orientada a fabricantes, vendedores y administradores.  
+
+---
+
+
+## Sección 1: Aplicación Móvil – Cliente
+
+Disponible para dispositivos Android e iOS.  
+Permite a los clientes registrarse, explorar productos y realizar pedidos.
+
+---
+
+### Registro de Cliente en la app móvil
+
+1. Abre la aplicación móvil CCP Store
+2. Selecciona **"Registrarse como Cliente"**
+3. Diligencia tus datos personales:
+   - Nombre completo
+   - Correo electrónico
+   - Teléfono
+   - Contraseña
+4. Confirma el registro
+5. Inicia sesión para comenzar a explorar productos
+
+---
+
+### Crear Pedidos
+### Confirmación de pedidos con confirmación de Stock 
+### Visualización de Clientes Asignados 
+### Procesamiento de video para recomendaciones
+### Consulta de Entregas Programadas 
+### Consulta de ruta diaria de visitas
+### Rastreo en Tiempo Real de Entregas
+
+
+## Sección 2: Aplicación Web
+
+### Ingreso a la Plataforma
+
+1. Accede a [https://main.d2sk28qnzn31cz.amplifyapp.com/](https://main.d2sk28qnzn31cz.amplifyapp.com/)
+![Ingreso a la Plataforma](https://github.com/user-attachments/assets/0d18599b-f5ec-40aa-98bc-47b04b2cd1bc)
+2. Haz clic en el botón **"Registrarse"**
+3. Ingresa tu correo electrónico y contraseña asignado si eres Administrador
+4. Si eres Manufacturer o Seller dar click en botones correspondiente a su rol, luego serás redirigido automáticamente al **dashboard** correspondiente según tu rol:
+   - Administrador
+   - Fabricante
+   - Vendedor
+
+---
+
+### 👤 Registro de Usuarios
+
+- **Registro de Fabricante:**  
+  1. Desde la pantalla principal, selecciona **"Registro como Fabricante"**
+  2. Completa los campos: nombre completo, nombre de la empresa, RUC, país, dirección, correo, teléfono y contraseña
+  3. Envía, Confirma y espera la validación del administrador. 
+![Registro de Fabricante](https://github.com/user-attachments/assets/f2a6f0ea-e09b-40f4-8d1d-d02924e3a570)
+
+
+- **Registro de Vendedor:**  
+  1. Desde la pantalla principal, selecciona **"Registro como Vendedor"**
+  2. Completa los campos: nombre, zona, correo, teléfono y contraseña  y todos los requeridos
+  3. Al registrarte correctamente, accede a tu **dashboard de vendedor** por medio de tu email y contraseña directamente y gestiona tus planes de ventas.
+![image](https://github.com/user-attachments/assets/b80b7002-373d-4c35-a43d-e1dfb9742f8a)
+
+
+- Observación: Si eres administrador comunícate con la plataforma del sistema para solicitar la creación de un aministrador. 
+---
+
+### Dashboard del Administrador
+![Dashboard del Administrador](https://github.com/user-attachments/assets/83b058f1-df0f-4e75-bcc3-d35581105531)
+
+Una vez autenticado como administrador, tendrás acceso a las siguientes funcionalidades clave desde el panel principal:
+
+* En el menú Autorizaciones, podrás validar y autorizar fabricantes registrados que estén pendientes de aprobación. Accede a la tabla de usuarios, utiliza los filtros de búsqueda por nombre o correo electrónico, haz clic en el botón Autorizar y confirma la validación correspondiente.
+![Menú Autorizaciones](https://github.com/user-attachments/assets/52d058e8-6f3c-4927-89da-c2374ebbabb2)
+
+
+* En el menú Productos, puedes buscar y localizar productos por nombre, país de origen o ubicación en bodegas. Esta funcionalidad te permite gestionar de manera eficiente el inventario global de la plataforma.
+![Menú Productos](https://github.com/user-attachments/assets/f39345b5-cf92-4b0f-bcf2-96e02b803029)
+
+* En el menú Reportes de desempeño, tendrás acceso a información estratégica sobre tu operación: ventas totales, desempeño de vendedores, operaciones realizadas y reportes de clientes asignados. Esta sección te permitirá tomar decisiones informadas para optimizar las ventas y la distribución.
+![Menú Reportes de desempeño](https://github.com/user-attachments/assets/a960e347-6d60-418d-bed2-0fa79f9b066e)
+
+---
+
+### Dashboard del Fabricante
+![Dashboard del Fabricante](https://github.com/user-attachments/assets/459a8ad7-c355-4b6c-8d0b-0cf26d4178b4)
+
+El panel principal del fabricante ofrece herramientas intuitivas para gestionar sus productos, realizar búsquedas y mantener actualizado su inventario. A continuación, se detallan las funcionalidades disponibles:
+
+---
+
+###  Funcionalidades disponibles
+
+- Visualizas un **mensaje de bienvenida personalizado**, adaptado a tu identidad de fabricante.
+- Puedes **filtrar productos registrados** por nombre, si ya has cargado alguno previamente.
+- Consultas de forma completa **los productos que has creado**. Si aún no tienes productos, se te invita a gestionarlos.
+
+---
+
+####   Crear nuevo producto individual
+
+Puedes registrar un nuevo producto haciendo clic en el botón **"Crear producto"**. Este formulario incluye:
+
+- Nombre del producto  
+- Descripción  
+- Categoría  
+- Precio y moneda  
+- Cantidad en inventario (stock)  
+- SKU  
+- Fecha de vencimiento (si aplica)  
+- Tiempo de entrega  
+- Condiciones comerciales y de almacenamiento  
+- Bodega de destino  
+- Indicación de si el producto es perecedero
+
+Al finalizar, presiona **"Guardar"** para enviar el producto.  
+Recibirás una notificación de éxito en pantalla.
+
+![Crear Producto](https://github.com/user-attachments/assets/c1beca1a-8e0a-481f-b23b-91a9cc004cd1)
+
+---
+
+####   Consultar detalle del producto
+
+Puedes ver todos los datos registrados del producto, incluyendo imagen, nombre, descripción, categoría, inventario, condiciones y más.
+
+1. Haz clic en el botón **"Ver detalles"** junto al producto.  
+2. Visualiza toda la información completa.  
+3. Puedes **editar los datos** o simplemente regresar haciendo clic en **"Cancelar"**.
+
+![Detalle del Producto](https://github.com/user-attachments/assets/7afe9e68-29c3-4c26-8b01-72fc316e585f)
+
+---
+
+####   Editar un producto existente
+
+Puedes actualizar cualquier producto que ya hayas creado:
+
+1. Haz clic en el botón **"Editar"** correspondiente.
+2. Modifica los campos necesarios.
+3. Presiona **"Guardar cambios"** y verás un mensaje de confirmación.
+
+![Editar Producto](https://github.com/user-attachments/assets/335f96d2-b793-49d9-97f2-39fc39e34326)
+
+---
+
+####   Carga masiva de productos
+
+Optimiza tu gestión cargando múltiples productos al mismo tiempo:
+
+1. Selecciona la bodega en la que deseas almacenar los productos.  
+2. Descarga la plantilla proporcionada.  
+3. Llena la plantilla con la información de los productos.  
+4. Sube el archivo desde la misma interfaz.  
+5. Espera la validación del archivo.  
+6. Haz clic en **"Cargar"** para finalizar.  
+7. Serás redirigido al dashboard donde verás los productos ya cargados.
+
+![Carga Masiva](https://github.com/user-attachments/assets/e9e5bcdd-e2b0-4bb6-aa9d-0f5c248edd93)
+
+---
+
+### 🧾 Dashboard del Vendedor en la Web
+
+El panel principal del vendedor está diseñado para facilitar la planificación de estrategias comerciales, el seguimiento diario de actividades y el análisis del desempeño. A continuación, se describen las funcionalidades disponibles:
+
+---
+
+#### Funcionalidades principales
+
+- Visualización de un mensaje de bienvenida personalizado.
+- Creación y gestión de **Planes de Venta** con información clave para la ejecución comercial.
+- Acceso a la **Ruta de Visitas Diarias** para organizar las actividades programadas.
+- Consulta de **Estadísticas de Ventas**, con indicadores relevantes para evaluar el rendimiento.
+
+![Dashboard Vendedor](https://github.com/user-attachments/assets/2e15c1fe-fdeb-4f8c-b0a8-2c18362f094b)
+
+---
+
+#### Crear un Plan de Venta
+
+Para registrar un nuevo plan de venta:
+
+1. Haz clic en el botón **"Crear plan de venta"**.
+2. Completa el formulario con la siguiente información:
+   - Nombre del plan
+   - Objetivo diario y objetivo semanal
+   - Horario estimado de ejecución
+   - Estrategia comercial a implementar
+   - Eventos especiales o relevantes del territorio
+3. Guarda el plan para visualizarlo directamente en tu panel.
+
+![Crear Plan de Venta](https://github.com/user-attachments/assets/e2fadf89-054c-4b02-8e44-3532b1eab9d7)
+
+---
+
+#### Consultar detalles del Plan de Venta
+
+Puedes acceder al detalle de cada plan creado para revisar la información registrada. Esta vista te permite planificar de forma clara tus actividades diarias o semanales, con base en los objetivos y estrategias definidas.
+
+![Detalle Plan de Venta](https://github.com/user-attachments/assets/ae2262d7-f793-4dbc-abb5-c4c06243b445)
+
+---
+
+#### Editar un Plan de Venta
+
+Si necesitas realizar ajustes a un plan ya creado, sigue estos pasos:
+
+1. Selecciona el plan deseado desde la lista.
+2. Haz clic en **"Editar"**.
+3. Modifica los campos que consideres necesarios.
+4. Guarda los cambios para actualizar la información.
+
+![Editar Plan de Venta](https://github.com/user-attachments/assets/270995f6-e991-47c5-8908-fc54e1290674)
+
+---
+
+## Seguridad y Buenas Prácticas
+
+- Cambia tu contraseña periódicamente
+- No compartas tus credenciales con terceros
+- Cierra sesión al finalizar el uso
+
+---
+
+## Recomendaciones Finales
+
+Como desarrolladores del equipo 21, nuestro objetivo es brindarte una experiencia segura, fluida y profesional. Este manual ha sido creado para maximizar tu comprensión y disfrute de la plataforma CCP Store.  
+No dudes en comunicarte con nosotros para cualquier mejora o retroalimentación.
+
+---
