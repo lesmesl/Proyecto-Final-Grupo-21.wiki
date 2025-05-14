@@ -49,8 +49,8 @@ El proyecto **CCP Store** requiere validar, mediante pruebas E2E automatizadas, 
 ## Diseño de Casos E2E
 | **Spec** | **Flujo validado** | **Dispositivo** |
 |---------|-------------------|-----------------|
-| `seller-sales-plan-full-flow.spec.ts` | Creación de plan de ventas completo | Desktop |
-| `client-registration-flow.spec.ts` | Registro y login de cliente | iPhone 14 |
+| `seller-sales-plan-full-flow.spec.ts` | [**Creación de plan de ventas completo**](https://github.com/isinning1/pruebas-e2e-playwright/blob/main/tests/tests/seller-sales-plan-full-flow.spec.ts)| Desktop y Deploy |
+| `client-registration-flow.spec.ts` | [**Registro y login de cliente**](https://github.com/isinning1/pruebas-e2e-playwright/blob/main/tests/mobile/client-registration-flow.spec.ts) | iPhone 14 |
 
 
 ---
@@ -64,8 +64,8 @@ El proyecto **CCP Store** requiere validar, mediante pruebas E2E automatizadas, 
 | **Éxito global** | **>90 %** |
 
 
-* [Reporte Web](https://uniandes-my.sharepoint.com/:u:/g/personal/i_sinning_uniandes_edu_co/EcqIkonaQtNLirurtE3CS0YBoKcaQ_ehvf3xY-ReEa7spA?e=9ABsM5)
-* [Reporte Mobile](https://uniandes-my.sharepoint.com/:u:/g/personal/i_sinning_uniandes_edu_co/EWMOtaedhkdMiS72Y0xhseYBppvGHIOJXQaBxQufXC7UOg?e=CMJc6d)
+* [**Reporte Web**](https://uniandes-my.sharepoint.com/:u:/g/personal/i_sinning_uniandes_edu_co/EcqIkonaQtNLirurtE3CS0YBoKcaQ_ehvf3xY-ReEa7spA?e=9ABsM5)
+* [**Reporte Mobile**](https://uniandes-my.sharepoint.com/:u:/g/personal/i_sinning_uniandes_edu_co/EWMOtaedhkdMiS72Y0xhseYBppvGHIOJXQaBxQufXC7UOg?e=CMJc6d)
 
 ---
 
@@ -96,7 +96,7 @@ El proyecto **CCP Store** requiere validar, mediante pruebas E2E automatizadas, 
 ## Evidencias Adjuntas
 | Caso | Captura pantalla | Video / Trace |
 |------|------------------|---------------|
-| Seller Sales Plan Flow | ![Resultados de Prueba Seller Sales Plan ](https://github.com/user-attachments/assets/baefe473-a5a8-49b4-80cc-5488ae82dbdc)| [Ver video](https://github.com/user-attachments/assets/4b267b44-c64d-47eb-931e-961f825acb07)|
+| Seller Sales Plan Flow | ![Resultados de Prueba Seller Sales Plan](https://github.com/user-attachments/assets/baefe473-a5a8-49b4-80cc-5488ae82dbdc)| [Ver video](https://github.com/user-attachments/assets/4b267b44-c64d-47eb-931e-961f825acb07)|
 | Client register Flow (móvil) | ![Resutlados de Prueba Client Registration](https://github.com/user-attachments/assets/a041a17c-c81d-4d0e-acef-c5536215d9ce)| [Ver video](https://github.com/user-attachments/assets/f479a248-f2af-4762-a2e7-095876831fe2)|
 
 ---
