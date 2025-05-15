@@ -1,6 +1,6 @@
 # Retrospectiva Sprint 3
 **Proyecto:** CCP   
-**Fecha:** 14 de mayo de 2025  
+**Fecha:** 18 de mayo de 2025  
 **Equipo:** Irina Marcela Sinning, Andrés Peláez, Camilo Lesmes, Anderson Rodriguéz
 **Metodología:** Retrospectiva estructurada (2006)
 
