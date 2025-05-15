@@ -15,7 +15,7 @@ Durante la séptima semana del proyecto se finalizó exitosamente el Sprint 3. S
    * [**Enlace Repositorio Frontend Web**](https://github.com/Mayistikar/Proyecto-Final-FE-Web)
    * [**Repositorio Frontend Web Actions CI/CD**](https://github.com/Mayistikar/Proyecto-Final-FE-Web/actions)
    * [**Repositorio Frontend Web con Workflows CI/CD**](https://github.com/Mayistikar/Proyecto-Final-FE-Web/tree/main/.github/workflows)
-* 📂 **Evidencia:** [**Ambiente de trabajo DevOps Frontend Mobile**]()
+* 📂 **Evidencia:** [**APK Ambiente de trabajo DevOps Frontend Mobile**]()
    * [**Enlace Repositorio Frontend Mobile**](https://github.com/Mayistikar/proyecto-final-fe-app)
    * [**Repositorio Frontend Mobile Actions CI/CD**](https://github.com/Mayistikar/proyecto-final-fe-app/actions)
    * [**Repositorio Frontend Mobile con Workflows CI/CD**](https://github.com/Mayistikar/proyecto-final-fe-app/tree/main/.github/workflows)
@@ -54,7 +54,6 @@ Se realizaron pruebas unitarias y de integración en todos los módulos.
 * 📂 **Evidencia:** [**Resultados de Pruebas de Cargas - Estrategia de Pruebas**](https://github.com/user-attachments/files/19932035/resultados_carga.pdf)
 * 📂 **Evidencia:** [**Resultados de Pruebas E2E - Estrategia de Pruebas**](https://github.com/lesmesl/Proyecto-Final-Grupo-21/wiki/Pruebas-E2E-con-Playwright)
 * 📂 **Evidencia:** [**Resultados de Pruebas de Accesibilidad con AxE - Estrategia de Pruebas**]()
-
 ---
 
 ### 📊 Evidencias de cierre de Sprint 3 
@@ -89,7 +88,7 @@ Se realizaron pruebas unitarias y de integración en todos los módulos.
 #### 🔁 Retrospectiva del Sprint  
 * 📂 **Evidencia:** [**Retrospectiva Sprint 3 - Wiki**](https://github.com/lesmesl/Proyecto-Final-Grupo-21/wiki/Retrospectiva-Sprint-3)
 * 📂 **Evidencia:** [**Enlace a MIRO**](https://miro.com/app/board/uXjVLo4iunE=/?share_link_id=601397152613)
-* 📂 **Evidencia:** [**Video Retrospectiva Sprint 3**](https://uniandes-my.sharepoint.com/:v:/g/personal/i_sinning_uniandes_edu_co/ERVvAz9CrjxFuMcDpXxKY70BOugWngAh_zI0bIT7shALlw?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=JkrZ4H)
+* 📂 **Evidencia:** [**Video Retrospectiva Sprint 3**](https://uniandes-my.sharepoint.com/:v:/g/personal/i_sinning_uniandes_edu_co/EfDrzrSNF8hIlCz6Yv0g46UBnGPuofDHAtVK5NcxxaUJXQ?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=q5GJEB)
 ---
 
 ### 📚 Documentación del Producto Final
@@ -114,3 +113,4 @@ Se realizaron pruebas unitarias y de integración en todos los módulos.
 Se realizó un showcase técnico que evidencia el desarrollo funcional del Sprint 3, incluyendo flujos de usuario, arquitectura, automatización, pruebas y despliegue.  
 * 📂 **Evidencia:** [**Video en VoiceThread Entrega 7 Semana 7 Proyecto Final 2**]()
 * 📂 **Evidencia:** [**Video Demostración Funcionalidades Implementadas del Sprint 3**]()
+* 📂 **Evidencia:** [**Video Demostración Funcionalidades Web Sprint 3**]()
