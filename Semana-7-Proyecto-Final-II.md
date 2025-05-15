@@ -113,4 +113,4 @@ Se realizaron pruebas unitarias y de integración en todos los módulos.
 Se realizó un showcase técnico que evidencia el desarrollo funcional del Sprint 3, incluyendo flujos de usuario, arquitectura, automatización, pruebas y despliegue.  
 * 📂 **Evidencia:** [**Video en VoiceThread Entrega 7 Semana 7 Proyecto Final 2**]()
 * 📂 **Evidencia:** [**Video Demostración Funcionalidades Implementadas del Sprint 3**]()
-* 📂 **Evidencia:** [**Video Demostración Funcionalidades Web Sprint 3**]()
+* 📂 **Evidencia:** [**Video Demostración Funcionalidad Reporte Desempeño**](https://uniandes-my.sharepoint.com/:v:/g/personal/i_sinning_uniandes_edu_co/EU9svHWS4cRDha5VK3bHaK0BHAzCN7hPHzaa6PpD2NGJng?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=cdWCPC)
