@@ -9,10 +9,7 @@
 ## Tiempo estimado: 1.5 horas  
 **Referencia metodológica:** *Agile Retrospectives: Making Good Teams Great*, The Pragmatic Bookshelf, 2006.
 ---
-#### 🔁 Retrospectiva del Sprint  
-* 📂 **Evidencia:** [**Video Retrospectiva Sprint 3**]()
-* 📂 **Evidencia:** [**Retrospectiva Sprint 3 - Wiki**](https://github.com/lesmesl/Proyecto-Final-Grupo-21/wiki/Retrospectiva-Sprint-3)
-* 📂 **Evidencia:** [**Enlace a MIRO**](https://miro.com/app/board/uXjVLo4iunE=/?share_link_id=601397152613)
+
 
 ## Descripción del Proceso
 
@@ -82,6 +79,10 @@ Durante el Sprint 3 se ejecutaron múltiples acciones previamente identificadas 
 - **Trabajo en equipo estructurado:** La colaboración entre roles fue fluida y se respetaron acuerdos de comunicación, commits, documentación y testing.
 
 ---
+#### 🔁 Retrospectiva del Sprint  
+* 📂 **Evidencia:** [**Retrospectiva Sprint 3 - Wiki**](https://github.com/lesmesl/Proyecto-Final-Grupo-21/wiki/Retrospectiva-Sprint-3)
+* 📂 **Evidencia:** [**Enlace a MIRO**](https://miro.com/app/board/uXjVLo4iunE=/?share_link_id=601397152613)
+* 📂 **Evidencia:** [**Video Retrospectiva Sprint 3**](https://uniandes-my.sharepoint.com/:v:/g/personal/i_sinning_uniandes_edu_co/ERVvAz9CrjxFuMcDpXxKY70BOugWngAh_zI0bIT7shALlw?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=JkrZ4H)
 
 ## Cierre y Lecciones Aprendidas
 
@@ -95,7 +96,7 @@ El equipo culminó el Sprint 3 del proyecto **CCP** cumpliendo todos los entrega
 
 > Con esta retrospectiva cerramos con éxito el último sprint del proyecto, dejando una base sólida para futuros desarrollos tecnológicos en entornos colaborativos.
 
----
+--
 **Referencia metodológica:**  
 Derby, Esther y Diana Larsen. _Agile Retrospectives: Making Good Teams Great_. The Pragmatic Bookshelf, 2006.
 
