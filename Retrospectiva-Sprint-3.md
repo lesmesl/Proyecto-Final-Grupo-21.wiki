@@ -8,6 +8,9 @@
 
 ## Tiempo estimado: 1.5 horas  
 **Referencia metodológica:** *Agile Retrospectives: Making Good Teams Great*, The Pragmatic Bookshelf, 2006.
+
+![image](https://github.com/user-attachments/assets/ecdecc12-6dda-4809-a1a3-11249245d6fd)
+
 ---
 
 
