@@ -10,7 +10,10 @@
 **Referencia metodológica:** *Agile Retrospectives: Making Good Teams Great*, The Pragmatic Bookshelf, 2006.
 
 ![image](https://github.com/user-attachments/assets/ecdecc12-6dda-4809-a1a3-11249245d6fd)
-
+#### 🔁 Retrospectiva del Sprint  
+* 📂 **Evidencia:** [**Retrospectiva Sprint 3 - Wiki**](https://github.com/lesmesl/Proyecto-Final-Grupo-21/wiki/Retrospectiva-Sprint-3)
+* 📂 **Evidencia:** [**Enlace a MIRO**](https://miro.com/app/board/uXjVLo4iunE=/?share_link_id=601397152613)
+* 📂 **Evidencia:** [**Video Retrospectiva Sprint 3**](https://uniandes-my.sharepoint.com/:v:/g/personal/i_sinning_uniandes_edu_co/EfDrzrSNF8hIlCz6Yv0g46UBnGPuofDHAtVK5NcxxaUJXQ?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=q5GJEB)
 ---
 
 
@@ -82,10 +85,7 @@ Durante el Sprint 3 se ejecutaron múltiples acciones previamente identificadas 
 - **Trabajo en equipo estructurado:** La colaboración entre roles fue fluida y se respetaron acuerdos de comunicación, commits, documentación y testing.
 
 ---
-#### 🔁 Retrospectiva del Sprint  
-* 📂 **Evidencia:** [**Retrospectiva Sprint 3 - Wiki**](https://github.com/lesmesl/Proyecto-Final-Grupo-21/wiki/Retrospectiva-Sprint-3)
-* 📂 **Evidencia:** [**Enlace a MIRO**](https://miro.com/app/board/uXjVLo4iunE=/?share_link_id=601397152613)
-* 📂 **Evidencia:** [**Video Retrospectiva Sprint 3**](https://uniandes-my.sharepoint.com/:v:/g/personal/i_sinning_uniandes_edu_co/ERVvAz9CrjxFuMcDpXxKY70BOugWngAh_zI0bIT7shALlw?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=JkrZ4H)
+
 
 ## Cierre y Lecciones Aprendidas
 
