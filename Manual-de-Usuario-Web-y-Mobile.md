@@ -85,10 +85,20 @@ Como cliente, puedes seguir tus entregas en tiempo real:
 
 Si eres vendedor y accedes desde la app móvil:
 
-1. En el menú principal, selecciona "Clientes Asignados"
-2. Verás un listado con nombre, ubicación y datos de contacto de cada cliente
-3. Puedes filtrarlos por zona o por nombre
-4. Al seleccionar un cliente, puedes ver su historial de compras y pedidos pendientes
+1. En el menú principal, selecciona "Asignación de clientes"
+2. Verás un listado con nombre, ubicación y datos de contacto de cada cliente los cuales podras asignarte. Cada cliente solo estara asignado a 1 solo vendedor
+3. Puedes filtrarlos por nombre delciente 
+4. Una vez asignado, estando en el home de vendedor puedes ir a "Clientes Asignados" 
+5. Veras la lista de clientes, podras dejar notas, guardarlas y actualizar lista de clienes asignados  
+
+<img width="321" alt="image" src="https://github.com/user-attachments/assets/d51980fd-9ea7-4628-8221-0f5bd0312361" />
+
+<img width="324" alt="image" src="https://github.com/user-attachments/assets/bac6818a-8d96-4089-b68a-01c283a294b3" />
+
+<img width="325" alt="image" src="https://github.com/user-attachments/assets/623f929e-5aa1-4fdc-9b92-9ef00f0ba762" />
+
+<img width="320" alt="image" src="https://github.com/user-attachments/assets/021e40f7-ab44-403f-8cd6-eab6711ec3d2" />
+
 
 ### Consulta de Entregas Programadas
 
