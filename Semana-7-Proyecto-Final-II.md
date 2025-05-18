@@ -54,6 +54,9 @@ Se realizaron pruebas unitarias y de integración en todos los módulos.
 * 📂 **Evidencia:** [**Resultados de Pruebas de Cargas - Estrategia de Pruebas**](https://github.com/user-attachments/files/19932035/resultados_carga.pdf)
 * 📂 **Evidencia:** [**Resultados de Pruebas E2E - Estrategia de Pruebas**](https://github.com/lesmesl/Proyecto-Final-Grupo-21/wiki/Pruebas-E2E-con-Playwright)
 * 📂 **Evidencia:** [**Resultados de Pruebas de Accesibilidad con AxE - Estrategia de Pruebas**](https://github.com/Apelaez3/accessibility-tests)
+* 📂 **Evidencia:** [**Resultados de Pruebas de Accesibilidad con AxE - Documento PDF**](
+[Pruebas de accesibilidad.pdf](https://github.com/user-attachments/files/20271426/Pruebas.de.accesibilidad.pdf)
+)
 ---
 
 ### 📊 Evidencias de cierre de Sprint 3 
