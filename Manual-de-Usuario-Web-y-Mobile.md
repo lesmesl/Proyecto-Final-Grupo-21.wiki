@@ -110,7 +110,11 @@ Para optimizar tu jornada de trabajo:
 
 ### Confirmación de Pedidos con Stock
 
-El sistema verifica automáticamente la disponibilidad de inventario antes de confirmar cada pedido, garantizando que solo se ofrezcan productos en existencia.
+Esta funcionalidad está enlazada con la funcionalidad "crear pedido", en crear pedido se crea la orden con un status "pendiente", el cual pasa a estado confirmado una vez se haga click en el botón "confirmar orden" en donde se valida el stock y se confirma la orden satisfactoriamente. 
+
+<img width="320" alt="image" src="https://github.com/user-attachments/assets/f9d044c4-ff9e-496a-aa8c-d25b65a1a765" />
+
+Una vez presionado el boton " confirmar orde " se le presenta al usuario un pop up de confirmación exitosa. 
 
 ### Procesamiento de Video para Recomendaciones
 
