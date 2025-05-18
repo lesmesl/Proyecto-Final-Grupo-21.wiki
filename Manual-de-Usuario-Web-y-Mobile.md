@@ -91,10 +91,17 @@ Para conocer tus entregas pendientes:
 1. En el menú principal, selecciona "Mis Entregas"
 2. Visualiza una lista con los pedidos programados
 3. Cada entrega muestra:
-   - Fecha estimada
-   - Productos incluidos
-   - Estado actual (En preparación, En camino, Entregado)
+   - Fecha de entrega 
+   - Productos incluidos ( hacer click en la orden para ver el detalle de la misma )
+   - Dirección de entregas 
 4. Puedes filtrar por fecha o número de orden
+
+<img width="322" alt="image" src="https://github.com/user-attachments/assets/2dc535ea-ec7f-4ea9-a09d-45ea5a73ef57" />
+
+<img width="320" alt="image" src="https://github.com/user-attachments/assets/0404a37d-467d-4941-9728-fbe290908665" />
+
+<img width="328" alt="image" src="https://github.com/user-attachments/assets/f2cec02e-c112-41c1-8abf-9d7c4f26e242" />
+
 
 ### Consulta de Ruta Diaria de Visitas
 
