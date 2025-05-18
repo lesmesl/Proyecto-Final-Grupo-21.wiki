@@ -158,7 +158,13 @@ Una vez presionado el boton " confirmar orde " se le presenta al usuario un pop 
 
 ### Procesamiento de Video para Recomendaciones
 
-La aplicación cuenta con un sistema de recomendaciones basado en procesamiento de video que analiza las preferencias de compra para sugerir productos relevantes.
+La aplicación cuenta con un sistema de recomendaciones basado en procesamiento de video que analiza el video para entregar una serie de recomendaciones para que el cliente organice los productos de una forma estrategica en su tienda. 
+
+1. se deberá subir un video
+2. una vez subido el video se hará click en submit y el sistem entregara una lista de recomendaciones. 
+
+![image](https://github.com/user-attachments/assets/8005debb-66aa-4883-94c3-7fb96cd15a90)
+
 # Sección 2: Aplicación Web
 ---
 ### Ingreso a la Plataforma
