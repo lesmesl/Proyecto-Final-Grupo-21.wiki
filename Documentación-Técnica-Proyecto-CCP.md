@@ -209,6 +209,95 @@ Esta documentación técnica proporciona una visión general de la arquitectura,
 ---
 # Documentación Técnica — **Frontend Mobile** del Proyecto CCP
 ---
+## 1. Arquitectura General
+
+El proyecto CCP es una aplicación móvil desarrollada con Ionic y Angular, diseñada para dos tipos de usuarios principales: vendedores y clientes. La aplicación sigue una arquitectura modular y está organizada en diferentes capas.
+
+### 1.1 Estructura del Proyecto
+
+```
+src/
+├── app/
+│   ├── client/         # Módulo para funcionalidades de clientes
+│   ├── seller/         # Módulo para funcionalidades de vendedores
+│   ├── login/          # Módulo de autenticación
+│   ├── guards/         # Guardias de ruta
+│   ├── services/       # Servicios de la aplicación
+│   └── app.module.ts   # Módulo principal
+├── assets/            # Recursos estáticos
+├── environments/      # Configuraciones de entorno
+└── theme/            # Estilos y temas
+```
+
+## 2. Módulos Principales
+
+### 2.1 Módulo de Cliente (client/)
+* Gestiona todas las funcionalidades específicas para usuarios tipo cliente
+* Incluye la página principal del cliente (HomePageClient)
+
+### 2.2 Módulo de Vendedor (seller/)
+* Contiene las funcionalidades específicas para vendedores
+* Incluye:
+  * Página principal del vendedor (HomePage)
+  * Componente de visita a clientes (ClientVisitPage)
+
+### 2.3 Módulo de Autenticación (login/)
+* Maneja el proceso de inicio de sesión
+* Implementa la lógica de autenticación para ambos tipos de usuarios
+
+## 3. Servicios
+
+### 3.1 Servicios de Cliente
+* `login-client.service.ts`: Gestiona la autenticación de clientes
+* `register.service.ts`: Maneja el registro de nuevos usuarios
+
+### 3.2 Servicios de Vendedor
+* `assigned-clients.service.ts`: Administra los clientes asignados a vendedores
+* `client-visit.service.ts`: Gestiona las visitas programadas a clientes
+
+### 3.3 Servicios de Entrega
+* `deliveries.service.ts`: Maneja la información de entregas
+* `scheduled-deliveries.service.ts`: Gestiona las entregas programadas
+
+### 3.4 Servicios de Utilidad
+* `translation.service.ts`: Implementa la internacionalización (i18n) de la aplicación
+
+## 4. Características Técnicas
+
+### 4.1 Internacionalización
+* Implementada usando @ngx-translate/core
+* Soporte para idiomas: inglés (en) y español (es)
+* Archivos de traducción ubicados en `assets/i18n/`
+
+### 4.2 Testing
+* Implementación de pruebas unitarias para todos los servicios
+* Archivos de prueba con extensión `.spec.ts`
+* Cobertura de pruebas para:
+  * Servicios de autenticación
+  * Servicios de gestión de clientes
+  * Servicios de entregas
+  * Servicios de traducción
+
+### 4.3 Seguridad
+* Implementación de guardias de ruta (`guards/`)
+* Manejo de autenticación y autorización
+* Protección de rutas basada en roles (vendedor/cliente)
+
+## 5. Dependencias Principales
+* Ionic Framework
+* Angular
+* Ngx-Translate para internacionalización
+* HttpClient para comunicación con API
+
+## 6. Consideraciones de Desarrollo
+* La aplicación está diseñada para ser escalable y mantenible
+* Implementación de patrones de diseño como servicios singleton
+* Separación clara de responsabilidades entre módulos
+* Soporte para 2 idiomas desde el diseño inicial
+
+---
+
+---
 # Documentación Técnica — **Frontend Web** del Proyecto CCP
 ---
 * Se informa a los Stakeholders **toda** la información técnica del **Frontend Web** para facilitar onboarding, revisiones de código, auditorías de calidad y transferencias de conocimiento.
