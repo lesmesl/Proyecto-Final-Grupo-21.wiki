@@ -141,6 +141,11 @@ Para optimizar tu jornada de trabajo:
 4. Puedes marcar visitas como "Completadas" o "Reprogramadas"
 5. El sistema calculará automáticamente la mejor ruta optimizada
 
+![image](https://github.com/user-attachments/assets/5bea468b-ee33-4fb4-ba96-c34c0f1057d5)
+
+![image](https://github.com/user-attachments/assets/6b4c92e5-0885-4dce-b765-0de5d00df85f)
+
+
 ## Características Técnicas
 
 ### Confirmación de Pedidos con Stock
