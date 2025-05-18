@@ -46,7 +46,13 @@ Para crear una cuenta como cliente:
    - Teléfono
    - Contraseña
 4. Confirma el registro
-5. Inicia sesión para comenzar a explorar productos
+5. Inicia sesión para comenzar a realizar ordenes de productos 
+
+<img width="316" alt="image" src="https://github.com/user-attachments/assets/c881a39b-9318-4e5d-be50-f01970ee3d14" />
+
+<img width="322" alt="image" src="https://github.com/user-attachments/assets/653ddfbf-79e1-403c-96f0-000afbfadb37" />
+
+Una vez el usuario clickea el boton registrarse sera direccionado a la pantalla de "inicio sesión" 
 
 ### Crear Pedidos
 
