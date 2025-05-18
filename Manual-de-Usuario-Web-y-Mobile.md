@@ -12,13 +12,31 @@ Este manual tiene como objetivo acompañarte en el uso eficiente de la plataform
 - **Aplicación Web**: orientada a fabricantes, vendedores y administradores.  
 
 ---
-# Sección 1: Aplicación Móvil – Cliente
+# CCP Store - Aplicación Móvil
 
-Disponible para dispositivos Android e iOS.  
-Permite a los clientes registrarse, explorar productos y realizar pedidos.
----
+## Tabla de Contenidos
+- [Información General](#información-general)
+- [Funcionalidades para Clientes](#funcionalidades-para-clientes)
+  - [Registro de Cliente](#registro-de-cliente)
+  - [Crear Pedidos](#crear-pedidos)
+  - [Rastreo en Tiempo Real de Entregas](#rastreo-en-tiempo-real-de-entregas)
+- [Funcionalidades para Vendedores](#funcionalidades-para-vendedores)
+  - [Visualización de Clientes Asignados](#visualización-de-clientes-asignados)
+  - [Consulta de Entregas Programadas](#consulta-de-entregas-programadas)
+  - [Consulta de Ruta Diaria de Visitas](#consulta-de-ruta-diaria-de-visitas)
+- [Características Técnicas](#características-técnicas)
+  - [Confirmación de Pedidos con Stock](#confirmación-de-pedidos-con-stock)
+  - [Procesamiento de Video para Recomendaciones](#procesamiento-de-video-para-recomendaciones)
 
-### Registro de Cliente en la app móvil
+## Información General
+
+La aplicación móvil CCP Store está disponible para dispositivos Android. Permite a los clientes registrarse, explorar productos y realizar pedidos, mientras que ofrece a los vendedores herramientas para gestionar clientes y entregas.
+
+## Funcionalidades para Clientes
+
+### Registro de Cliente
+
+Para crear una cuenta como cliente:
 
 1. Abre la aplicación móvil CCP Store
 2. Selecciona **"Registrarse como Cliente"**
@@ -30,66 +48,69 @@ Permite a los clientes registrarse, explorar productos y realizar pedidos.
 4. Confirma el registro
 5. Inicia sesión para comenzar a explorar productos
 
----
-
 ### Crear Pedidos
+
 Una vez inicias sesión como cliente, puedes realizar pedidos fácilmente:
 
+1. Explora el catálogo de productos disponibles
+2. Selecciona un producto para ver su detalle
+3. Ingresa la cantidad deseada
+4. Presiona "Agregar al carrito"
+5. Desde el carrito, revisa tu pedido y presiona "Realizar pedido"
+6. Confirma los datos de entrega y método de pago
+7. Presiona "Confirmar pedido" para finalizar
 
-1.Explora el catálogo de productos disponibles.
-2.Selecciona un producto para ver su detalle.
-3.Ingresa la cantidad deseada.
-4.Presiona "Agregar al carrito".
-5.Desde el carrito, revisa tu pedido y presiona "Realizar pedido".
-6.Confirma los datos de entrega y método de pago.
-7.Presiona "Confirmar pedido" para finalizar.
----
-### Confirmación de pedidos con confirmación de Stock 
-
-
----
-### Visualización de Clientes Asignados 
-Si eres vendedor y accedes desde la app móvil:
-
-En el menú principal, selecciona "Clientes Asignados".
-Verás un listado con nombre, ubicación y datos de contacto de cada cliente.
-Puedes filtrarlos por zona o por nombre.
-Al seleccionar un cliente, puedes ver su historial de compras y pedidos pendientes.
----
-### Procesamiento de video para recomendaciones
-
----
-### Consulta de Entregas Programadas 
-
-Para conocer tus entregas pendientes:
-
-En el menú principal, selecciona "Mis Entregas".
-Visualiza una lista con los pedidos programados.
-Cada entrega muestra:
-Fecha estimada
-Productos incluidos
-Estado actual (En preparación, En camino, Entregado)
-Puedes filtrar por fecha o numero de orden.
-
----
-### Consulta de ruta diaria de visitas
-
-En el menú lateral, selecciona "Ruta de Visitas".
-Verás un mapa con la secuencia de visitas programadas para el día.
-Cada punto en el mapa representa un cliente asignado.
-Puedes marcar visitas como “Completadas” o “Reprogramadas”.
-El sistema calculará automáticamente la mejor ruta optimizada.
-
---
 ### Rastreo en Tiempo Real de Entregas
 
 Como cliente, puedes seguir tus entregas en tiempo real:
 
-Desde la sección "Mis Pedidos", selecciona un pedido en curso.
-Verás un mapa con el vehículo de entrega y su ubicación actual.
-El sistema muestra la hora estimada de llegada (ETA).
-Recibirás notificaciones cuando el pedido esté por llegar.
----
+1. Desde la sección "Mis Pedidos", selecciona un pedido en curso
+2. Verás un mapa con el vehículo de entrega y su ubicación actual
+3. El sistema muestra la hora estimada de llegada (ETA)
+4. Recibirás notificaciones cuando el pedido esté por llegar
+
+## Funcionalidades para Vendedores
+
+### Visualización de Clientes Asignados
+
+Si eres vendedor y accedes desde la app móvil:
+
+1. En el menú principal, selecciona "Clientes Asignados"
+2. Verás un listado con nombre, ubicación y datos de contacto de cada cliente
+3. Puedes filtrarlos por zona o por nombre
+4. Al seleccionar un cliente, puedes ver su historial de compras y pedidos pendientes
+
+### Consulta de Entregas Programadas
+
+Para conocer tus entregas pendientes:
+
+1. En el menú principal, selecciona "Mis Entregas"
+2. Visualiza una lista con los pedidos programados
+3. Cada entrega muestra:
+   - Fecha estimada
+   - Productos incluidos
+   - Estado actual (En preparación, En camino, Entregado)
+4. Puedes filtrar por fecha o número de orden
+
+### Consulta de Ruta Diaria de Visitas
+
+Para optimizar tu jornada de trabajo:
+
+1. En el menú lateral, selecciona "Ruta de Visitas"
+2. Verás un mapa con la secuencia de visitas programadas para el día
+3. Cada punto en el mapa representa un cliente asignado
+4. Puedes marcar visitas como "Completadas" o "Reprogramadas"
+5. El sistema calculará automáticamente la mejor ruta optimizada
+
+## Características Técnicas
+
+### Confirmación de Pedidos con Stock
+
+El sistema verifica automáticamente la disponibilidad de inventario antes de confirmar cada pedido, garantizando que solo se ofrezcan productos en existencia.
+
+### Procesamiento de Video para Recomendaciones
+
+La aplicación cuenta con un sistema de recomendaciones basado en procesamiento de video que analiza las preferencias de compra para sugerir productos relevantes.
 # Sección 2: Aplicación Web
 ---
 ### Ingreso a la Plataforma
