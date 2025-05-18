@@ -1,7 +1,6 @@
 # Documentación Técnica Proyecto CCP
 ---
 # Documentación Técnica — **Backend** del Proyecto CCP
-# Documentación Técnica: Microservicio Backend con AWS Lambda y CDK
 
 ## 1. Introducción
 
