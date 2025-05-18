@@ -1,6 +1,212 @@
 # Documentación Técnica Proyecto CCP
 ---
 # Documentación Técnica — **Backend** del Proyecto CCP
+# Documentación Técnica: Microservicio Backend con AWS Lambda y CDK
+
+## 1. Introducción
+
+Este documento describe la arquitectura y funcionamiento del microservicio backend implementado con AWS Lambda, API Gateway y servicios complementarios de AWS. La infraestructura está definida como código (IaC) utilizando AWS CDK en Python.
+
+## 2. Arquitectura General
+
+El sistema es un microservicio serverless basado en AWS Lambda que expone funcionalidades a través de Amazon API Gateway:
+
+- **Lógica de Negocio**: Implementada en `/src`
+- **Infraestructura**: Definida en `/iac`
+
+### 2.1 Diagrama de Arquitectura
+
+```
+┌─────────────────┐     ┌────────────────┐     ┌─────────────────┐
+│  API Gateway    │────▶│  AWS Lambda    │────▶│  PostgreSQL     │
+└─────────────────┘     └────────────────┘     └─────────────────┘
+        │                       │                      
+        ▼                       ▼                      
+┌─────────────────┐     ┌────────────────┐            
+│  AWS Cognito    │     │  Amazon SQS    │            
+└─────────────────┘     └────────────────┘            
+                               │                      
+                               ▼                      
+                        ┌────────────────┐            
+                        │  Amazon S3     │            
+                        └────────────────┘            
+```
+
+## 3. Estructura del Proyecto
+
+```
+/
+├── src/                          # Código fuente principal
+│   ├── lambda_functions/         # Configuración y handlers de Lambda
+│   │   ├── api_handler.py        # Handler principal para API Gateway
+│   │   ├── auth_handler.py       # Handler para autenticación
+│   │   ├── dependencies.py       # Gestión de dependencias
+│   │   └── config.py             # Configuración de Lambda
+│   └── app/                      # Lógica de negocio
+│       ├── admin/                # Módulo de administración
+│       ├── client/               # Módulo de clientes
+│       ├── logistics/            # Módulo de logística
+│       └── [otros módulos]       # Módulos adicionales
+├── iac/                          # Infraestructura como código
+│   ├── app.py                    # Punto de entrada para CDK
+│   ├── config.py                 # Configuración de stacks
+│   └── stacks/                   # Definición de stacks CDK
+├── tests/                        # Tests automatizados
+└── tasks.py                      # Tareas de administración
+```
+
+## 4. Estructura del Código
+
+### 4.1 Patrón de Diseño
+
+El código sigue un patrón de diseño en capas con separación clara de responsabilidades:
+
+#### 4.1.1 Estructura de Módulos
+
+Cada módulo funcional (como `reports`, `client`, `product`) sigue esta estructura:
+
+```
+module/
+├── dto/              # Objetos de transferencia de datos
+├── repositories/     # Acceso a datos
+├── routes/           # Definición de endpoints API
+└── services/         # Lógica de negocio
+```
+
+#### 4.1.2 Flujo de Datos
+
+El flujo de datos sigue este patrón:
+
+1. **Routes**: Reciben solicitudes HTTP y llaman a los servicios
+2. **Services**: Implementan la lógica de negocio y utilizan repositorios
+3. **Repositories**: Acceden a la base de datos
+4. **DTOs**: Definen la estructura de los datos de entrada/salida
+
+### 4.2 Ejemplo: Módulo de Reportes
+
+**DTO (src/app/reports/dto/report_dto.py)**
+```python
+class SellerReportResponse(BaseModel):
+    seller_id: str = Field(..., description="ID del vendedor")
+    seller_name: str = Field(..., description="Nombre del vendedor")
+    # Otros campos...
+```
+
+**Repository (src/app/reports/repositories/report_repository.py)**
+```python
+class ReportRepository:
+    def get_seller_reports(self) -> list:
+        # Consulta SQL para obtener reportes...
+        
+    def get_seller_report_by_id(self, seller_id: str) -> dict:
+        # Consulta SQL para obtener reporte específico...
+```
+
+**Service (src/app/reports/services/report_service.py)**
+```python
+class ReportService:
+    def get_seller_reports(self) -> list:
+        # Lógica de negocio y llamada al repositorio...
+        
+    def get_seller_report_by_id(self, seller_id: str) -> dict:
+        # Lógica de negocio y llamada al repositorio...
+```
+
+**Routes (src/app/reports/routes/report_routes.py)**
+```python
+def register_report_routes(app: APIGatewayRestResolver):
+    @app.get("/api/reports")
+    def get_seller_reports() -> Any:
+        # Manejo de solicitud HTTP...
+        
+    @app.get("/api/reports/<seller_id>")
+    def get_seller_report(seller_id: str) -> Any:
+        # Manejo de solicitud HTTP...
+```
+
+## 5. Componentes de Infraestructura
+
+### 5.1 Funciones Lambda
+
+El sistema utiliza dos funciones Lambda:
+
+1. **Lambda Principal**: Maneja operaciones de negocio y API.
+   - Handler: `src/lambda_functions/api_handler.py`
+   - Responsabilidades: Procesamiento de solicitudes API, lógica de negocio
+
+2. **Lambda de Autenticación**: Maneja procesos de autenticación.
+   - Handler: `src/lambda_functions/auth_handler.py`
+   - Responsabilidades: Autenticación y autorización
+
+### 5.2 API Gateway
+
+El API Gateway enruta solicitudes HTTP a las funciones Lambda con:
+- Configuración CORS
+- Validación de solicitudes
+- Integración con Cognito
+- Documentación Swagger en `/api/swagger`
+
+### 5.3 Base de Datos
+
+PostgreSQL en Amazon RDS con:
+- Grupos de seguridad para acceso restringido
+- Credenciales en AWS Secrets Manager
+- Conexiones desde Lambda a través de VPC
+
+### 5.4 Autenticación
+
+AWS Cognito para gestión de usuarios:
+- User Pool para almacenamiento de usuarios
+- Integración con API Gateway para validación de tokens
+
+### 5.5 Almacenamiento y Colas
+
+- **Amazon S3**: Almacenamiento de archivos
+- **Amazon SQS**: Gestión de mensajes asíncronos
+
+## 6. Implementación CDK
+
+La infraestructura está definida en stacks CDK:
+
+- **CognitoStack**: User Pool de Cognito
+- **SqsStack**: Colas SQS
+- **DatabaseStack**: Base de datos PostgreSQL en RDS
+- **S3BucketStack**: Bucket S3
+- **AuthLambdaStack**: Lambda de autenticación
+- **BackendStack**: Lambda principal
+- **ApiGatewayStack**: API Gateway
+
+## 7. Despliegue
+
+```bash
+poetry run invoke deploy
+```
+
+El proceso de despliegue:
+1. Limpia directorios de construcción
+2. Construye las capas de dependencias para Lambda
+3. Sintetiza las plantillas CloudFormation
+4. Despliega todos los stacks de AWS
+
+## 8. Pruebas
+
+```bash
+docker-compose -f docker-compose.test.yml up -d  # Entorno local
+poetry run invoke tests  # Ejecución de tests
+```
+
+## 9. Seguridad
+
+- Autenticación con tokens JWT (Cognito)
+- Secretos en AWS Secrets Manager
+- Acceso basado en mínimo privilegio
+- VPC para aislamiento de red
+- Grupos de seguridad para control de acceso
+
+---
+
+Esta documentación técnica proporciona una visión general de la arquitectura, estructura del código y funcionamiento del microservicio.
+
 ---
 # Documentación Técnica — **Frontend Mobile** del Proyecto CCP
 ---
