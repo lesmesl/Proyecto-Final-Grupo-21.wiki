@@ -81,6 +81,18 @@ Como cliente, puedes seguir tus entregas en tiempo real:
 
 ## Funcionalidades para Vendedores
 
+### Registro de visita a cliente .
+
+1. En el menú principal, selecciona " Client Visit Registration" 
+2. Aparecera un formulario donde podras registrar fecha, duracion, observaciones, correo del cliente, resultado de la visita
+3. Una vez diligenciado el formulario, click en sincronizar registro. 
+
+<img width="318" alt="image" src="https://github.com/user-attachments/assets/ea5e3068-11bd-48a3-8909-81b965a71131" />
+
+<img width="319" alt="image" src="https://github.com/user-attachments/assets/788d26de-336c-4312-bcd2-c52ab658339e" />
+
+
+
 ### Visualización de Clientes Asignados
 
 Si eres vendedor y accedes desde la app móvil:
