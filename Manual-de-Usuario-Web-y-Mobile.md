@@ -33,13 +33,62 @@ Permite a los clientes registrarse, explorar productos y realizar pedidos.
 ---
 
 ### Crear Pedidos
+Una vez inicias sesión como cliente, puedes realizar pedidos fácilmente:
+
+
+1.Explora el catálogo de productos disponibles.
+2.Selecciona un producto para ver su detalle.
+3.Ingresa la cantidad deseada.
+4.Presiona "Agregar al carrito".
+5.Desde el carrito, revisa tu pedido y presiona "Realizar pedido".
+6.Confirma los datos de entrega y método de pago.
+7.Presiona "Confirmar pedido" para finalizar.
+---
 ### Confirmación de pedidos con confirmación de Stock 
+
+
+---
 ### Visualización de Clientes Asignados 
+Si eres vendedor y accedes desde la app móvil:
+
+En el menú principal, selecciona "Clientes Asignados".
+Verás un listado con nombre, ubicación y datos de contacto de cada cliente.
+Puedes filtrarlos por zona o por nombre.
+Al seleccionar un cliente, puedes ver su historial de compras y pedidos pendientes.
+---
 ### Procesamiento de video para recomendaciones
+
+---
 ### Consulta de Entregas Programadas 
+
+Para conocer tus entregas pendientes:
+
+En el menú principal, selecciona "Mis Entregas".
+Visualiza una lista con los pedidos programados.
+Cada entrega muestra:
+Fecha estimada
+Productos incluidos
+Estado actual (En preparación, En camino, Entregado)
+Puedes filtrar por fecha o numero de orden.
+
+---
 ### Consulta de ruta diaria de visitas
+
+En el menú lateral, selecciona "Ruta de Visitas".
+Verás un mapa con la secuencia de visitas programadas para el día.
+Cada punto en el mapa representa un cliente asignado.
+Puedes marcar visitas como “Completadas” o “Reprogramadas”.
+El sistema calculará automáticamente la mejor ruta optimizada.
+
+--
 ### Rastreo en Tiempo Real de Entregas
 
+Como cliente, puedes seguir tus entregas en tiempo real:
+
+Desde la sección "Mis Pedidos", selecciona un pedido en curso.
+Verás un mapa con el vehículo de entrega y su ubicación actual.
+El sistema muestra la hora estimada de llegada (ETA).
+Recibirás notificaciones cuando el pedido esté por llegar.
 ---
 # Sección 2: Aplicación Web
 ---
