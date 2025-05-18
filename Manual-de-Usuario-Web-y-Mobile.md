@@ -55,10 +55,14 @@ Una vez inicias sesión como cliente, puedes realizar pedidos fácilmente:
 1. Explora el catálogo de productos disponibles
 2. Selecciona un producto para ver su detalle
 3. Ingresa la cantidad deseada
-4. Presiona "Agregar al carrito"
-5. Desde el carrito, revisa tu pedido y presiona "Realizar pedido"
-6. Confirma los datos de entrega y método de pago
-7. Presiona "Confirmar pedido" para finalizar
+4. Presiona "Agregar producto"
+5. Desde la misma pantalla tendras una visualización de los productos añadidos
+6. Crea la orden dando click en comprar  
+
+<img width="321" alt="image" src="https://github.com/user-attachments/assets/54d1e13a-4201-4877-aecd-6ace320fcff5" />
+
+<img width="322" alt="image" src="https://github.com/user-attachments/assets/2c0f8cfa-4771-4811-a1a0-e57be465be6c" />
+
 
 ### Rastreo en Tiempo Real de Entregas
 
