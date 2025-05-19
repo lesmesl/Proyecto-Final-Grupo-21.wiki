@@ -118,3 +118,6 @@ Se realizó un showcase técnico que evidencia el desarrollo funcional del Sprin
 * 📂 **Evidencia:** [**Video Demostración Funcionalidad Web del Sprint 3**](https://uniandes-my.sharepoint.com/:v:/g/personal/i_sinning_uniandes_edu_co/EU9svHWS4cRDha5VK3bHaK0BHAzCN7hPHzaa6PpD2NGJng?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=cdWCPC)
 
 
+https://github.com/user-attachments/assets/c4dc2c15-de1c-4313-bff6-a8babf7e1025
+
+
