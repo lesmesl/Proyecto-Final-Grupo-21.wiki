@@ -34,7 +34,7 @@ Durante la séptima semana del proyecto se finalizó exitosamente el Sprint 3. S
 #### 🧬 Flujo de trabajo y estrategia de versionamiento  
 Se siguió la estrategia [**Git Flow**](https://github.com/lesmesl/Proyecto-Final-Grupo-21/wiki/Flujos-de-trabajo) simplificada, y se aplicó versionamiento semántico para los artefactos entregables.  
 * 📂 **Evidencia:** [**Release Backend Sprint 3**](https://github.com/lesmesl/Proyecto-Final-FE-backend/releases/tag/release%2Fv1.5.2)
-* 📂 **Evidencia:** [**Release Frontend Web Sprint 3**](https://github.com/MISW-4201-ProcesosDesarrolloAgil/MISW4201-202411-Frontend-Grupo16/releases/tag/release%2Fv1.0.0)
+* 📂 **Evidencia:** [**Release Frontend Web Sprint 3**](https://github.com/Mayistikar/Proyecto-Final-FE-Web/tree/main)
 * 📂 **Evidencia:** [**Release Frontend Mobile Sprint 3**](https://github.com/Mayistikar/proyecto-final-fe-app/releases/tag/v1.3.0-alpha)
 
 #### 🧪 Ejecución de pruebas 
