@@ -55,7 +55,8 @@ Se realizaron pruebas unitarias y de integración en todos los módulos.
 * 📂 **Evidencia:** [**Resultados de Pruebas E2E - Estrategia de Pruebas**](https://github.com/lesmesl/Proyecto-Final-Grupo-21/wiki/Pruebas-E2E-con-Playwright)
 * 📂 **Evidencia:** [**Resultados de Pruebas de Accesibilidad con AxE - Estrategia de Pruebas**](https://github.com/Apelaez3/accessibility-tests)
 * 📂 **Evidencia:** [**Resultados de Pruebas de Accesibilidad con AxE - Documento PDF**](https://github.com/user-attachments/files/20271426/Pruebas.de.accesibilidad.pdf)
-* 📂 **Evidencia:** [**Resultados de Pruebas de compatibilidad (Cross browser testing) - Documento PDF**](https://github.com/user-attachments/files/20369571/Pruebas.de.accesibilidad.pdf)
+* 📂 **Evidencia:** [**Resultados de Pruebas de compatibilidad (Cross browser testing) - Documento PDF**](https://github.com/user-attachments/files/20369599/Pruebas.cross.browsing.testing.pdf)
+
 
 
 ---
