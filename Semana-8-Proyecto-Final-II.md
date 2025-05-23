@@ -2,6 +2,7 @@
 ---
 
 Durante la octava semana del proyecto, nuestro equipo el Grupo 21, realizamos la sustentación integral del producto final desarrollado, consolidamos las evidencias del proceso completo y cerramos oficialmente el tablero de gestión del proyecto. A continuación, se presentan las evidencias organizadas según los criterios de evaluación establecidos para esta última entrega.
+
 ---
 ### ✅ Producto Desarrollado  CCP
 ### ⚙️ **Ambientes DevOps** 
