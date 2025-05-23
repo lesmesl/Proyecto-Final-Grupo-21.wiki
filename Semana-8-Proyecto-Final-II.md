@@ -4,20 +4,20 @@
 Durante la octava semana del proyecto, nuestro equipo el Grupo 21, realizamos la sustentación integral del producto final desarrollado, consolidamos las evidencias del proceso completo y cerramos oficialmente el tablero de gestión del proyecto. A continuación, se presentan las evidencias organizadas según los criterios de evaluación establecidos para esta última entrega.
 
 ---
-### ✅ Producto Desarrollado  CCP
+### ✅ Producto Desarrollado - CCP
 ### ⚙️ **Ambientes DevOps** 
-* 📂 **Evidencia:** [**Ambiente de trabajo DevOps Backend**](https://kxa0nfrh14.execute-api.us-east-1.amazonaws.com/prod/api/swagger#/) 
+* 📂 **Evidencia:** [**Ambiente de Producto Desarrollado DevOps Backend**](https://kxa0nfrh14.execute-api.us-east-1.amazonaws.com/prod/api/swagger#/) 
+* 📂 **Evidencia:** [**Ambiente de Producto Desarrollado Frontend Web**](https://main.d2sk28qnzn31cz.amplifyapp.com/)
+* 📂 **Evidencia:** [**APK de Producto Desarrollado Frontend Mobile**](https://uniandes-my.sharepoint.com/:u:/g/personal/i_sinning_uniandes_edu_co/ESGiIlfnoyxFo9Q01KTy9UwBqeR-OfXuWRHUs8lS8EJQ2Q?e=B8yLLl)
    + [**Enlace Repositorio Backend**](https://github.com/lesmesl/Proyecto-Final-FE-backend)
-* 📂 **Evidencia:** [**Ambiente de trabajo DevOps Frontend Web**](https://main.d2sk28qnzn31cz.amplifyapp.com/)
    * [**Enlace Repositorio Frontend Web**](https://github.com/Mayistikar/Proyecto-Final-FE-Web)
-* 📂 **Evidencia:** [**APK Ambiente de trabajo DevOps Frontend Mobile**](https://uniandes-my.sharepoint.com/:u:/g/personal/i_sinning_uniandes_edu_co/ESGiIlfnoyxFo9Q01KTy9UwBqeR-OfXuWRHUs8lS8EJQ2Q?e=B8yLLl)
    * [**Enlace Repositorio Frontend Mobile**](https://github.com/Mayistikar/proyecto-final-fe-app)
+   * [**Enlace Repositorio Documentación de PF1 y PF2**](https://github.com/lesmesl/Proyecto-Final-Grupo-21/wiki)
 ### ⚙️ **Releases** 
-* 📂 **Evidencia:** [**Release Backend Sprint 3**](https://github.com/lesmesl/Proyecto-Final-FE-backend/releases/tag/release%2Fv1.5.2)
-* 📂 **Evidencia:** [**Release Frontend Web Sprint 3**](https://github.com/Mayistikar/Proyecto-Final-FE-Web/releases/tag/v1.3.0)
-* 📂 **Evidencia:** [**Release Frontend Mobile Sprint 3**](https://github.com/Mayistikar/proyecto-final-fe-app/releases/tag/v1.3.0-alpha)
-### ⚙️ **Documentación de Proyecto Final 1 y 2** 
-* 📂 **Evidencia:** [**Repositorio Documentación**](https://github.com/lesmesl/Proyecto-Final-Grupo-21/wiki)
+* 📂 **Evidencia:** [**Release Backend**](https://github.com/lesmesl/Proyecto-Final-FE-backend/releases/tag/release%2Fv1.5.2)
+* 📂 **Evidencia:** [**Release Frontend Web**](https://github.com/Mayistikar/Proyecto-Final-FE-Web/releases/tag/v1.3.0)
+* 📂 **Evidencia:** [**Release Frontend Mobile**](https://github.com/Mayistikar/proyecto-final-fe-app/releases/tag/v1.3.0-alpha)
+
 ---
 ### ✅ Sustentación del Producto 
 Realizamos la **sustentación técnica y funcional** del producto CCP ante los evaluadores, mostrando con claridad todos los puntos de historia de usuario realizados, los desafíos técnicos superados, los flujos de usuario, las funcionalidades completas y los criterios de calidad abordados.
