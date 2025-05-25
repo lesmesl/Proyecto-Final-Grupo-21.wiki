@@ -40,7 +40,9 @@ Preparamos un video completo que resume el **proceso de desarrollo, pruebas, des
 * 📂 **Evidencia:** [**Video en VoiceThread Entrega 8 Semana 8 Proyecto Final 2**]()
 
 
-https://github.com/user-attachments/assets/dfed1166-1c07-43bb-894a-0d5083ebf45d
+https://github.com/user-attachments/assets/baa1d6c2-f980-49e9-86ae-c1ee38c52d94
+
+
 
 
 ---
