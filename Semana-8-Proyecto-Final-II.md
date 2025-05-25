@@ -38,6 +38,11 @@ Cerramos formalmente los tableros de seguimiento del proyecto en las plataformas
 ### 🎥 Video con Evidencias del Proceso y el Producto Final
 Preparamos un video completo que resume el **proceso de desarrollo, pruebas, despliegue, automatización y funcionalidades implementadas**. 
 * 📂 **Evidencia:** [**Video en VoiceThread Entrega 8 Semana 8 Proyecto Final 2**]()
+
+
+https://github.com/user-attachments/assets/dfed1166-1c07-43bb-894a-0d5083ebf45d
+
+
 ---
 Con esta entrega final, completamos satisfactoriamente el desarrollo del producto CCP cumpliendo con los requisitos técnicos, funcionales y operativos establecidos. Demostramos la implementación de una arquitectura robusta basada en microservicios, flujos automatizados de CI/CD, despliegues funcionales en la nube, pruebas unitarias, de integración, accesibilidad y rendimiento, y una interfaz amigable para usuarios web y móviles. El proyecto se encuentra documentado, versionado y sustentado de manera completa.
 
