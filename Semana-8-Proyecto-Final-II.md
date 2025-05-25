@@ -37,7 +37,7 @@ Cerramos formalmente los tableros de seguimiento del proyecto en las plataformas
 ---
 ### 🎥 Video con Evidencias del Proceso y el Producto Final
 Preparamos un video completo que resume el **proceso de desarrollo, pruebas, despliegue, automatización y funcionalidades implementadas**. 
-* 📂 **Evidencia:** [**Video en VoiceThread Entrega 8 Semana 8 Proyecto Final 2**]()
+* 📂 **Evidencia:** [**Video en VoiceThread Entrega 8 Semana 8 Proyecto Final 2**](https://uniandes-my.sharepoint.com/:v:/g/personal/i_sinning_uniandes_edu_co/EdP03M4CjGtOpVemwuX0w0kBkvdU9uIwYxa-IUrgviNAgg?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=db7GpE)
 
 
 https://github.com/user-attachments/assets/baa1d6c2-f980-49e9-86ae-c1ee38c52d94
