@@ -23,6 +23,7 @@ Durante la octava semana del proyecto, nuestro equipo el Grupo 21, realizamos la
 Realizamos la **sustentación técnica y funcional** del producto CCP ante los evaluadores, mostrando con claridad todos los puntos de historia de usuario realizados, los desafíos técnicos superados, los flujos de usuario, las funcionalidades completas y los criterios de calidad abordados.
 * 📂 **Evidencia:** [**Video Sustentación Producto CCP**](https://uniandes-my.sharepoint.com/:v:/g/personal/i_sinning_uniandes_edu_co/EQelf1u3s3FMmOg-4mh0GYsBzPitsR8wK05eq8d4wrnOvw?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=Y5o5ze)
 * 📂 **Evidencia:** [**Video Experiencia en Proyecto final PF1-PF2 y en la Maestría MISO**](https://uniandes-my.sharepoint.com/:v:/g/personal/i_sinning_uniandes_edu_co/EfXiHu-nuctDqGY8d5l27k8BLt2fVLsQ9ZCMDRiEWrwv9g?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=X2cCkV)
+* 📂 **Evidencia:** [**Video Sustentación Producto CCP - Youtube**](https://youtu.be/ovvoTMAZ83o?si=mdQq2rMGqS9dVRoJ)
 ---
 ### 📚 Documentación del Producto Final
 #### Documentación técnica del producto 
